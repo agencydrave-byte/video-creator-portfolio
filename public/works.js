@@ -111,7 +111,43 @@ window.WORKS = [
   },
 
   {
-    slug: "logo-reveal-3d", num: "06", kind: "ai",
+    slug: "snoring-spray-ad", num: "06", kind: "ai",
+    name: "Animated product ad",
+    sub: "AI-generated · story ad",
+    ratio: "9/16",
+    poster: "media/posters/snoring-spray-ad.webp",
+    file: "media/video/snoring-spray-ad.mp4",
+    embed: null,
+    tags: ["Story ad", "Captions", "Voice-over"],
+    brief: "A direct-response ad that has to tell a small story — problem, product, relief — inside twenty seconds, in a style friendly enough to watch at night.",
+    did: [
+      "Wrote the script in Claude Code around one problem and one promise.",
+      "Generated the scene in a soft animated style, so the subject stays comfortable to watch.",
+      "Put the claim on screen as a caption at the exact moment it is said.",
+      "Kept the product visible in the frame where the promise lands."
+    ]
+  },
+
+  {
+    slug: "interior-mood", num: "07", kind: "ai",
+    name: "Interior mood piece",
+    sub: "AI-generated · architecture",
+    ratio: "9/16",
+    poster: "media/posters/interior-mood.webp",
+    file: "media/video/interior-mood.mp4",
+    embed: null,
+    tags: ["Prompting", "Continuity", "Soft grade"],
+    brief: "A calm interior walk-through where the whole effect rests on the light staying believable from shot to shot.",
+    did: [
+      "Locked the room, the materials and the time of day in reference images before generating motion.",
+      "Kept the camera slow — generated footage falls apart fastest in fast moves.",
+      "Threw out every take where the furniture or the plants changed shape.",
+      "Graded the shots together and let the ambience carry the sound."
+    ]
+  },
+
+  {
+    slug: "logo-reveal-3d", num: "08", kind: "ai",
     name: "3D logo reveal",
     sub: "AI-generated · brand mark",
     ratio: "16/9",
@@ -129,7 +165,7 @@ window.WORKS = [
   },
 
   {
-    slug: "sports-drink-spot", num: "07", kind: "ai",
+    slug: "sports-drink-spot", num: "09", kind: "ai",
     name: "Sports drink spot",
     sub: "AI-generated · sport",
     ratio: "9/16",
@@ -147,25 +183,7 @@ window.WORKS = [
   },
 
   {
-    slug: "stratus-force-spot", num: "08", kind: "ai",
-    name: "STRATUS FORCE teaser",
-    sub: "AI-generated · brand teaser",
-    ratio: "9/16",
-    poster: "media/posters/stratus-force-spot.webp",
-    file: "media/video/stratus-force-spot.mp4",
-    embed: null,
-    tags: ["Backlight", "Brand", "Eight seconds"],
-    brief: "Eight seconds of sunset: an athlete catching his breath against the light, and the brand name landing on the last beat.",
-    did: [
-      "Built the whole thing on one backlit setup, so the sun does the grading.",
-      "Generated the breathing and the recovery rather than the effort — the quiet beat sells the exhaustion.",
-      "Held the silhouette clean so the type has somewhere to sit.",
-      "Brought the name in on the final move and cut before it outstays."
-    ]
-  },
-
-  {
-    slug: "coffee-machine-spot", num: "09", kind: "ai",
+    slug: "coffee-machine-spot", num: "10", kind: "ai",
     name: "Coffee machine spot",
     sub: "AI-generated · product",
     ratio: "16/9",
@@ -183,7 +201,7 @@ window.WORKS = [
   },
 
   {
-    slug: "animated-short", num: "10", kind: "ai",
+    slug: "animated-short", num: "11", kind: "ai",
     name: "Animated short",
     sub: "AI-generated · 3D style",
     ratio: "16/9",
@@ -201,7 +219,7 @@ window.WORKS = [
   },
 
   {
-    slug: "ai-presenter-promo", num: "11", kind: "ai",
+    slug: "ai-presenter-promo", num: "12", kind: "ai",
     name: "Studio promo with a presenter",
     sub: "AI-generated · presenter",
     ratio: "16/9",
@@ -219,7 +237,7 @@ window.WORKS = [
   },
 
   {
-    slug: "burger-spot", num: "12", kind: "ai",
+    slug: "burger-spot", num: "13", kind: "ai",
     name: "Food spot: burger",
     sub: "AI-generated · food",
     ratio: "16/9",
@@ -237,7 +255,7 @@ window.WORKS = [
   },
 
   {
-    slug: "energy-drink-spot", num: "13", kind: "ai",
+    slug: "energy-drink-spot", num: "14", kind: "ai",
     name: "Energy drink spot",
     sub: "AI-generated · product",
     ratio: "16/9",
@@ -251,24 +269,6 @@ window.WORKS = [
       "Kept the can straight and readable while everything around it moves.",
       "Cut the energy up with a hard beat and a short tail.",
       "Matched the blue of the effect to the product so it looks lit, not pasted."
-    ]
-  },
-
-  {
-    slug: "snoring-spray-ad", num: "14", kind: "ai",
-    name: "Animated product ad",
-    sub: "AI-generated · story ad",
-    ratio: "9/16",
-    poster: "media/posters/snoring-spray-ad.webp",
-    file: "media/video/snoring-spray-ad.mp4",
-    embed: null,
-    tags: ["Story ad", "Captions", "Voice-over"],
-    brief: "A direct-response ad that has to tell a small story — problem, product, relief — inside twenty seconds, in a style friendly enough to watch at night.",
-    did: [
-      "Wrote the script in Claude Code around one problem and one promise.",
-      "Generated the scene in a soft animated style, so the subject stays comfortable to watch.",
-      "Put the claim on screen as a caption at the exact moment it is said.",
-      "Kept the product visible in the frame where the promise lands."
     ]
   },
 
@@ -291,25 +291,7 @@ window.WORKS = [
   },
 
   {
-    slug: "interior-mood", num: "16", kind: "ai",
-    name: "Interior mood piece",
-    sub: "AI-generated · architecture",
-    ratio: "9/16",
-    poster: "media/posters/interior-mood.webp",
-    file: "media/video/interior-mood.mp4",
-    embed: null,
-    tags: ["Prompting", "Continuity", "Soft grade"],
-    brief: "A calm interior walk-through where the whole effect rests on the light staying believable from shot to shot.",
-    did: [
-      "Locked the room, the materials and the time of day in reference images before generating motion.",
-      "Kept the camera slow — generated footage falls apart fastest in fast moves.",
-      "Threw out every take where the furniture or the plants changed shape.",
-      "Graded the shots together and let the ambience carry the sound."
-    ]
-  },
-
-  {
-    slug: "masked-podcast", num: "17", kind: "ai",
+    slug: "masked-podcast", num: "16", kind: "ai",
     name: "Masked podcast bit",
     sub: "AI-generated · talking characters",
     ratio: "16/9",
@@ -327,7 +309,7 @@ window.WORKS = [
   },
 
   {
-    slug: "action-bus-scene", num: "18", kind: "ai",
+    slug: "action-bus-scene", num: "17", kind: "ai",
     name: "Action scene",
     sub: "AI-generated · fan edit",
     ratio: "16/9",
@@ -345,7 +327,7 @@ window.WORKS = [
   },
 
   {
-    slug: "shaver-spot", num: "19", kind: "ai",
+    slug: "shaver-spot", num: "18", kind: "ai",
     name: "Product spot: shaver",
     sub: "AI-generated · product",
     ratio: "9/16",
@@ -363,7 +345,7 @@ window.WORKS = [
   },
 
   {
-    slug: "lowrider-character", num: "20", kind: "ai",
+    slug: "lowrider-character", num: "19", kind: "ai",
     name: "Animated character",
     sub: "AI-generated · stylised",
     ratio: "9/16",
@@ -381,7 +363,7 @@ window.WORKS = [
   },
 
   {
-    slug: "cinematic-stunt-scene", num: "21", kind: "ai",
+    slug: "cinematic-stunt-scene", num: "20", kind: "ai",
     name: "Cinematic scene",
     sub: "AI-generated · comedy",
     ratio: "16/9",
@@ -399,7 +381,7 @@ window.WORKS = [
   },
 
   {
-    slug: "bathroom-ugc-talk", num: "22", kind: "ai",
+    slug: "bathroom-ugc-talk", num: "21", kind: "ai",
     name: "Spokesperson cut",
     sub: "AI-generated · spokesperson",
     ratio: "9/16",
@@ -419,7 +401,7 @@ window.WORKS = [
   /* ─────────────── МОНТАЖ ─────────────── */
 
   {
-    slug: "promin-voice-panel", num: "23", kind: "edit",
+    slug: "promin-voice-panel", num: "22", kind: "edit",
     name: "Voice on wood, motion only",
     sub: "Vertical · 28 sec",
     ratio: "9/16",
@@ -437,7 +419,7 @@ window.WORKS = [
   },
 
   {
-    slug: "promin-voice-panel-footage", num: "24", kind: "edit",
+    slug: "promin-voice-panel-footage", num: "23", kind: "edit",
     name: "Voice on wood, footage + motion",
     sub: "Vertical · 29 sec",
     ratio: "9/16",
@@ -455,7 +437,7 @@ window.WORKS = [
   },
 
   {
-    slug: "creatine-podcast-cut", num: "25", kind: "edit",
+    slug: "creatine-podcast-cut", num: "24", kind: "edit",
     name: "Podcast cut-down",
     sub: "Instagram Reels · 35 sec",
     ratio: "9/16",
@@ -473,7 +455,7 @@ window.WORKS = [
   },
 
   {
-    slug: "journal-motion-reel", num: "26", kind: "edit",
+    slug: "journal-motion-reel", num: "25", kind: "edit",
     name: "App promo, motion only",
     sub: "Vertical · 24 sec",
     ratio: "9/16",
@@ -491,7 +473,7 @@ window.WORKS = [
   },
 
   {
-    slug: "sunset-motivation", num: "27", kind: "edit",
+    slug: "sunset-motivation", num: "26", kind: "edit",
     name: "Sunset motivation reel",
     sub: "Instagram Reels · 40 sec",
     ratio: "9/16",
@@ -509,7 +491,7 @@ window.WORKS = [
   },
 
   {
-    slug: "laws-of-power", num: "28", kind: "edit",
+    slug: "laws-of-power", num: "27", kind: "edit",
     name: "48 Laws of Power",
     sub: "Instagram Reels · book quote",
     ratio: "9/16",
@@ -527,7 +509,7 @@ window.WORKS = [
   },
 
   {
-    slug: "talking-head-grid", num: "29", kind: "edit",
+    slug: "talking-head-grid", num: "28", kind: "edit",
     name: "Talking head on a grid",
     sub: "Instagram Reels · 30 sec",
     ratio: "9/16",
@@ -545,7 +527,7 @@ window.WORKS = [
   },
 
   {
-    slug: "creator-talking-head", num: "30", kind: "edit",
+    slug: "creator-talking-head", num: "29", kind: "edit",
     name: "Creator talking head",
     sub: "Instagram Reels · 20 sec",
     ratio: "9/16",
@@ -563,7 +545,7 @@ window.WORKS = [
   },
 
   {
-    slug: "text-explainer", num: "31", kind: "edit",
+    slug: "text-explainer", num: "30", kind: "edit",
     name: "Text-driven explainer",
     sub: "Vertical · 90 sec",
     ratio: "9/16",
@@ -581,7 +563,7 @@ window.WORKS = [
   },
 
   {
-    slug: "quiet-lifestyle", num: "32", kind: "edit",
+    slug: "quiet-lifestyle", num: "31", kind: "edit",
     name: "Quiet lifestyle reel",
     sub: "Instagram Reels · 25 sec",
     ratio: "9/16",
@@ -599,7 +581,7 @@ window.WORKS = [
   },
 
   {
-    slug: "bw-portrait", num: "33", kind: "edit",
+    slug: "bw-portrait", num: "32", kind: "edit",
     name: "Black and white cut",
     sub: "TikTok · 15 sec",
     ratio: "9/16",
@@ -617,7 +599,7 @@ window.WORKS = [
   },
 
   {
-    slug: "movie-meme", num: "34", kind: "edit",
+    slug: "movie-meme", num: "33", kind: "edit",
     name: "Movie meme cut",
     sub: "TikTok · 20 sec",
     ratio: "9/16",
@@ -635,7 +617,7 @@ window.WORKS = [
   },
 
   {
-    slug: "trading-recap", num: "35", kind: "edit",
+    slug: "trading-recap", num: "34", kind: "edit",
     name: "Trading recap",
     sub: "Horizontal · screen recording",
     ratio: "16/9",
@@ -653,7 +635,7 @@ window.WORKS = [
   },
 
   {
-    slug: "czech-news-explainer", num: "36", kind: "edit",
+    slug: "czech-news-explainer", num: "35", kind: "edit",
     name: "Explainer on a grid",
     sub: "Instagram Reels · 27 sec",
     ratio: "9/16",
