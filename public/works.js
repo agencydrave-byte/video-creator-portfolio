@@ -2,9 +2,9 @@
    СПИСОК РАБОТ — единственное место, где они описаны.
    Отсюда страница берёт карточки, кнопки-фильтры и окно просмотра.
 
-   Порядок на странице: сначала сделанное через ИИ, потом чистый монтаж.
+   Порядок на странице: motion design, потом сделанное через ИИ, потом чистый монтаж.
 
-   kind:   "ai" — сделано через ИИ, "edit" — чистый монтаж
+   kind:   "motion" — motion design, "ai" — сделано через ИИ, "edit" — чистый монтаж
    ratio:  "9/16" вертикальное, "16/9" горизонтальное
    file:   видео в public/media/video/ (mp4, до 25 МиБ — предел Cloudflare)
    poster: кадр-превью в public/media/posters/
@@ -19,10 +19,84 @@
 
 window.WORKS = [
 
+  /* ─────────────── MOTION DESIGN ─────────────── */
+
+  {
+    slug: "statsai-themes-motion", num: "01", kind: "motion",
+    name: "Product update in motion",
+    sub: "StatsAI · 46 sec",
+    ratio: "16/9",
+    poster: "media/posters/statsai-themes-motion.webp",
+    file: "media/video/statsai-themes-motion.mp4",
+    embed: null,
+    tags: ["Motion design", "UI animation", "Product update"],
+    brief: "A 46-second update video for StatsAI, a trading journal: 14 new themes, a background editor and faster theme switching, all shown through the interface itself.",
+    did: [
+      "Opened on a moving wall of themes, so the size of the update is clear at once.",
+      "Gave each theme its own short moment with a name, and kept the headline in one place so it stays readable.",
+      "Zoomed into the settings and outlined the controls in green, so the viewer sees where to click.",
+      "Closed on the logo and one line asking for bugs and ideas."
+    ]
+  },
+
+  {
+    slug: "promin-voice-panel", num: "02", kind: "motion",
+    name: "Voice on wood, motion only",
+    sub: "Client: PROMIN Laser Studio · 28 sec",
+    ratio: "9/16",
+    poster: "media/posters/promin-voice-panel.webp",
+    file: "media/video/promin-voice-panel.mp4",
+    embed: null,
+    tags: ["Motion design", "Typography", "Product"],
+    brief: "A promo for a laser studio that engraves a voice message onto a wooden panel, explained in four steps with no footage at all: type, a phone chat, a waveform and a laser.",
+    did: [
+      "Opened on the finished panel and one word, so the product is on screen before any explanation.",
+      "Rebuilt the messenger chat as an animated mock-up, so the viewer sees exactly what to send.",
+      "Turned the voice into a waveform and let the laser draw it onto the wood, which is the whole product in one shot.",
+      "Kept one concrete-grey ground and one green accent, and closed on the logo built by the laser."
+    ]
+  },
+
+  {
+    slug: "promin-voice-panel-footage", num: "03", kind: "motion",
+    name: "Voice on wood, footage + motion",
+    sub: "Client: PROMIN Laser Studio · 29 sec",
+    ratio: "9/16",
+    poster: "media/posters/promin-voice-panel-footage.webp",
+    file: "media/video/promin-voice-panel-footage.mp4",
+    embed: null,
+    tags: ["Hybrid", "Captions", "Motion design"],
+    brief: "The same engraved-voice product, cut as a hybrid: real panels in hand and on a wall, with the ordering steps rebuilt as animated phone screens in between.",
+    did: [
+      "Opened on a real panel in a real hand with a caption, so the first second feels like a recommendation and not an ad.",
+      "Cut from footage to animated chat screens on the beat, so the ordering steps are clear without a voice-over.",
+      "Zoomed into the voice messages and the engraving moment, so the details read on a phone.",
+      "Showed the finished panel on a wall and ended on the mock-up request, so the viewer sees the result before the ask."
+    ]
+  },
+
+  {
+    slug: "journal-motion-reel", num: "04", kind: "motion",
+    name: "App promo, motion only",
+    sub: "Vertical · 24 sec",
+    ratio: "9/16",
+    poster: "media/posters/journal-motion-reel.webp",
+    file: "media/video/journal-motion-reel.mp4",
+    embed: null,
+    tags: ["Motion design", "UI", "Typography"],
+    brief: "A promo for a trading journal made without a single frame of footage: interface pieces, type and numbers, animated into four claims.",
+    did: [
+      "Rebuilt the product interface as animated cards instead of filming the screen.",
+      "Gave the piece one system — dark ground, one green accent, one typeface — and kept to it.",
+      "Animated each claim in on its line and cleared the frame before the next one.",
+      "Kept every beat short enough that the viewer finishes reading exactly as it leaves."
+    ]
+  },
+
   /* ─────────────── СДЕЛАНО ЧЕРЕЗ ИИ ─────────────── */
 
   {
-    slug: "calorie-app-workout-ugc", num: "01", kind: "ai",
+    slug: "calorie-app-workout-ugc", num: "05", kind: "ai",
     name: "Home workout UGC for a calorie app",
     sub: "150K views · Kling 4 · $3",
     ratio: "9/16",
@@ -41,7 +115,7 @@ window.WORKS = [
   },
 
   {
-    slug: "calorie-app-dance-ugc", num: "02", kind: "ai",
+    slug: "calorie-app-dance-ugc", num: "06", kind: "ai",
     name: "Dance class UGC for a calorie app",
     sub: "119K views · Kling 4 · $3",
     ratio: "9/16",
@@ -60,7 +134,7 @@ window.WORKS = [
   },
 
   {
-    slug: "doctor-test-results", num: "03", kind: "ai",
+    slug: "doctor-test-results", num: "07", kind: "ai",
     name: "Doctor reading test results",
     sub: "AI-generated · Seedance 2.5",
     ratio: "9/16",
@@ -78,7 +152,7 @@ window.WORKS = [
   },
 
   {
-    slug: "car-selfie-reel", num: "04", kind: "ai",
+    slug: "car-selfie-reel", num: "08", kind: "ai",
     name: "Captioned selfie reel",
     sub: "AI-generated · spokesperson",
     ratio: "9/16",
@@ -96,7 +170,7 @@ window.WORKS = [
   },
 
   {
-    slug: "sportswear-run-reel", num: "05", kind: "ai",
+    slug: "sportswear-run-reel", num: "09", kind: "ai",
     name: "Sportswear reel",
     sub: "Own concept · sport",
     ratio: "9/16",
@@ -114,7 +188,7 @@ window.WORKS = [
   },
 
   {
-    slug: "outback-car-dialogue", num: "06", kind: "ai",
+    slug: "outback-car-dialogue", num: "10", kind: "ai",
     name: "Outback dashcam dialogue",
     sub: "AI-generated · dark comedy",
     ratio: "9/16",
@@ -132,7 +206,7 @@ window.WORKS = [
   },
 
   {
-    slug: "tennis-product-ugc", num: "07", kind: "ai",
+    slug: "tennis-product-ugc", num: "11", kind: "ai",
     name: "Product UGC cut",
     sub: "AI-generated · UGC ad",
     ratio: "9/16",
@@ -150,7 +224,7 @@ window.WORKS = [
   },
 
   {
-    slug: "snoring-spray-ad", num: "08", kind: "ai",
+    slug: "snoring-spray-ad", num: "12", kind: "ai",
     name: "Animated product ad",
     sub: "Own concept · story ad",
     ratio: "9/16",
@@ -168,7 +242,7 @@ window.WORKS = [
   },
 
   {
-    slug: "interior-mood", num: "09", kind: "ai",
+    slug: "interior-mood", num: "13", kind: "ai",
     name: "Interior mood piece",
     sub: "AI-generated · architecture",
     ratio: "9/16",
@@ -186,7 +260,7 @@ window.WORKS = [
   },
 
   {
-    slug: "logo-reveal-3d", num: "10", kind: "ai",
+    slug: "logo-reveal-3d", num: "14", kind: "ai",
     name: "3D logo reveal",
     sub: "AI-generated · brand mark",
     ratio: "16/9",
@@ -204,7 +278,7 @@ window.WORKS = [
   },
 
   {
-    slug: "sports-drink-spot", num: "11", kind: "ai",
+    slug: "sports-drink-spot", num: "15", kind: "ai",
     name: "Sports drink spot",
     sub: "AI-generated · sport",
     ratio: "9/16",
@@ -222,7 +296,7 @@ window.WORKS = [
   },
 
   {
-    slug: "coffee-machine-spot", num: "12", kind: "ai",
+    slug: "coffee-machine-spot", num: "16", kind: "ai",
     name: "Coffee machine spot",
     sub: "Own concept · product",
     ratio: "16/9",
@@ -240,7 +314,7 @@ window.WORKS = [
   },
 
   {
-    slug: "animated-short", num: "13", kind: "ai",
+    slug: "animated-short", num: "17", kind: "ai",
     name: "Animated short",
     sub: "AI-generated · 3D style",
     ratio: "16/9",
@@ -258,7 +332,7 @@ window.WORKS = [
   },
 
   {
-    slug: "ai-presenter-promo", num: "14", kind: "ai",
+    slug: "ai-presenter-promo", num: "18", kind: "ai",
     name: "Studio promo with a presenter",
     sub: "Own concept · presenter",
     ratio: "16/9",
@@ -276,7 +350,7 @@ window.WORKS = [
   },
 
   {
-    slug: "burger-spot", num: "15", kind: "ai",
+    slug: "burger-spot", num: "19", kind: "ai",
     name: "Food spot: burger",
     sub: "Own concept · food",
     ratio: "16/9",
@@ -294,7 +368,7 @@ window.WORKS = [
   },
 
   {
-    slug: "energy-drink-spot", num: "16", kind: "ai",
+    slug: "energy-drink-spot", num: "20", kind: "ai",
     name: "Energy drink spot",
     sub: "Own concept · product",
     ratio: "16/9",
@@ -312,7 +386,7 @@ window.WORKS = [
   },
 
   {
-    slug: "ugc-kitchen-ad", num: "17", kind: "ai",
+    slug: "ugc-kitchen-ad", num: "21", kind: "ai",
     name: "UGC-style ad",
     sub: "Own concept · spokesperson",
     ratio: "9/16",
@@ -330,7 +404,7 @@ window.WORKS = [
   },
 
   {
-    slug: "masked-podcast", num: "18", kind: "ai",
+    slug: "masked-podcast", num: "22", kind: "ai",
     name: "Masked podcast bit",
     sub: "AI-generated · talking characters",
     ratio: "16/9",
@@ -348,7 +422,7 @@ window.WORKS = [
   },
 
   {
-    slug: "action-bus-scene", num: "19", kind: "ai",
+    slug: "action-bus-scene", num: "23", kind: "ai",
     name: "Action scene",
     sub: "AI-generated · fan edit",
     ratio: "16/9",
@@ -366,7 +440,7 @@ window.WORKS = [
   },
 
   {
-    slug: "shaver-spot", num: "20", kind: "ai",
+    slug: "shaver-spot", num: "24", kind: "ai",
     name: "Product spot: shaver",
     sub: "AI-generated · Veo",
     ratio: "9/16",
@@ -384,7 +458,7 @@ window.WORKS = [
   },
 
   {
-    slug: "lowrider-character", num: "21", kind: "ai",
+    slug: "lowrider-character", num: "25", kind: "ai",
     name: "Animated character",
     sub: "AI-generated · stylised",
     ratio: "9/16",
@@ -402,7 +476,7 @@ window.WORKS = [
   },
 
   {
-    slug: "cinematic-stunt-scene", num: "22", kind: "ai",
+    slug: "cinematic-stunt-scene", num: "26", kind: "ai",
     name: "Cinematic scene",
     sub: "AI-generated · comedy",
     ratio: "16/9",
@@ -420,7 +494,7 @@ window.WORKS = [
   },
 
   {
-    slug: "bathroom-ugc-talk", num: "23", kind: "ai",
+    slug: "bathroom-ugc-talk", num: "27", kind: "ai",
     name: "Spokesperson cut",
     sub: "AI-generated · spokesperson",
     ratio: "9/16",
@@ -440,43 +514,7 @@ window.WORKS = [
   /* ─────────────── МОНТАЖ ─────────────── */
 
   {
-    slug: "promin-voice-panel", num: "24", kind: "edit",
-    name: "Voice on wood, motion only",
-    sub: "Client: PROMIN Laser Studio · 28 sec",
-    ratio: "9/16",
-    poster: "media/posters/promin-voice-panel.webp",
-    file: "media/video/promin-voice-panel.mp4",
-    embed: null,
-    tags: ["Motion design", "Typography", "Product"],
-    brief: "A promo for a laser studio that engraves a voice message onto a wooden panel, explained in four steps with no footage at all: type, a phone chat, a waveform and a laser.",
-    did: [
-      "Opened on the finished panel and one word, so the product is on screen before any explanation.",
-      "Rebuilt the messenger chat as an animated mock-up, so the viewer sees exactly what to send.",
-      "Turned the voice into a waveform and let the laser draw it onto the wood, which is the whole product in one shot.",
-      "Kept one concrete-grey ground and one green accent, and closed on the logo built by the laser."
-    ]
-  },
-
-  {
-    slug: "promin-voice-panel-footage", num: "25", kind: "edit",
-    name: "Voice on wood, footage + motion",
-    sub: "Client: PROMIN Laser Studio · 29 sec",
-    ratio: "9/16",
-    poster: "media/posters/promin-voice-panel-footage.webp",
-    file: "media/video/promin-voice-panel-footage.mp4",
-    embed: null,
-    tags: ["Hybrid", "Captions", "Motion design"],
-    brief: "The same engraved-voice product, cut as a hybrid: real panels in hand and on a wall, with the ordering steps rebuilt as animated phone screens in between.",
-    did: [
-      "Opened on a real panel in a real hand with a caption, so the first second feels like a recommendation and not an ad.",
-      "Cut from footage to animated chat screens on the beat, so the ordering steps are clear without a voice-over.",
-      "Zoomed into the voice messages and the engraving moment, so the details read on a phone.",
-      "Showed the finished panel on a wall and ended on the mock-up request, so the viewer sees the result before the ask."
-    ]
-  },
-
-  {
-    slug: "creatine-podcast-cut", num: "26", kind: "edit",
+    slug: "creatine-podcast-cut", num: "28", kind: "edit",
     name: "Podcast cut-down",
     sub: "Instagram Reels · 35 sec",
     ratio: "9/16",
@@ -494,25 +532,7 @@ window.WORKS = [
   },
 
   {
-    slug: "journal-motion-reel", num: "27", kind: "edit",
-    name: "App promo, motion only",
-    sub: "Vertical · 24 sec",
-    ratio: "9/16",
-    poster: "media/posters/journal-motion-reel.webp",
-    file: "media/video/journal-motion-reel.mp4",
-    embed: null,
-    tags: ["Motion design", "UI", "Typography"],
-    brief: "A promo for a trading journal made without a single frame of footage: interface pieces, type and numbers, animated into four claims.",
-    did: [
-      "Rebuilt the product interface as animated cards instead of filming the screen.",
-      "Gave the piece one system — dark ground, one green accent, one typeface — and kept to it.",
-      "Animated each claim in on its line and cleared the frame before the next one.",
-      "Kept every beat short enough that the viewer finishes reading exactly as it leaves."
-    ]
-  },
-
-  {
-    slug: "sunset-motivation", num: "28", kind: "edit",
+    slug: "sunset-motivation", num: "29", kind: "edit",
     name: "Sunset motivation reel",
     sub: "Instagram Reels · 40 sec",
     ratio: "9/16",
@@ -530,7 +550,7 @@ window.WORKS = [
   },
 
   {
-    slug: "talking-head-grid", num: "29", kind: "edit",
+    slug: "talking-head-grid", num: "30", kind: "edit",
     name: "Talking head on a grid",
     sub: "Instagram Reels · 30 sec",
     ratio: "9/16",
@@ -548,7 +568,7 @@ window.WORKS = [
   },
 
   {
-    slug: "creator-talking-head", num: "30", kind: "edit",
+    slug: "creator-talking-head", num: "31", kind: "edit",
     name: "Creator talking head",
     sub: "Instagram Reels · 20 sec",
     ratio: "9/16",
@@ -566,7 +586,7 @@ window.WORKS = [
   },
 
   {
-    slug: "text-explainer", num: "31", kind: "edit",
+    slug: "text-explainer", num: "32", kind: "edit",
     name: "Talking-head explainer",
     sub: "Vertical · 69 sec",
     ratio: "9/16",
@@ -584,7 +604,7 @@ window.WORKS = [
   },
 
   {
-    slug: "quiet-lifestyle", num: "32", kind: "edit",
+    slug: "quiet-lifestyle", num: "33", kind: "edit",
     name: "Quiet lifestyle reel",
     sub: "Instagram Reels · 25 sec",
     ratio: "9/16",
@@ -602,7 +622,7 @@ window.WORKS = [
   },
 
   {
-    slug: "bw-portrait", num: "33", kind: "edit",
+    slug: "bw-portrait", num: "34", kind: "edit",
     name: "Black and white cut",
     sub: "TikTok · 15 sec",
     ratio: "9/16",
@@ -620,7 +640,7 @@ window.WORKS = [
   },
 
   {
-    slug: "movie-meme", num: "34", kind: "edit",
+    slug: "movie-meme", num: "35", kind: "edit",
     name: "Movie meme cut",
     sub: "TikTok · 20 sec",
     ratio: "9/16",
@@ -638,7 +658,7 @@ window.WORKS = [
   },
 
   {
-    slug: "trading-recap", num: "35", kind: "edit",
+    slug: "trading-recap", num: "36", kind: "edit",
     name: "Trading recap",
     sub: "Horizontal · screen recording",
     ratio: "16/9",
@@ -656,7 +676,7 @@ window.WORKS = [
   },
 
   {
-    slug: "czech-news-explainer", num: "36", kind: "edit",
+    slug: "czech-news-explainer", num: "37", kind: "edit",
     name: "Explainer on a grid",
     sub: "Instagram Reels · 27 sec",
     ratio: "9/16",

@@ -553,7 +553,8 @@ a{color:inherit;text-decoration:none}
     <span class="rule"></span>
     <h2 class="h2">My work</h2>
     <p class="lead">
-      Two kinds of job. <b>Editing</b> &mdash; raw footage in, a vertical cut out, ready for Reels
+      Three kinds of job. <b>Motion design</b> &mdash; interfaces, type and products, animated.
+      <b>Editing</b> &mdash; raw footage in, a vertical cut out, ready for Reels
       or TikTok. <b>AI-generated</b> &mdash; nothing was filmed at all: the script and the prompts
       are written in Claude Code, the picture is generated in Kling, Seedance, Veo or Higgsfield,
       and the edit is still done by hand. Open a card to watch.
@@ -599,7 +600,7 @@ a{color:inherit;text-decoration:none}
   </div>
 </div>
 
-<script src="works.js?v=20261218c"></script>
+<script src="works.js?v=20261218d"></script>
 <script>
 (function(){
   var works = window.WORKS || [];
@@ -615,16 +616,19 @@ a{color:inherit;text-decoration:none}
 
   var KINDS = [
     { key:"all",  label:"All" },
+    { key:"motion", label:"Motion design" },
     { key:"ai",   label:"AI-generated" },
     { key:"edit", label:"Editing" }
   ];
 
-  function kindName(k){ return k === "ai" ? "AI-generated" : "Editing"; }
+  function kindName(k){ return k === "ai" ? "AI-generated" : k === "motion" ? "Motion design" : "Editing"; }
   function play(v){ var p = v.play(); if (p && p.catch) p.catch(function(){}); }
 
   /* подпись перед разделом — показывается, только когда открыты все работы */
   function split(kind){
-    var t = kind === "ai"
+    var t = kind === "motion"
+      ? ["Motion design", "interfaces, type and products, animated"]
+      : kind === "ai"
       ? ["AI-generated", "nothing was filmed — script and prompts in Claude Code, then generated and cut by hand"]
       : ["Plain editing", "real footage, cut by hand — Reels, TikTok and screen recordings"];
     return '<div class="split" data-split="' + kind + '">'
