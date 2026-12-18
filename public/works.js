@@ -8,6 +8,7 @@
    ratio:  "9/16" вертикальное, "16/9" горизонтальное
    file:   видео в public/media/video/ (mp4, до 25 МиБ — предел Cloudflare)
    poster: кадр-превью в public/media/posters/
+   link:   ссылка на опубликованный ролик (необязательно), показывается в окне просмотра
    embed:  если вместо файла появится ссылка на YouTube/Vimeo
 
    Чтобы добавить работу — скопируй соседний объект и смени slug, num и тексты.
@@ -21,7 +22,45 @@ window.WORKS = [
   /* ─────────────── СДЕЛАНО ЧЕРЕЗ ИИ ─────────────── */
 
   {
-    slug: "doctor-test-results", num: "01", kind: "ai",
+    slug: "calorie-app-workout-ugc", num: "01", kind: "ai",
+    name: "Home workout UGC for a calorie app",
+    sub: "150K views · Kling 4 · $3",
+    ratio: "9/16",
+    poster: "media/posters/calorie-app-workout-ugc.webp",
+    file: "media/video/calorie-app-workout-ugc.mp4",
+    embed: null,
+    link: "https://youtube.com/shorts/S4fy_DEZzGE",
+    tags: ["150K views", "Kling 4", "UGC"],
+    brief: "150,000+ views and 1,500+ likes on YouTube Shorts. A thirteen-second UGC piece for a calorie-app campaign: a 70-year-old woman doing her morning workout in her living room. Made in Kling 4 for $3 — no trainer, no flat, no camera.",
+    did: [
+      "Generated the whole take in Kling 4 and kept the spend to $3 for the finished clip.",
+      "Kept one woman, one outfit and one living room for the whole workout, so it reads as a phone propped on a shelf.",
+      "Opened on \"I'M 70. No gym. No fancy equipment.\" — the age stops the scroll, the second line takes away the excuse.",
+      "Closed on \"But this is only 20%. The other 80% is in the caption\", so the viewer goes to the caption for the rest."
+    ]
+  },
+
+  {
+    slug: "calorie-app-dance-ugc", num: "02", kind: "ai",
+    name: "Dance class UGC for a calorie app",
+    sub: "119K views · Kling 4 · $3",
+    ratio: "9/16",
+    poster: "media/posters/calorie-app-dance-ugc.webp",
+    file: "media/video/calorie-app-dance-ugc.mp4",
+    embed: null,
+    link: "https://youtube.com/shorts/DbHiG_ULuqg",
+    tags: ["119K views", "Kling 4", "UGC"],
+    brief: "119,000+ views on YouTube Shorts. A ten-second UGC piece for the same calorie-app campaign: a 70-year-old woman leading a packed dance class. Made in Kling 4 for $3 in total — no dancer, no studio, no crowd.",
+    did: [
+      "Generated the whole take in Kling 4 and kept the spend to $3 for the finished clip.",
+      "Kept one woman, one pink outfit and one hall through the turn, so it reads as a single phone take.",
+      "Filled the room with a class dancing behind her — the crowd is what makes it feel filmed, not generated.",
+      "Finished it like a real post: two caption lines, a hook and a question that asks for comments."
+    ]
+  },
+
+  {
+    slug: "doctor-test-results", num: "03", kind: "ai",
     name: "Doctor reading test results",
     sub: "AI-generated · Seedance 2.5",
     ratio: "9/16",
@@ -39,7 +78,7 @@ window.WORKS = [
   },
 
   {
-    slug: "car-selfie-reel", num: "02", kind: "ai",
+    slug: "car-selfie-reel", num: "04", kind: "ai",
     name: "Captioned selfie reel",
     sub: "AI-generated · spokesperson",
     ratio: "9/16",
@@ -57,7 +96,7 @@ window.WORKS = [
   },
 
   {
-    slug: "sportswear-run-reel", num: "03", kind: "ai",
+    slug: "sportswear-run-reel", num: "05", kind: "ai",
     name: "Sportswear reel",
     sub: "AI-generated · sport",
     ratio: "9/16",
@@ -75,7 +114,7 @@ window.WORKS = [
   },
 
   {
-    slug: "outback-car-dialogue", num: "04", kind: "ai",
+    slug: "outback-car-dialogue", num: "06", kind: "ai",
     name: "Outback dashcam dialogue",
     sub: "AI-generated · dark comedy",
     ratio: "9/16",
@@ -89,42 +128,6 @@ window.WORKS = [
       "Generated both men in the same cab and kept their faces, clothes and seats fixed for the whole take.",
       "Shot it as a dashboard camera in black and white, which makes a generated scene read as found footage.",
       "Left it as one uncut take and let the passenger's two-word replies land as the punchlines."
-    ]
-  },
-
-  {
-    slug: "calorie-app-dance-ugc", num: "05", kind: "ai",
-    name: "Dance class UGC for a calorie app",
-    sub: "AI-generated · Kling 4 · $3",
-    ratio: "9/16",
-    poster: "media/posters/calorie-app-dance-ugc.webp",
-    file: "media/video/calorie-app-dance-ugc.mp4",
-    embed: null,
-    tags: ["Kling 4", "UGC", "$3 budget"],
-    brief: "A ten-second UGC piece for a company promoting a calorie-counting app: a 70-year-old woman leading a packed dance class. Made in Kling 4 for $3 in total — no dancer, no studio, no crowd.",
-    did: [
-      "Generated the whole take in Kling 4 and kept the spend to $3 for the finished clip.",
-      "Kept one woman, one pink outfit and one hall through the turn, so it reads as a single phone take.",
-      "Filled the room with a class dancing behind her — the crowd is what makes it feel filmed, not generated.",
-      "Finished it like a real post: two caption lines, a hook and a question that asks for comments."
-    ]
-  },
-
-  {
-    slug: "calorie-app-workout-ugc", num: "06", kind: "ai",
-    name: "Home workout UGC for a calorie app",
-    sub: "AI-generated · Kling 4 · $3",
-    ratio: "9/16",
-    poster: "media/posters/calorie-app-workout-ugc.webp",
-    file: "media/video/calorie-app-workout-ugc.mp4",
-    embed: null,
-    tags: ["Kling 4", "UGC", "$3 budget"],
-    brief: "A thirteen-second UGC piece for the same calorie-app campaign: a 70-year-old woman doing her morning workout in her living room. Made in Kling 4 for $3 — no trainer, no flat, no camera.",
-    did: [
-      "Generated the whole take in Kling 4 and kept the spend to $3 for the finished clip.",
-      "Kept one woman, one outfit and one living room for the whole workout, so it reads as a phone propped on a shelf.",
-      "Opened on \"I'M 70. No gym. No fancy equipment.\" — the age stops the scroll, the second line takes away the excuse.",
-      "Closed on \"But this is only 20%. The other 80% is in the caption\", so the viewer goes to the caption for the rest."
     ]
   },
 
@@ -365,12 +368,12 @@ window.WORKS = [
   {
     slug: "shaver-spot", num: "20", kind: "ai",
     name: "Product spot: shaver",
-    sub: "AI-generated · product",
+    sub: "AI-generated · Veo",
     ratio: "9/16",
     poster: "media/posters/shaver-spot.webp",
     file: "media/video/shaver-spot.mp4",
     embed: null,
-    tags: ["Product", "Studio look", "8 seconds"],
+    tags: ["Veo", "Product", "Studio look"],
     brief: "A studio product shot with no studio: stone plinth, controlled light, one slow move around the object.",
     did: [
       "Prompted for a single clean light setup rather than a dramatic one — product has to read.",
@@ -439,7 +442,7 @@ window.WORKS = [
   {
     slug: "promin-voice-panel", num: "24", kind: "edit",
     name: "Voice on wood, motion only",
-    sub: "Vertical · 28 sec",
+    sub: "Client: PROMIN Laser Studio · 28 sec",
     ratio: "9/16",
     poster: "media/posters/promin-voice-panel.webp",
     file: "media/video/promin-voice-panel.mp4",
@@ -457,7 +460,7 @@ window.WORKS = [
   {
     slug: "promin-voice-panel-footage", num: "25", kind: "edit",
     name: "Voice on wood, footage + motion",
-    sub: "Vertical · 29 sec",
+    sub: "Client: PROMIN Laser Studio · 29 sec",
     ratio: "9/16",
     poster: "media/posters/promin-voice-panel-footage.webp",
     file: "media/video/promin-voice-panel-footage.mp4",

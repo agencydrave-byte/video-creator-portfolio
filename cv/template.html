@@ -55,7 +55,7 @@ a{color:inherit;text-decoration:none}
 .contacts b{font-weight:500;color:var(--ink)}
 
 .photo{flex:none;width:34mm}
-.photo img{width:100%;height:auto}
+.photo img{width:100%;height:auto;border-radius:1.5mm}
 
 .sep{height:1px;background:var(--line);margin:5mm 0 4.5mm}
 
@@ -84,6 +84,12 @@ section + section{margin-top:5.5mm}
 .item li{position:relative;padding-left:4.2mm;margin-bottom:1.5mm;color:var(--ink-soft)}
 .item li::before{content:"";position:absolute;left:0;top:1.75mm;width:1.6mm;height:1px;background:var(--ink-dim)}
 .item li b{font-weight:600;color:var(--ink)}
+
+.res{list-style:none}
+.res li{display:grid;grid-template-columns:17mm 1fr;gap:3mm;align-items:baseline;margin-bottom:2mm;color:var(--ink-soft)}
+.res li:last-child{margin-bottom:0}
+.res b{font-family:var(--font-display);font-weight:500;font-size:12pt;letter-spacing:-0.01em;color:var(--ink)}
+.res a{color:var(--ink);font-weight:600;text-decoration:underline;text-underline-offset:0.6mm;text-decoration-color:var(--ink-dim)}
 
 /* ═══════════ НАВЫКИ ═══════════ */
 .skill{margin-bottom:3.4mm}
@@ -120,7 +126,7 @@ section + section{margin-top:5.5mm}
   <div>
     <span class="rule"></span>
     <h1 class="name"><span>Korobko</span>Danylo</h1>
-    <p class="role">AI creator &amp; video editor &mdash; short-form vertical video</p>
+    <p class="role">AI video creator &amp; video editor &mdash; Reels, TikTok, Shorts</p>
 
     <div class="contacts">
       <div>
@@ -129,11 +135,11 @@ section + section{margin-top:5.5mm}
       </div>
       <div>
         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 4L3 11l6 2 2 6z"/><path d="M9 13l12-9"/></svg>
-        <span>Telegram <b>@danylo_mf</b></span>
+        <a href="https://t.me/danylo_mf">Telegram <b>@danylo_mf</b></a>
       </div>
       <div>
         <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 2.5 15 0 18M12 3c-2.5 2.6-2.5 15 0 18"/></svg>
-        <span>agencydrave-byte.github.io/video-creator-portfolio</span>
+        <a href="https://agencydrave-byte.github.io/video-creator-portfolio/">agencydrave-byte.github.io/video-creator-portfolio</a>
       </div>
     </div>
   </div>
@@ -147,12 +153,10 @@ section + section{margin-top:5.5mm}
 
 <!-- ══════════ ПРОФИЛЬ ══════════ -->
 <p class="profile">
-  I make short-form vertical video for <b>Instagram Reels and TikTok</b> &mdash; both ordinary
-  edits from raw footage and video that was never filmed at all: the script, the shot list and
-  the prompts written in <b>Claude Code</b>, the picture generated in <b>Higgsfield</b>, then cut,
-  graded and finished by hand. <b>A year and a half of editing</b> behind me, on freelance jobs and
-  on my own projects, with <b>32 finished pieces</b> in the portfolio. I run a project end to end,
-  alone, from the first message to the delivered file.
+  I make short-form video with AI and edit it by hand. My two best AI clips have
+  <b>270,000+ views</b> on YouTube Shorts and cost <b>$3 each</b> to generate. Two years of
+  editing, one of them freelance, and one year of AI video: script and prompts in Claude Code,
+  generation in Kling, Seedance, Veo and Higgsfield, final edit in CapCut.
 </p>
 
 <div class="cols">
@@ -160,37 +164,44 @@ section + section{margin-top:5.5mm}
   <!-- ─────── ЛЕВАЯ КОЛОНКА ─────── -->
   <div>
     <section>
+      <h2>Results</h2>
+      <ul class="res">
+        <li><b>150K</b><span>views. <a href="https://youtube.com/shorts/S4fy_DEZzGE">Home workout, AI UGC</a> for a calorie app.
+          Kling 4, $3 to generate.</span></li>
+        <li><b>119K</b><span>views. <a href="https://youtube.com/shorts/DbHiG_ULuqg">Dance class, AI UGC</a> for the same campaign.
+          Kling 4, $3.</span></li>
+        <li><b>253K</b><span>views on that YouTube channel in 28 days (Oct 31 &ndash; Nov 27, 2026),
+          with 56.6% of viewers staying to watch.</span></li>
+      </ul>
+    </section>
+
+    <section>
       <h2>Experience</h2>
 
       <div class="item">
         <div class="item-top">
-          <p class="item-title">AI creator &amp; video editor &mdash; freelance</p>
+          <p class="item-title">AI creator &amp; video editor, freelance</p>
           <p class="item-when">2025 &mdash; now</p>
         </div>
-        <p class="item-where">Remote &middot; clients in any country</p>
+        <p class="item-where">Remote &middot; calorie-counting app, PROMIN Laser Studio</p>
         <ul>
-          <li><b>32 published pieces</b>: 20 fully AI-generated, 12 conventional edits &mdash; spots,
-            UGC ads, brand teasers, explainers, podcast cuts.</li>
-          <li>Vertical short-form built the way the feed needs it: the hook in the first seconds,
-            cuts on the beat, captions readable on a phone, sound that does not fight the voice.</li>
-          <li>Whole AI pipeline on my own: <b>script and prompts in Claude Code</b>,
-            <b>generation in Higgsfield</b>, then editing, colour, sound and titles by hand.</li>
-          <li>Direct contact with the client instead of a chain of managers &mdash; brief, cut,
-            revisions and delivery while the material is still worth posting.</li>
+          <li><b>Calorie app:</b> AI UGC clips with one recurring character, a 70-year-old woman.
+            Hooks, generation, captions and final edit.</li>
+          <li><b>PROMIN Laser Studio:</b> two vertical promos for an engraved-voice product, one in
+            pure motion design, one mixing footage and motion.</li>
+          <li><b>37 works in the portfolio:</b> 23 AI-generated and 14 edits, including product
+            spots, UGC ads, explainers and podcast cuts.</li>
         </ul>
       </div>
 
       <div class="item">
         <div class="item-top">
-          <p class="item-title">Personal projects &amp; team work</p>
+          <p class="item-title">Own projects &amp; team work</p>
           <p class="item-when">ongoing</p>
         </div>
-        <p class="item-where">Own content &middot; shared projects with a team</p>
         <ul>
-          <li>Worked <b>in a team</b> on shared projects: split tasks, handed work over, kept
-            deadlines and went through review.</li>
-          <li>Keep shooting and cutting for myself &mdash; that is where new formats and new
-            generation tools get tested before they go to a client.</li>
+          <li>Motion-design promo for a trading-journal app.</li>
+          <li>Shared projects in a team: split tasks, reviews, deadlines.</li>
         </ul>
       </div>
     </section>
@@ -225,23 +236,21 @@ section + section{margin-top:5.5mm}
       <div class="skill">
         <p class="skill-k">AI video</p>
         <div class="tags">
-          <span>Higgsfield</span><span>Claude Code</span><span>Prompting</span>
-          <span>Shot lists</span><span>Storyboards</span>
+          <span>Kling</span><span>Seedance</span><span>Veo</span><span>Higgsfield</span><span>Claude Code</span><span>Prompting</span><span>AI UGC</span><span>Lip sync</span>
         </div>
       </div>
 
       <div class="skill">
         <p class="skill-k">Editing</p>
         <div class="tags">
-          <span>Reels</span><span>TikTok</span><span>Pacing</span><span>Captions</span>
-          <span>Sound</span><span>Colour</span>
+          <span>CapCut</span><span>Motion design</span><span>Captions</span><span>Hooks</span><span>Sound</span><span>Colour</span>
         </div>
       </div>
 
       <div class="skill">
-        <p class="skill-k">Working style</p>
+        <p class="skill-k">Formats</p>
         <div class="tags">
-          <span>Solo delivery</span><span>Remote</span><span>Team work</span><span>Deadlines</span>
+          <span>Reels</span><span>TikTok</span><span>YouTube Shorts</span><span>UGC ads</span><span>Podcast cuts</span>
         </div>
       </div>
     </section>
@@ -255,22 +264,13 @@ section + section{margin-top:5.5mm}
         <li><span class="k">English</span><span class="v">B1</span></li>
       </ul>
     </section>
-
-    <section>
-      <h2>Beyond work</h2>
-      <p class="note">
-        Sport, regularly &mdash; it keeps the discipline that long edits need. And a genuine
-        interest in where AI is going: I believe the future belongs to it, so I try every new
-        generation model as it comes out.
-      </p>
-    </section>
   </div>
 
 </div>
 
 <div class="foot">
   <span>Danylo Korobko &middot; CV</span>
-  <span>Open for new projects</span>
+  <span>Portfolio, Telegram and video titles are clickable</span>
 </div>
 
 </body>
