@@ -98,7 +98,7 @@ window.WORKS = [
   {
     slug: "sportswear-run-reel", num: "05", kind: "ai",
     name: "Sportswear reel",
-    sub: "AI-generated · sport",
+    sub: "Own concept · sport",
     ratio: "9/16",
     poster: "media/posters/sportswear-run-reel.webp",
     file: "media/video/sportswear-run-reel.mp4",
@@ -152,7 +152,7 @@ window.WORKS = [
   {
     slug: "snoring-spray-ad", num: "08", kind: "ai",
     name: "Animated product ad",
-    sub: "AI-generated · story ad",
+    sub: "Own concept · story ad",
     ratio: "9/16",
     poster: "media/posters/snoring-spray-ad.webp",
     file: "media/video/snoring-spray-ad.mp4",
@@ -224,7 +224,7 @@ window.WORKS = [
   {
     slug: "coffee-machine-spot", num: "12", kind: "ai",
     name: "Coffee machine spot",
-    sub: "AI-generated · product",
+    sub: "Own concept · product",
     ratio: "16/9",
     poster: "media/posters/coffee-machine-spot.webp",
     file: "media/video/coffee-machine-spot.mp4",
@@ -260,7 +260,7 @@ window.WORKS = [
   {
     slug: "ai-presenter-promo", num: "14", kind: "ai",
     name: "Studio promo with a presenter",
-    sub: "AI-generated · presenter",
+    sub: "Own concept · presenter",
     ratio: "16/9",
     poster: "media/posters/ai-presenter-promo.webp",
     file: "media/video/ai-presenter-promo.mp4",
@@ -278,7 +278,7 @@ window.WORKS = [
   {
     slug: "burger-spot", num: "15", kind: "ai",
     name: "Food spot: burger",
-    sub: "AI-generated · food",
+    sub: "Own concept · food",
     ratio: "16/9",
     poster: "media/posters/burger-spot.webp",
     file: "media/video/burger-spot.mp4",
@@ -296,7 +296,7 @@ window.WORKS = [
   {
     slug: "energy-drink-spot", num: "16", kind: "ai",
     name: "Energy drink spot",
-    sub: "AI-generated · product",
+    sub: "Own concept · product",
     ratio: "16/9",
     poster: "media/posters/energy-drink-spot.webp",
     file: "media/video/energy-drink-spot.mp4",
@@ -314,7 +314,7 @@ window.WORKS = [
   {
     slug: "ugc-kitchen-ad", num: "17", kind: "ai",
     name: "UGC-style ad",
-    sub: "AI-generated · spokesperson",
+    sub: "Own concept · spokesperson",
     ratio: "9/16",
     poster: "media/posters/ugc-kitchen-ad.webp",
     file: "media/video/ugc-kitchen-ad.mp4",
@@ -530,25 +530,7 @@ window.WORKS = [
   },
 
   {
-    slug: "laws-of-power", num: "29", kind: "edit",
-    name: "48 Laws of Power",
-    sub: "Instagram Reels · book quote",
-    ratio: "9/16",
-    poster: "media/posters/laws-of-power.webp",
-    file: "media/video/laws-of-power.mp4",
-    embed: null,
-    tags: ["Collage", "Typography", "Short form"],
-    brief: "A quote from a book turned into eleven seconds that still feel composed rather than rushed.",
-    did: [
-      "Built the frame as a collage: tilted cards, dark background, one idea at a time.",
-      "Set the type so the quote reads in one breath, with the two load-bearing words in colour.",
-      "Moved the cards in with the beat instead of fading them.",
-      "Kept the whole thing under twelve seconds — a quote stops working if it outstays."
-    ]
-  },
-
-  {
-    slug: "talking-head-grid", num: "30", kind: "edit",
+    slug: "talking-head-grid", num: "29", kind: "edit",
     name: "Talking head on a grid",
     sub: "Instagram Reels · 30 sec",
     ratio: "9/16",
@@ -566,7 +548,7 @@ window.WORKS = [
   },
 
   {
-    slug: "creator-talking-head", num: "31", kind: "edit",
+    slug: "creator-talking-head", num: "30", kind: "edit",
     name: "Creator talking head",
     sub: "Instagram Reels · 20 sec",
     ratio: "9/16",
@@ -584,7 +566,7 @@ window.WORKS = [
   },
 
   {
-    slug: "text-explainer", num: "32", kind: "edit",
+    slug: "text-explainer", num: "31", kind: "edit",
     name: "Text-driven explainer",
     sub: "Vertical · 90 sec",
     ratio: "9/16",
@@ -602,7 +584,7 @@ window.WORKS = [
   },
 
   {
-    slug: "quiet-lifestyle", num: "33", kind: "edit",
+    slug: "quiet-lifestyle", num: "32", kind: "edit",
     name: "Quiet lifestyle reel",
     sub: "Instagram Reels · 25 sec",
     ratio: "9/16",
@@ -620,7 +602,7 @@ window.WORKS = [
   },
 
   {
-    slug: "bw-portrait", num: "34", kind: "edit",
+    slug: "bw-portrait", num: "33", kind: "edit",
     name: "Black and white cut",
     sub: "TikTok · 15 sec",
     ratio: "9/16",
@@ -638,7 +620,7 @@ window.WORKS = [
   },
 
   {
-    slug: "movie-meme", num: "35", kind: "edit",
+    slug: "movie-meme", num: "34", kind: "edit",
     name: "Movie meme cut",
     sub: "TikTok · 20 sec",
     ratio: "9/16",
@@ -656,7 +638,7 @@ window.WORKS = [
   },
 
   {
-    slug: "trading-recap", num: "36", kind: "edit",
+    slug: "trading-recap", num: "35", kind: "edit",
     name: "Trading recap",
     sub: "Horizontal · screen recording",
     ratio: "16/9",
@@ -674,7 +656,7 @@ window.WORKS = [
   },
 
   {
-    slug: "czech-news-explainer", num: "37", kind: "edit",
+    slug: "czech-news-explainer", num: "36", kind: "edit",
     name: "Explainer on a grid",
     sub: "Instagram Reels · 27 sec",
     ratio: "9/16",
