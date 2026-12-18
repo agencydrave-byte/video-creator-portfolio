@@ -567,19 +567,19 @@ window.WORKS = [
 
   {
     slug: "text-explainer", num: "31", kind: "edit",
-    name: "Text-driven explainer",
-    sub: "Vertical · 90 sec",
+    name: "Talking-head explainer",
+    sub: "Vertical · 69 sec",
     ratio: "9/16",
     poster: "media/posters/text-explainer.webp",
     file: "media/video/text-explainer.mp4",
     embed: null,
-    tags: ["Typography", "Long form", "Motion"],
-    brief: "A minute and a half with no footage at all — the whole thing is type, timing and motion, and it still has to hold attention to the end.",
+    tags: ["Talking head", "Captions", "Motion graphics"],
+    brief: "A 69-second business explainer: one speaker, one room, and an edit that has to keep the viewer watching to the end.",
     did: [
-      "Broke the script into numbered beats so the viewer always knows where they are.",
-      "Gave the piece one visual system — grid, two colours, one typeface — and never broke it.",
-      "Animated each line in on the voice, with enough air between beats to read.",
-      "Kept the longest shot short enough that the cut never stalls."
+      "Put the key points on screen as a numbered list, so the viewer can follow the argument.",
+      "Kept one visual system: white captions, key words in yellow, one typeface.",
+      "Timed the captions, icons and logos to the words they belong to.",
+      "Used zooms and cutaway shots so a single camera angle does not get static."
     ]
   },
 
