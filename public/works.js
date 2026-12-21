@@ -117,7 +117,7 @@ window.WORKS = [
     name: "Product update in motion",
     sub: "StatsAI · 46 sec",
     ratio: "16/9",
-    poster: "media/posters/statsai-themes-motion.webp",
+    poster: "media/posters/statsai-themes-motion.webp?v=2",
     file: "media/video/statsai-themes-motion.mp4",
     embed: null,
     tags: ["Motion design", "UI animation", "Product update"],

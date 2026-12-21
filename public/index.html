@@ -289,6 +289,9 @@ a{color:inherit;text-decoration:none}
   aspect-ratio:4/5;
 }
 .thumb video,.thumb img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+/* видео лежит поверх обложки и видно, только пока играет */
+.thumb video{opacity:0}
+.thumb video.on{opacity:1;transition:opacity .2s}
 .thumb-play{
   position:absolute;right:0.6rem;bottom:0.6rem;z-index:2;
   width:1.9rem;height:1.9rem;border-radius:50%;
@@ -599,7 +602,7 @@ a{color:inherit;text-decoration:none}
   </div>
 </div>
 
-<script src="works.js?v=20261221b"></script>
+<script src="works.js?v=20261221c"></script>
 <script>
 (function(){
   var works = window.WORKS || [];
@@ -636,9 +639,8 @@ a{color:inherit;text-decoration:none}
     var cls = "thumb";
     if (w.file){
       return '<div class="' + cls + '">'
-           +   '<video muted loop playsinline preload="none"'
-           +     (w.poster ? ' poster="' + w.poster + '"' : '')
-           +     ' src="' + w.file + '"></video>'
+           +   (w.poster ? '<img src="' + w.poster + '" alt="" loading="lazy" decoding="async">' : '')
+           +   '<video muted loop playsinline preload="none" src="' + w.file + '"></video>'
            +   '<span class="thumb-play">' + PLAY + '</span></div>';
     }
     if (w.poster){
@@ -765,8 +767,11 @@ a{color:inherit;text-decoration:none}
       if (!v || still) return;
       el.addEventListener("mouseenter", function(){ play(v); });
       el.addEventListener("focus",      function(){ play(v); });
-      el.addEventListener("mouseleave", function(){ v.pause(); v.currentTime = 0; });
-      el.addEventListener("blur",       function(){ v.pause(); v.currentTime = 0; });
+      /* курсор ушёл — прячем видео, под ним обложка (первый кадр видео бывает чёрным) */
+      function stop(){ v.classList.remove("on"); v.pause(); v.currentTime = 0; }
+      v.addEventListener("playing", function(){ v.classList.add("on"); });
+      el.addEventListener("mouseleave", stop);
+      el.addEventListener("blur",       stop);
     });
 
     /* на тач-экране курсора нет — играем то, что попало в кадр */
