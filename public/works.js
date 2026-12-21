@@ -41,20 +41,20 @@ window.WORKS = [
   },
 
   {
-    slug: "statsai-themes-motion", num: "02", kind: "edit",
-    name: "Product update in motion",
-    sub: "StatsAI · 46 sec",
-    ratio: "16/9",
-    poster: "media/posters/statsai-themes-motion.webp",
-    file: "media/video/statsai-themes-motion.mp4",
+    slug: "creatine-podcast-cut", num: "02", kind: "edit",
+    name: "Podcast cut-down",
+    sub: "Instagram Reels · 35 sec",
+    ratio: "9/16",
+    poster: "media/posters/creatine-podcast-cut.webp",
+    file: "media/video/creatine-podcast-cut.mp4",
     embed: null,
-    tags: ["Motion design", "UI animation", "Product update"],
-    brief: "A 46-second update video for StatsAI, a trading journal: 14 new themes, a background editor and faster theme switching, all shown through the interface itself.",
+    tags: ["Reframing", "Hook", "Captions"],
+    brief: "A long podcast reduced to the one answer worth clipping, with an opening built to stop the scroll before the talking starts.",
     did: [
-      "Opened on a moving wall of themes, so the size of the update is clear at once.",
-      "Gave each theme its own short moment with a name, and kept the headline in one place so it stays readable.",
-      "Zoomed into the settings and outlined the controls in green, so the viewer sees where to click.",
-      "Closed on the logo and one line asking for bugs and ideas."
+      "Found the clip inside the episode — the claim, the reason, the turn — and cut around it.",
+      "Opened on a graphic hook so the first second promises what the clip delivers.",
+      "Reframed the horizontal footage to vertical, cutting between the angles on the beats.",
+      "Set big captions on the key words so the clip works muted in the feed."
     ]
   },
 
@@ -113,20 +113,20 @@ window.WORKS = [
   },
 
   {
-    slug: "creatine-podcast-cut", num: "06", kind: "edit",
-    name: "Podcast cut-down",
-    sub: "Instagram Reels · 35 sec",
-    ratio: "9/16",
-    poster: "media/posters/creatine-podcast-cut.webp",
-    file: "media/video/creatine-podcast-cut.mp4",
+    slug: "statsai-themes-motion", num: "06", kind: "edit",
+    name: "Product update in motion",
+    sub: "StatsAI · 46 sec",
+    ratio: "16/9",
+    poster: "media/posters/statsai-themes-motion.webp",
+    file: "media/video/statsai-themes-motion.mp4",
     embed: null,
-    tags: ["Reframing", "Hook", "Captions"],
-    brief: "A long podcast reduced to the one answer worth clipping, with an opening built to stop the scroll before the talking starts.",
+    tags: ["Motion design", "UI animation", "Product update"],
+    brief: "A 46-second update video for StatsAI, a trading journal: 14 new themes, a background editor and faster theme switching, all shown through the interface itself.",
     did: [
-      "Found the clip inside the episode — the claim, the reason, the turn — and cut around it.",
-      "Opened on a graphic hook so the first second promises what the clip delivers.",
-      "Reframed the horizontal footage to vertical, cutting between the angles on the beats.",
-      "Set big captions on the key words so the clip works muted in the feed."
+      "Opened on a moving wall of themes, so the size of the update is clear at once.",
+      "Gave each theme its own short moment with a name, and kept the headline in one place so it stays readable.",
+      "Zoomed into the settings and outlined the controls in green, so the viewer sees where to click.",
+      "Closed on the logo and one line asking for bugs and ideas."
     ]
   },
 
