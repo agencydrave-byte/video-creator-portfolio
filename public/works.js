@@ -2,9 +2,9 @@
    СПИСОК РАБОТ — единственное место, где они описаны.
    Отсюда страница берёт карточки, кнопки-фильтры и окно просмотра.
 
-   Порядок на странице: motion design, потом сделанное через ИИ, потом чистый монтаж.
+   Порядок на странице: монтаж и motion design одним разделом, потом сделанное через ИИ.
 
-   kind:   "motion" — motion design, "ai" — сделано через ИИ, "edit" — чистый монтаж
+   kind:   "edit" — монтаж и motion design, "ai" — сделано через ИИ
    ratio:  "9/16" вертикальное, "16/9" горизонтальное
    file:   видео в public/media/video/ (mp4, до 25 МиБ — предел Cloudflare)
    poster: кадр-превью в public/media/posters/
@@ -19,10 +19,29 @@
 
 window.WORKS = [
 
-  /* ─────────────── MOTION DESIGN ─────────────── */
+  /* ─────────────── МОНТАЖ И MOTION DESIGN ─────────────── */
 
   {
-    slug: "statsai-themes-motion", num: "01", kind: "motion",
+    slug: "lume-ai-films-reel", num: "01", kind: "edit",
+    name: "Three rules for AI films",
+    sub: "Test task · School by Lume · 40 sec",
+    ratio: "9/16",
+    poster: "media/posters/lume-ai-films-reel.webp",
+    file: "media/video/lume-ai-films-reel.mp4",
+    embed: null,
+    tags: ["Talking head", "Word-by-word captions", "Sound design"],
+    brief: "A 40-second ad reel cut as a test task for School by Lume, a course on AI filmmaking. The voice-over and footage were theirs; the edit, the graphics and the sound are mine. Every rule the speaker names is shown on screen as he says it.",
+    did: [
+      "Opened on the speaker's face, then cut to six shots where the word \"different\" changes its look every time, just like the character it describes.",
+      "Split the screen for rule one: the character sheet on top, the same character in the film below.",
+      "Turned the last frame of one shot into the first frame of the next for rule two, so the viewer sees the trick itself.",
+      "Dropped 12 of 30 frames from a wall of takes for rule three, which is exactly the 40% he talks about.",
+      "Captioned it word by word and put a sound on the key moves, with the voice always on top of the music."
+    ]
+  },
+
+  {
+    slug: "statsai-themes-motion", num: "02", kind: "edit",
     name: "Product update in motion",
     sub: "StatsAI · 46 sec",
     ratio: "16/9",
@@ -40,7 +59,7 @@ window.WORKS = [
   },
 
   {
-    slug: "promin-voice-panel", num: "02", kind: "motion",
+    slug: "promin-voice-panel", num: "03", kind: "edit",
     name: "Voice on wood, motion only",
     sub: "Client: PROMIN Laser Studio · 28 sec",
     ratio: "9/16",
@@ -58,7 +77,7 @@ window.WORKS = [
   },
 
   {
-    slug: "promin-voice-panel-footage", num: "03", kind: "motion",
+    slug: "promin-voice-panel-footage", num: "04", kind: "edit",
     name: "Voice on wood, footage + motion",
     sub: "Client: PROMIN Laser Studio · 29 sec",
     ratio: "9/16",
@@ -76,7 +95,7 @@ window.WORKS = [
   },
 
   {
-    slug: "journal-motion-reel", num: "04", kind: "motion",
+    slug: "journal-motion-reel", num: "05", kind: "edit",
     name: "App promo, motion only",
     sub: "Vertical · 24 sec",
     ratio: "9/16",
@@ -93,10 +112,190 @@ window.WORKS = [
     ]
   },
 
+  {
+    slug: "creatine-podcast-cut", num: "06", kind: "edit",
+    name: "Podcast cut-down",
+    sub: "Instagram Reels · 35 sec",
+    ratio: "9/16",
+    poster: "media/posters/creatine-podcast-cut.webp",
+    file: "media/video/creatine-podcast-cut.mp4",
+    embed: null,
+    tags: ["Reframing", "Hook", "Captions"],
+    brief: "A long podcast reduced to the one answer worth clipping, with an opening built to stop the scroll before the talking starts.",
+    did: [
+      "Found the clip inside the episode — the claim, the reason, the turn — and cut around it.",
+      "Opened on a graphic hook so the first second promises what the clip delivers.",
+      "Reframed the horizontal footage to vertical, cutting between the angles on the beats.",
+      "Set big captions on the key words so the clip works muted in the feed."
+    ]
+  },
+
+  {
+    slug: "sunset-motivation", num: "07", kind: "edit",
+    name: "Sunset motivation reel",
+    sub: "Instagram Reels · 40 sec",
+    ratio: "9/16",
+    poster: "media/posters/sunset-motivation.webp",
+    file: "media/video/sunset-motivation.mp4",
+    embed: null,
+    tags: ["Vertical", "Captions", "Music sync"],
+    brief: "A spoken idea carried by footage that was never shot for it. The picture sets the mood, the captions carry the meaning, and the two have to land at the same moment.",
+    did: [
+      "Picked shots that match the line being spoken, not just the pretty ones.",
+      "Timed every caption change to the voice, so the viewer reads at the speed of speech.",
+      "Highlighted the key words in colour — the point survives with the sound off.",
+      "Graded the clips into one warm look and cut the music to the same beat."
+    ]
+  },
+
+  {
+    slug: "talking-head-grid", num: "08", kind: "edit",
+    name: "Talking head on a grid",
+    sub: "Instagram Reels · 30 sec",
+    ratio: "9/16",
+    poster: "media/posters/talking-head-grid.webp",
+    file: "media/video/talking-head-grid.mp4",
+    embed: null,
+    tags: ["Reframing", "Captions", "Repost format"],
+    brief: "Horizontal source footage that had to live in a vertical feed without black bars and without cropping the speaker out of frame.",
+    did: [
+      "Set the speaker in a framed window over a moving grid, so the vertical space works instead of sitting empty.",
+      "Cut out the pauses and restarts — the thought runs straight through.",
+      "Added captions in the account's own style and a line pointing to the channel in the profile.",
+      "Kept the voice level even across the whole cut."
+    ]
+  },
+
+  {
+    slug: "creator-talking-head", num: "09", kind: "edit",
+    name: "Creator talking head",
+    sub: "Instagram Reels · 20 sec",
+    ratio: "9/16",
+    poster: "media/posters/creator-talking-head.webp",
+    file: "media/video/creator-talking-head.mp4",
+    embed: null,
+    tags: ["Close-up", "Captions", "Pacing"],
+    brief: "Twenty seconds built from a longer talk: one idea, no filler, close enough that the face does the work.",
+    did: [
+      "Found the single line worth a reel and cut everything that led up to it.",
+      "Hid the joins behind punch-ins so the talk reads as one take.",
+      "Put the key phrase in a highlighted caption at the moment it is said.",
+      "Framed the speaker for vertical with the eyes on the upper third."
+    ]
+  },
+
+  {
+    slug: "text-explainer", num: "10", kind: "edit",
+    name: "Talking-head explainer",
+    sub: "Vertical · 69 sec",
+    ratio: "9/16",
+    poster: "media/posters/text-explainer.webp",
+    file: "media/video/text-explainer.mp4",
+    embed: null,
+    tags: ["Talking head", "Captions", "Motion graphics"],
+    brief: "A 69-second business explainer: one speaker, one room, and an edit that has to keep the viewer watching to the end.",
+    did: [
+      "Put the key points on screen as a numbered list, so the viewer can follow the argument.",
+      "Kept one visual system: white captions, key words in yellow, one typeface.",
+      "Timed the captions, icons and logos to the words they belong to.",
+      "Used zooms and cutaway shots so a single camera angle does not get static."
+    ]
+  },
+
+  {
+    slug: "quiet-lifestyle", num: "11", kind: "edit",
+    name: "Quiet lifestyle reel",
+    sub: "Instagram Reels · 25 sec",
+    ratio: "9/16",
+    poster: "media/posters/quiet-lifestyle.webp",
+    file: "media/video/quiet-lifestyle.mp4",
+    embed: null,
+    tags: ["Soft grade", "Ambience", "Captions"],
+    brief: "A calm, slow format where the edit has to stay invisible: cuts you notice would break the mood the footage is selling.",
+    did: [
+      "Cut on movement rather than on the beat, so nothing jumps.",
+      "Graded everything into one soft, warm palette with the highlights pulled back.",
+      "Kept the captions small and low-contrast to match the footage.",
+      "Chose music that sits under the room sound instead of covering it."
+    ]
+  },
+
+  {
+    slug: "bw-portrait", num: "12", kind: "edit",
+    name: "Black and white cut",
+    sub: "TikTok · 15 sec",
+    ratio: "9/16",
+    poster: "media/posters/bw-portrait.webp",
+    file: "media/video/bw-portrait.mp4",
+    embed: null,
+    tags: ["Mono grade", "Portrait", "Short form"],
+    brief: "Phone footage shot in a hallway, turned into something that looks deliberate.",
+    did: [
+      "Took it to black and white to lose the mixed indoor colour that gave the phone away.",
+      "Cut the clip to the moment that actually carries it and dropped the rest.",
+      "Kept the grain so it reads as a choice rather than as bad light.",
+      "Framed the portrait so the empty side of the frame is doing something."
+    ]
+  },
+
+  {
+    slug: "movie-meme", num: "13", kind: "edit",
+    name: "Movie meme cut",
+    sub: "TikTok · 20 sec",
+    ratio: "9/16",
+    poster: "media/posters/movie-meme.webp",
+    file: "media/video/movie-meme.mp4",
+    embed: null,
+    tags: ["Meme format", "Captions", "Timing"],
+    brief: "A film scene reused as a punchline. The whole job is timing: the caption has to arrive a beat before the reaction.",
+    did: [
+      "Found the exact frame where the joke lands and built the cut backwards from it.",
+      "Set the caption to appear just before the reaction, not with it.",
+      "Rounded the footage into a card so it reads as a quote, not as a rip.",
+      "Trimmed the tail the moment the laugh is over."
+    ]
+  },
+
+  {
+    slug: "trading-recap", num: "14", kind: "edit",
+    name: "Trading recap",
+    sub: "Horizontal · screen recording",
+    ratio: "16/9",
+    poster: "media/posters/trading-recap.webp",
+    file: "media/video/trading-recap.mp4",
+    embed: null,
+    tags: ["Screen capture", "Zoom-ins", "Captions"],
+    brief: "A screen recording of a chart — the hardest kind of footage to keep watchable, because nothing in the frame moves on its own.",
+    did: [
+      "Zoomed into the part of the chart being talked about instead of showing the whole screen.",
+      "Cut out every pause between thoughts so the commentary runs continuously.",
+      "Added captions, since this gets watched without sound more often than not.",
+      "Kept the interface readable at the size it will actually be viewed."
+    ]
+  },
+
+  {
+    slug: "czech-news-explainer", num: "15", kind: "edit",
+    name: "Explainer on a grid",
+    sub: "Instagram Reels · 27 sec",
+    ratio: "9/16",
+    poster: "media/posters/czech-news-explainer.webp",
+    file: "media/video/czech-news-explainer.mp4",
+    embed: null,
+    tags: ["Reframing", "Subtitles", "Inserts"],
+    brief: "A horizontal talk rebuilt for a vertical feed in Czech: the speaker in a window on a moving grid, with the thing he is talking about shown beside him.",
+    did: [
+      "Set the speaker in a framed window so the vertical space is used instead of padded.",
+      "Cut the inserts — the chart, the numbers — in exactly on the words they belong to.",
+      "Subtitled the whole thing in Czech and highlighted the load-bearing words.",
+      "Kept the channel line on screen without letting it fight the captions."
+    ]
+  },
+
   /* ─────────────── СДЕЛАНО ЧЕРЕЗ ИИ ─────────────── */
 
   {
-    slug: "calorie-app-workout-ugc", num: "05", kind: "ai",
+    slug: "calorie-app-workout-ugc", num: "16", kind: "ai",
     name: "Home workout UGC for a calorie app",
     sub: "150K views · Kling 4 · $3",
     ratio: "9/16",
@@ -115,7 +314,7 @@ window.WORKS = [
   },
 
   {
-    slug: "calorie-app-dance-ugc", num: "06", kind: "ai",
+    slug: "calorie-app-dance-ugc", num: "17", kind: "ai",
     name: "Dance class UGC for a calorie app",
     sub: "119K views · Kling 4 · $3",
     ratio: "9/16",
@@ -134,7 +333,7 @@ window.WORKS = [
   },
 
   {
-    slug: "doctor-test-results", num: "07", kind: "ai",
+    slug: "doctor-test-results", num: "18", kind: "ai",
     name: "Doctor reading test results",
     sub: "AI-generated · Seedance 2.5",
     ratio: "9/16",
@@ -152,7 +351,7 @@ window.WORKS = [
   },
 
   {
-    slug: "car-selfie-reel", num: "08", kind: "ai",
+    slug: "car-selfie-reel", num: "19", kind: "ai",
     name: "Captioned selfie reel",
     sub: "AI-generated · spokesperson",
     ratio: "9/16",
@@ -170,7 +369,7 @@ window.WORKS = [
   },
 
   {
-    slug: "sportswear-run-reel", num: "09", kind: "ai",
+    slug: "sportswear-run-reel", num: "20", kind: "ai",
     name: "Sportswear reel",
     sub: "Own concept · sport",
     ratio: "9/16",
@@ -188,7 +387,7 @@ window.WORKS = [
   },
 
   {
-    slug: "outback-car-dialogue", num: "10", kind: "ai",
+    slug: "outback-car-dialogue", num: "21", kind: "ai",
     name: "Outback dashcam dialogue",
     sub: "AI-generated · dark comedy",
     ratio: "9/16",
@@ -206,7 +405,7 @@ window.WORKS = [
   },
 
   {
-    slug: "tennis-product-ugc", num: "11", kind: "ai",
+    slug: "tennis-product-ugc", num: "22", kind: "ai",
     name: "Product UGC cut",
     sub: "AI-generated · UGC ad",
     ratio: "9/16",
@@ -224,7 +423,7 @@ window.WORKS = [
   },
 
   {
-    slug: "snoring-spray-ad", num: "12", kind: "ai",
+    slug: "snoring-spray-ad", num: "23", kind: "ai",
     name: "Animated product ad",
     sub: "Own concept · story ad",
     ratio: "9/16",
@@ -242,7 +441,7 @@ window.WORKS = [
   },
 
   {
-    slug: "interior-mood", num: "13", kind: "ai",
+    slug: "interior-mood", num: "24", kind: "ai",
     name: "Interior mood piece",
     sub: "AI-generated · architecture",
     ratio: "9/16",
@@ -260,7 +459,7 @@ window.WORKS = [
   },
 
   {
-    slug: "logo-reveal-3d", num: "14", kind: "ai",
+    slug: "logo-reveal-3d", num: "25", kind: "ai",
     name: "3D logo reveal",
     sub: "AI-generated · brand mark",
     ratio: "16/9",
@@ -278,7 +477,7 @@ window.WORKS = [
   },
 
   {
-    slug: "sports-drink-spot", num: "15", kind: "ai",
+    slug: "sports-drink-spot", num: "26", kind: "ai",
     name: "Sports drink spot",
     sub: "AI-generated · sport",
     ratio: "9/16",
@@ -296,7 +495,7 @@ window.WORKS = [
   },
 
   {
-    slug: "coffee-machine-spot", num: "16", kind: "ai",
+    slug: "coffee-machine-spot", num: "27", kind: "ai",
     name: "Coffee machine spot",
     sub: "Own concept · product",
     ratio: "16/9",
@@ -314,7 +513,7 @@ window.WORKS = [
   },
 
   {
-    slug: "animated-short", num: "17", kind: "ai",
+    slug: "animated-short", num: "28", kind: "ai",
     name: "Animated short",
     sub: "AI-generated · 3D style",
     ratio: "16/9",
@@ -332,7 +531,7 @@ window.WORKS = [
   },
 
   {
-    slug: "ai-presenter-promo", num: "18", kind: "ai",
+    slug: "ai-presenter-promo", num: "29", kind: "ai",
     name: "Studio promo with a presenter",
     sub: "Own concept · presenter",
     ratio: "16/9",
@@ -350,7 +549,7 @@ window.WORKS = [
   },
 
   {
-    slug: "burger-spot", num: "19", kind: "ai",
+    slug: "burger-spot", num: "30", kind: "ai",
     name: "Food spot: burger",
     sub: "Own concept · food",
     ratio: "16/9",
@@ -368,7 +567,7 @@ window.WORKS = [
   },
 
   {
-    slug: "energy-drink-spot", num: "20", kind: "ai",
+    slug: "energy-drink-spot", num: "31", kind: "ai",
     name: "Energy drink spot",
     sub: "Own concept · product",
     ratio: "16/9",
@@ -386,7 +585,7 @@ window.WORKS = [
   },
 
   {
-    slug: "ugc-kitchen-ad", num: "21", kind: "ai",
+    slug: "ugc-kitchen-ad", num: "32", kind: "ai",
     name: "UGC-style ad",
     sub: "Own concept · spokesperson",
     ratio: "9/16",
@@ -404,7 +603,7 @@ window.WORKS = [
   },
 
   {
-    slug: "masked-podcast", num: "22", kind: "ai",
+    slug: "masked-podcast", num: "33", kind: "ai",
     name: "Masked podcast bit",
     sub: "AI-generated · talking characters",
     ratio: "16/9",
@@ -422,7 +621,7 @@ window.WORKS = [
   },
 
   {
-    slug: "action-bus-scene", num: "23", kind: "ai",
+    slug: "action-bus-scene", num: "34", kind: "ai",
     name: "Action scene",
     sub: "AI-generated · fan edit",
     ratio: "16/9",
@@ -440,7 +639,7 @@ window.WORKS = [
   },
 
   {
-    slug: "shaver-spot", num: "24", kind: "ai",
+    slug: "shaver-spot", num: "35", kind: "ai",
     name: "Product spot: shaver",
     sub: "AI-generated · Veo",
     ratio: "9/16",
@@ -458,7 +657,7 @@ window.WORKS = [
   },
 
   {
-    slug: "lowrider-character", num: "25", kind: "ai",
+    slug: "lowrider-character", num: "36", kind: "ai",
     name: "Animated character",
     sub: "AI-generated · stylised",
     ratio: "9/16",
@@ -476,7 +675,7 @@ window.WORKS = [
   },
 
   {
-    slug: "cinematic-stunt-scene", num: "26", kind: "ai",
+    slug: "cinematic-stunt-scene", num: "37", kind: "ai",
     name: "Cinematic scene",
     sub: "AI-generated · comedy",
     ratio: "16/9",
@@ -494,7 +693,7 @@ window.WORKS = [
   },
 
   {
-    slug: "bathroom-ugc-talk", num: "27", kind: "ai",
+    slug: "bathroom-ugc-talk", num: "38", kind: "ai",
     name: "Spokesperson cut",
     sub: "AI-generated · spokesperson",
     ratio: "9/16",
@@ -508,188 +707,6 @@ window.WORKS = [
       "Generated the speech in pieces and cut out the frames where the lip sync drifts.",
       "Hid the joins behind punch-ins, which is what makes a generated take read as one.",
       "Kept the room light and the mirror reflection consistent across every shot."
-    ]
-  },
-
-  /* ─────────────── МОНТАЖ ─────────────── */
-
-  {
-    slug: "creatine-podcast-cut", num: "28", kind: "edit",
-    name: "Podcast cut-down",
-    sub: "Instagram Reels · 35 sec",
-    ratio: "9/16",
-    poster: "media/posters/creatine-podcast-cut.webp",
-    file: "media/video/creatine-podcast-cut.mp4",
-    embed: null,
-    tags: ["Reframing", "Hook", "Captions"],
-    brief: "A long podcast reduced to the one answer worth clipping, with an opening built to stop the scroll before the talking starts.",
-    did: [
-      "Found the clip inside the episode — the claim, the reason, the turn — and cut around it.",
-      "Opened on a graphic hook so the first second promises what the clip delivers.",
-      "Reframed the horizontal footage to vertical, cutting between the angles on the beats.",
-      "Set big captions on the key words so the clip works muted in the feed."
-    ]
-  },
-
-  {
-    slug: "sunset-motivation", num: "29", kind: "edit",
-    name: "Sunset motivation reel",
-    sub: "Instagram Reels · 40 sec",
-    ratio: "9/16",
-    poster: "media/posters/sunset-motivation.webp",
-    file: "media/video/sunset-motivation.mp4",
-    embed: null,
-    tags: ["Vertical", "Captions", "Music sync"],
-    brief: "A spoken idea carried by footage that was never shot for it. The picture sets the mood, the captions carry the meaning, and the two have to land at the same moment.",
-    did: [
-      "Picked shots that match the line being spoken, not just the pretty ones.",
-      "Timed every caption change to the voice, so the viewer reads at the speed of speech.",
-      "Highlighted the key words in colour — the point survives with the sound off.",
-      "Graded the clips into one warm look and cut the music to the same beat."
-    ]
-  },
-
-  {
-    slug: "talking-head-grid", num: "30", kind: "edit",
-    name: "Talking head on a grid",
-    sub: "Instagram Reels · 30 sec",
-    ratio: "9/16",
-    poster: "media/posters/talking-head-grid.webp",
-    file: "media/video/talking-head-grid.mp4",
-    embed: null,
-    tags: ["Reframing", "Captions", "Repost format"],
-    brief: "Horizontal source footage that had to live in a vertical feed without black bars and without cropping the speaker out of frame.",
-    did: [
-      "Set the speaker in a framed window over a moving grid, so the vertical space works instead of sitting empty.",
-      "Cut out the pauses and restarts — the thought runs straight through.",
-      "Added captions in the account's own style and a line pointing to the channel in the profile.",
-      "Kept the voice level even across the whole cut."
-    ]
-  },
-
-  {
-    slug: "creator-talking-head", num: "31", kind: "edit",
-    name: "Creator talking head",
-    sub: "Instagram Reels · 20 sec",
-    ratio: "9/16",
-    poster: "media/posters/creator-talking-head.webp",
-    file: "media/video/creator-talking-head.mp4",
-    embed: null,
-    tags: ["Close-up", "Captions", "Pacing"],
-    brief: "Twenty seconds built from a longer talk: one idea, no filler, close enough that the face does the work.",
-    did: [
-      "Found the single line worth a reel and cut everything that led up to it.",
-      "Hid the joins behind punch-ins so the talk reads as one take.",
-      "Put the key phrase in a highlighted caption at the moment it is said.",
-      "Framed the speaker for vertical with the eyes on the upper third."
-    ]
-  },
-
-  {
-    slug: "text-explainer", num: "32", kind: "edit",
-    name: "Talking-head explainer",
-    sub: "Vertical · 69 sec",
-    ratio: "9/16",
-    poster: "media/posters/text-explainer.webp",
-    file: "media/video/text-explainer.mp4",
-    embed: null,
-    tags: ["Talking head", "Captions", "Motion graphics"],
-    brief: "A 69-second business explainer: one speaker, one room, and an edit that has to keep the viewer watching to the end.",
-    did: [
-      "Put the key points on screen as a numbered list, so the viewer can follow the argument.",
-      "Kept one visual system: white captions, key words in yellow, one typeface.",
-      "Timed the captions, icons and logos to the words they belong to.",
-      "Used zooms and cutaway shots so a single camera angle does not get static."
-    ]
-  },
-
-  {
-    slug: "quiet-lifestyle", num: "33", kind: "edit",
-    name: "Quiet lifestyle reel",
-    sub: "Instagram Reels · 25 sec",
-    ratio: "9/16",
-    poster: "media/posters/quiet-lifestyle.webp",
-    file: "media/video/quiet-lifestyle.mp4",
-    embed: null,
-    tags: ["Soft grade", "Ambience", "Captions"],
-    brief: "A calm, slow format where the edit has to stay invisible: cuts you notice would break the mood the footage is selling.",
-    did: [
-      "Cut on movement rather than on the beat, so nothing jumps.",
-      "Graded everything into one soft, warm palette with the highlights pulled back.",
-      "Kept the captions small and low-contrast to match the footage.",
-      "Chose music that sits under the room sound instead of covering it."
-    ]
-  },
-
-  {
-    slug: "bw-portrait", num: "34", kind: "edit",
-    name: "Black and white cut",
-    sub: "TikTok · 15 sec",
-    ratio: "9/16",
-    poster: "media/posters/bw-portrait.webp",
-    file: "media/video/bw-portrait.mp4",
-    embed: null,
-    tags: ["Mono grade", "Portrait", "Short form"],
-    brief: "Phone footage shot in a hallway, turned into something that looks deliberate.",
-    did: [
-      "Took it to black and white to lose the mixed indoor colour that gave the phone away.",
-      "Cut the clip to the moment that actually carries it and dropped the rest.",
-      "Kept the grain so it reads as a choice rather than as bad light.",
-      "Framed the portrait so the empty side of the frame is doing something."
-    ]
-  },
-
-  {
-    slug: "movie-meme", num: "35", kind: "edit",
-    name: "Movie meme cut",
-    sub: "TikTok · 20 sec",
-    ratio: "9/16",
-    poster: "media/posters/movie-meme.webp",
-    file: "media/video/movie-meme.mp4",
-    embed: null,
-    tags: ["Meme format", "Captions", "Timing"],
-    brief: "A film scene reused as a punchline. The whole job is timing: the caption has to arrive a beat before the reaction.",
-    did: [
-      "Found the exact frame where the joke lands and built the cut backwards from it.",
-      "Set the caption to appear just before the reaction, not with it.",
-      "Rounded the footage into a card so it reads as a quote, not as a rip.",
-      "Trimmed the tail the moment the laugh is over."
-    ]
-  },
-
-  {
-    slug: "trading-recap", num: "36", kind: "edit",
-    name: "Trading recap",
-    sub: "Horizontal · screen recording",
-    ratio: "16/9",
-    poster: "media/posters/trading-recap.webp",
-    file: "media/video/trading-recap.mp4",
-    embed: null,
-    tags: ["Screen capture", "Zoom-ins", "Captions"],
-    brief: "A screen recording of a chart — the hardest kind of footage to keep watchable, because nothing in the frame moves on its own.",
-    did: [
-      "Zoomed into the part of the chart being talked about instead of showing the whole screen.",
-      "Cut out every pause between thoughts so the commentary runs continuously.",
-      "Added captions, since this gets watched without sound more often than not.",
-      "Kept the interface readable at the size it will actually be viewed."
-    ]
-  },
-
-  {
-    slug: "czech-news-explainer", num: "37", kind: "edit",
-    name: "Explainer on a grid",
-    sub: "Instagram Reels · 27 sec",
-    ratio: "9/16",
-    poster: "media/posters/czech-news-explainer.webp",
-    file: "media/video/czech-news-explainer.mp4",
-    embed: null,
-    tags: ["Reframing", "Subtitles", "Inserts"],
-    brief: "A horizontal talk rebuilt for a vertical feed in Czech: the speaker in a window on a moving grid, with the thing he is talking about shown beside him.",
-    did: [
-      "Set the speaker in a framed window so the vertical space is used instead of padded.",
-      "Cut the inserts — the chart, the numbers — in exactly on the words they belong to.",
-      "Subtitled the whole thing in Czech and highlighted the load-bearing words.",
-      "Kept the channel line on screen without letting it fight the captions."
     ]
   },
 ];
