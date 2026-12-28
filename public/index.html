@@ -3,290 +3,315 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Danylo Korobko — motion design, video editing and AI ads</title>
-<meta name="claude:search" content="Portfolio of a video editor and motion designer. The first screen is a green screen: the backdrop behind the portrait changes with a draggable editing timeline. Below it are view counts, a gallery of moving previews and contacts. Black and green.">
-<meta name="description" content="Motion design, video editing and AI ads. Two AI clips with 270K views on YouTube Shorts.">
-<meta name="theme-color" content="#060a08">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%231fcf7c'/%3E%3Cpath d='M12 9l12 7-12 7z' fill='%23060a08'/%3E%3C/svg%3E">
-<link rel="preload" href="fonts/anticva.woff" as="font" type="font/woff" crossorigin>
-<link rel="preload" href="media/hero/me.webp" as="image">
+<title>Danylo Korobko, motion design and video editing</title>
+<meta name="description" content="Portfolio of Danylo Korobko: motion design, video editing and AI ads. Two AI clips with 270K views on YouTube Shorts.">
+<meta name="theme-color" content="#e9ece7">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230d120f'/%3E%3Cpath d='M12 9l12 7-12 7z' fill='%231fcf7c'/%3E%3C/svg%3E">
+<link rel="preload" href="fonts/archivo-x.woff" as="font" type="font/woff" crossorigin>
+<link rel="preload" href="fonts/intertight.woff" as="font" type="font/woff" crossorigin>
+<link rel="stylesheet" href="vendor/rb.css?v=1">
 <style>
-@font-face{font-family:Anticva;src:url(fonts/anticva.woff) format("woff");font-display:swap}
-@font-face{font-family:Vibes;src:url(fonts/greatvibes.woff) format("woff");font-display:swap}
+@font-face{font-family:"Archivo X";src:url(fonts/archivo-x.woff) format("woff");font-weight:900;font-display:swap}
 @font-face{font-family:"Inter Tight";src:url(fonts/intertight.woff) format("woff");font-weight:100 900;font-display:swap}
-
 :root{
-  color-scheme:dark;
-  --black:#060a08;
-  --raise:#111714;
-  --line:#26302b;
-  --white:#f3f5f2;
-  --soft:#a3b0a9;
-  --green:#1fcf7c;
-  --gut:clamp(1rem,3.4vw,3rem);
-  --out:cubic-bezier(.16,1,.3,1);
+  color-scheme:light;
+  --paper:#e9ece7; --ink:#0d120f; --bone:#f4f6f3; --soft:#565e59; --dim:#9aa59f;
+  --green:#1fcf7c; --deep:#0b7a42;
+  --gut:clamp(1rem,4vw,4rem); --out:cubic-bezier(.16,1,.3,1);
 }
 *{margin:0;padding:0;box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth;background:var(--black)}
-body{background:var(--black);color:var(--white);font:400 1rem/1.5 "Inter Tight","Segoe UI",system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:clip}
+html{scroll-behavior:smooth;background:var(--ink)}
+body{color:var(--ink);font:400 1.0625rem/1.5 "Inter Tight","Segoe UI",system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:clip}
 img,video{display:block}
 a{color:inherit;text-decoration:none}
 button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;text-align:left}
+ul{list-style:none}
 svg{width:1.15em;height:1.15em;fill:currentColor;flex:none}
-:focus-visible{outline:2px solid var(--green);outline-offset:3px;border-radius:4px}
-::selection{background:var(--green);color:var(--black)}
-.display{font-family:Anticva,"Times New Roman",serif;font-weight:400;line-height:.86;text-transform:uppercase}
-.script{font-family:Vibes,cursive;font-weight:400;text-transform:none;line-height:1}
+:focus-visible{outline:3px solid var(--deep);outline-offset:4px}
+.black :focus-visible,dialog :focus-visible{outline-color:var(--green)}
+::selection{background:var(--green);color:var(--ink)}
 
-.btn{display:inline-flex;align-items:center;gap:.6rem;min-height:3rem;padding:0 1.35rem;border-radius:6px;font-weight:600;white-space:nowrap;transition:background-color .2s,color .2s,transform .15s var(--out)}
+/* две бумаги: светлая с сеткой и чёрная; каждая следующая лежит рваным краем на предыдущей */
+.paper,.black{position:relative;padding:clamp(4.5rem,9vw,8.5rem) var(--gut)}
+.paper{--cell:rgb(13 18 15/.055);--bg:linear-gradient(var(--cell) 1px,transparent 1px) 0 0/28px 28px,linear-gradient(90deg,var(--cell) 1px,transparent 1px) 0 0/28px 28px,url(media/art/paper.webp) 50% 0/1600px var(--paper);background:var(--bg)}
+.black{--bg:url(media/art/black.webp) 50% 0/1600px var(--ink);background:var(--bg);color:var(--bone)}
+.torn{--e:74px;--tx:30% 0;background:none;isolation:isolate}
+.torn::after{content:"";position:absolute;z-index:-1;inset:calc(var(--e)*-1) 0 0;background:var(--bg);pointer-events:none;
+  -webkit-mask:url(media/art/tear-mask.webp) var(--tx)/2400px 76px repeat-x,linear-gradient(#000 0 0) 0 75px/100% calc(100% - 75px) no-repeat;mask:url(media/art/tear-mask.webp) var(--tx)/2400px 76px repeat-x,linear-gradient(#000 0 0) 0 75px/100% calc(100% - 75px) no-repeat}
+.torn::before{content:"";position:absolute;z-index:3;left:0;right:0;top:calc(var(--e)*-1);height:76px;background:url(media/art/tear.webp) var(--tx)/2400px 76px repeat-x;pointer-events:none}
+.paper.torn{--tx:72% 0}
+.in{max-width:92rem;margin:0 auto}
+
+/* заголовок парой, как в ролике-знакомстве: тихая строка и громкая */
+.x{font-family:"Archivo X","Arial Black",sans-serif;font-weight:900;text-transform:uppercase;letter-spacing:-.02em;line-height:.92}
+.duo small{display:block;font:400 clamp(1.5rem,3.1vw,2.9rem)/1.1 "Inter Tight",sans-serif;letter-spacing:-.045em;margin-bottom:.12em}
+.duo .x{display:block;font-size:clamp(2.35rem,7.4vw,7rem)}
+.sub{color:var(--soft)}
+.black .sub{color:var(--dim)}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.6rem;min-height:3.25rem;padding:0 1.5rem;background:var(--ink);color:var(--bone);font-weight:600;white-space:nowrap;transition:background-color .2s,color .2s,transform .15s var(--out)}
+.btn:hover{background:var(--deep)}
 .btn:active{transform:scale(.97)}
+.black .btn{background:var(--bone);color:var(--ink)}
+.black .btn:hover{background:var(--green)}
 
-/* ───────── ПЕРВЫЙ ЭКРАН: зелёный экран ───────── */
-.hero{--strip:clamp(3rem,7.5svh,4.25rem);--ink:var(--white);--name2:var(--green);position:relative;height:100svh;min-height:20rem;overflow:hidden;background:var(--green);color:var(--ink);display:flex;flex-direction:column;isolation:isolate}
-.hero.green{--ink:var(--black);--name2:var(--black)}
-.bg{position:absolute;inset:-1.5%;z-index:-3}
-.bg video{width:100%;height:100%;object-fit:cover}
-.shade{position:absolute;inset:0;z-index:-2;background:linear-gradient(90deg,rgb(6 10 8/.82) 0,rgb(6 10 8/.66) 40%,rgb(6 10 8/.5) 55%,rgb(6 10 8/0) 76%),linear-gradient(180deg,rgb(6 10 8/.72) 0,rgb(6 10 8/0) 22%)}
-.hero.green .shade{opacity:0}
-
-.nav{position:relative;z-index:4;display:flex;justify-content:flex-end;gap:clamp(1.25rem,3vw,2.5rem);padding:1rem var(--gut);font-weight:500}
+/* ───────── ОБЛОЖКА ───────── */
+.hero{padding-top:1.1rem;padding-bottom:clamp(10rem,21vw,20rem);overflow:clip}
+.nav{display:flex;justify-content:flex-end;gap:clamp(1.1rem,2.6vw,2.25rem);font-weight:500}
 .nav a{display:inline-flex;align-items:center;min-height:2.75rem}
-.nav a:hover{text-decoration:underline;text-underline-offset:.35em;text-decoration-thickness:2px}
+.nav a:hover{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:.35em}
+.cover{container-type:inline-size;margin-top:clamp(1.5rem,4vw,3.5rem)}
+.over{display:flex;justify-content:space-between;font:900 clamp(.75rem,2cqw,1.9rem)/1 "Archivo X",sans-serif;text-transform:uppercase;letter-spacing:-.01em;margin-bottom:.45em}
+.word{position:relative;font-size:13.28cqw;line-height:.86;white-space:nowrap;height:.86em}
+.word .split{white-space:nowrap!important;overflow:hidden!important;line-height:.86;padding-top:.02em}
+.ghost{position:absolute;inset:0;visibility:hidden;pointer-events:none}
+.js .word>#word:empty{visibility:hidden}
+#sticker{position:absolute;inset:0 0 auto;height:46rem;z-index:4;pointer-events:none}
+.peel{position:absolute;z-index:3;left:60.8cqw;top:calc(100% + 3.1cqw);display:flex;align-items:flex-start;gap:.5rem;font:500 clamp(.9375rem,1.3cqw,1.125rem)/1 "Inter Tight",sans-serif;letter-spacing:0;text-transform:none}
+.peel svg{width:2.4em;height:2.6em;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;margin-top:-.6em}
+.peel span{padding-top:1.1em}
 
-.stage{position:relative;flex:1;min-height:0}
-.me{position:absolute;z-index:2;bottom:0;left:73%;height:min(100%,54rem);aspect-ratio:888/1019;transform:translateX(-50%)}
-.me img{width:100%;height:100%;object-fit:contain;object-position:50% 100%}
-.name{position:absolute;z-index:1;left:var(--gut);top:12%;font-size:min(13.9vw,31svh)}
-.name .script{display:block;font-size:.62em;margin:-.1em 0 0 .82em;color:var(--name2)}
-@keyframes up{from{transform:translateY(7%)}}
-@keyframes in{from{transform:translateY(24%);opacity:0}}
-.me img{animation:up .9s var(--out)}
-.name>span{display:block;animation:in .8s var(--out) backwards}
-.name>.script{animation-delay:.09s}
-.intro{position:absolute;z-index:3;left:var(--gut);bottom:calc(4.35rem + var(--strip) + clamp(1.25rem,5svh,3rem));max-width:25rem}
-.intro p{font-size:clamp(1.15rem,1.65vw,1.5rem);line-height:1.3;font-weight:500;text-wrap:balance}
-.acts{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.25rem}
-.acts .btn:first-child{background:var(--green);color:var(--black)}
-.acts .btn:first-child:hover{background:var(--white)}
-.acts .btn:last-child{box-shadow:inset 0 0 0 2px var(--ink)}
-.acts .btn:last-child:hover{background:var(--ink);color:var(--black)}
-.hero.green .acts .btn:first-child{background:var(--black);color:var(--white)}
-.hero.green .acts .btn:last-child:hover{color:var(--white)}
+.about{display:grid;grid-template-columns:minmax(9rem,.55fr) minmax(0,1.35fr) minmax(0,1.1fr);gap:clamp(2rem,5vw,5.5rem);margin-top:clamp(5.5rem,10vw,10rem);align-items:start}
+.sel{position:relative;border:1.5px solid var(--deep);padding:.6rem .4rem 0;background:rgb(255 255 255/.35)}
+.sel img{width:100%;height:auto}
+.sel i{position:absolute;width:9px;height:9px;background:#fff;border:1.5px solid var(--deep)}
+.sel i:nth-of-type(1){left:-5px;top:-5px}.sel i:nth-of-type(2){left:calc(50% - 5px);top:-5px}.sel i:nth-of-type(3){right:-5px;top:-5px}.sel i:nth-of-type(4){left:-5px;top:calc(50% - 5px)}.sel i:nth-of-type(5){right:-5px;top:calc(50% - 5px)}.sel i:nth-of-type(6){left:-5px;bottom:-5px}.sel i:nth-of-type(7){left:calc(50% - 5px);bottom:-5px}.sel i:nth-of-type(8){right:-5px;bottom:-5px}
+.hi small{display:block;font-weight:400;font-size:clamp(1.6rem,2.9vw,2.75rem);line-height:1;letter-spacing:-.045em}
+.hi b{display:block;font-size:clamp(4rem,8.7vw,8.25rem);line-height:.86;font-weight:800;letter-spacing:-.065em;margin-left:-.04em}
+.hello p{font-size:clamp(1.15rem,1.55vw,1.45rem);line-height:1.42;margin:1.6rem 0 1.75rem;max-width:26em;text-wrap:pretty}
+.acts{display:flex;flex-wrap:wrap;gap:.75rem}
+.h3{font-size:clamp(1.25rem,1.9vw,1.8rem);margin-bottom:1.1rem}
+.apps{display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem .75rem;margin-bottom:clamp(2.25rem,4vw,3.5rem);max-width:26rem}
+.apps li{font-size:.875rem;line-height:1.2;font-weight:500}
+.apps b{display:grid;place-items:center;aspect-ratio:1;width:min(100%,4.25rem);margin-bottom:.5rem;border-radius:22%;background:var(--ink);color:var(--green);font:900 1.3rem/1 "Archivo X",sans-serif;letter-spacing:-.03em}
+.exp li{display:grid;grid-template-columns:6.2rem 1fr;padding:.6rem 0;border-top:1.5px solid var(--ink);line-height:1.35}
+.exp li:last-child{border-bottom:1.5px solid var(--ink)}
+.exp b{font-weight:700}
+.exp span i{display:block;font-style:normal;color:var(--soft)}
 
-/* монтажная линейка: положение бегунка = время фонового ролика */
-.tl{position:relative;z-index:4;background:var(--black);color:var(--white);padding:.6rem var(--gut) 1rem}
-.tl-row{display:flex;align-items:center;gap:.9rem;height:2.75rem}
-.tl-play{display:grid;place-items:center;width:2.75rem;height:2.75rem;margin-left:-.75rem}
-.tl-play:hover,.tl-watch:hover{color:var(--green)}
-.tl-name{font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.tl-watch{display:inline-flex;align-items:center;gap:.4rem;min-height:2.75rem;font-weight:600;color:var(--green);white-space:nowrap}
-.tl-watch:hover{color:var(--white)}
-.tl-watch.off{visibility:hidden}
-.tl-now{display:flex;align-items:center;gap:.9rem}
-.tl-now .tl-name{min-width:12.5rem}
-.tl-hint{margin-left:auto;color:var(--soft);font-size:.9375rem;white-space:nowrap}
-.strip{position:relative;display:flex;gap:3px;height:var(--strip);cursor:grab;touch-action:pan-y;user-select:none;-webkit-user-select:none}
-.strip:active{cursor:grabbing}
-.clip{position:relative;background:var(--green) 0 50%/auto 100% repeat-x;border-radius:3px;overflow:hidden}
-.clip::after{content:"";position:absolute;inset:0;background:var(--black);opacity:.62;transition:opacity .2s}
-.clip.on::after{opacity:0}
-.clip.g::after{opacity:.35}
-.clip.g.on::after{opacity:0}
-.head{position:absolute;top:-.4rem;bottom:-.4rem;left:0;width:3px;margin-left:-1.5px;background:var(--white);pointer-events:none;will-change:transform}
-.head::before{content:"";position:absolute;top:50%;left:50%;width:24px;height:30px;margin:-15px 0 0 -12px;border-radius:5px;background:repeating-linear-gradient(90deg,var(--black) 0 1.5px,transparent 1.5px 4px) 7px 50%/9.5px 10px no-repeat,var(--white)}
+/* ───────── РВАНАЯ ПОЛОСА С ИМЕНЕМ ───────── */
+.strip{padding:0;height:clamp(15rem,30vw,29rem);z-index:2}
+.strip .loop{position:absolute;inset:0;overflow:hidden;display:flex;align-items:center}
+.strip .loop .curved-loop-jacket{min-height:0;height:100%}
+.strip .loop svg{width:100%;height:auto;font-family:"Archivo X",sans-serif}
+.strip .cut{position:absolute;z-index:4;left:50%;bottom:0;height:134%;width:auto;transform:translateX(-50%);pointer-events:none;user-select:none}
 
-/* ───────── ИТОГ ───────── */
-.sec{padding:clamp(4rem,9vw,8rem) var(--gut)}
-.result{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:clamp(2rem,5vw,5rem);align-items:center;max-width:100rem;margin:0 auto}
-.big{font-size:clamp(7rem,18.4vw,19.5rem);color:var(--green);line-height:.8;margin-left:-.03em}
-.result p{font-size:clamp(1.25rem,2.1vw,1.9rem);line-height:1.25;font-weight:500;margin-top:clamp(1.25rem,3vw,2.5rem);max-width:21em;text-wrap:balance}
-.pair{display:grid;grid-template-columns:1fr 1fr;gap:clamp(.6rem,1.2vw,1rem)}
-.pair .cap b{font-size:clamp(1.25rem,1.8vw,1.6rem);line-height:1.2}
-
-/* ───────── РАБОТЫ ───────── */
-.work{max-width:104rem;margin:0 auto;padding-top:0;scroll-margin-top:2rem}
-.work-top{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:1.25rem 2rem;margin-bottom:clamp(1.25rem,2.5vw,2rem)}
-.h2{font-size:clamp(3.5rem,9vw,8.5rem)}
-.tabs{display:flex;gap:clamp(1rem,2vw,1.75rem)}
-.tabs button{min-height:2.75rem;font-weight:600;color:var(--soft);border-bottom:2px solid transparent;transition:color .2s,border-color .2s;white-space:nowrap}
-.tabs button:hover{color:var(--white)}
-.tabs [aria-pressed=true]{color:var(--white);border-color:var(--green)}
-/* ряды без обрезки: ширина карточки пропорциональна формату ролика, высота в ряду одна */
-.gridbox{container-type:inline-size}
-.grid{--h:24.6cqw;display:flex;flex-wrap:wrap;align-items:flex-start;gap:clamp(1.25rem,2vw,2rem) clamp(.6rem,1vw,1rem)}
-.grid::after{content:"";flex:999 0 0}
-.grid.full::after{content:none}
-.grid .card:nth-child(n+13){--h:26cqw}
-.card{flex:var(--r) 1 calc(var(--r)*var(--h));display:block}
-.shot{position:relative;display:block;aspect-ratio:var(--r);border-radius:6px;overflow:hidden;background:var(--raise)}
+/* ───────── ФОТОКАРТОЧКА: белая рамка, сзади пластина металла и жёсткая тень ───────── */
+.clients{z-index:3}
+.row{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(1.75rem,3.2vw,3.5rem);margin-top:clamp(2.5rem,5vw,4.5rem)}
+.pic{position:relative;display:block;width:100%;z-index:0}
+.frame{position:relative;display:block;rotate:var(--t,0deg);transition:rotate .35s var(--out)}
+.shot{position:relative;display:block;aspect-ratio:var(--r);border:clamp(5px,.55vw,8px) solid #fafbf9;background:var(--ink);overflow:hidden}
 .shot img,.shot video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .shot video{opacity:0}
 .shot video.on{opacity:1}
-.shot::after{content:"";position:absolute;inset:0;border-radius:6px;box-shadow:inset 0 0 0 3px var(--green);opacity:0;transition:opacity .18s}
-.card:hover .shot::after,.card:focus-visible .shot::after{opacity:1}
-.cap{display:block;padding-top:.7rem;line-height:1.35}
-.cap b{display:block;font-weight:600}
-.cap i{display:block;font-style:normal;font-size:.9375rem;color:var(--soft)}
-.card.hot .cap i{color:var(--green)}
-.more{display:flex;justify-content:center;width:100%;margin-top:clamp(1.75rem,3vw,2.5rem);min-height:4rem;align-items:center;border-radius:6px;background:var(--raise);font-weight:600;transition:background-color .2s,color .2s}
-.more:hover{background:var(--green);color:var(--black)}
-.more[hidden]{display:none}
+.plated .frame::before{content:"";position:absolute;z-index:-1;inset:4% -4.5% -2.4% 12%;background:url(media/art/plate.webp) 50% 50%/cover;rotate:calc(var(--t,0deg)*-1.6);box-shadow:8px 8px 0 var(--ink);transition:rotate .35s var(--out)}
+.pic:hover .frame,.pic:focus-visible .frame,.pic:hover .frame::before{rotate:0deg}
+.cap{display:block;padding-top:1.5rem;line-height:1.35}
+.cap b{display:block;font-size:1.1875rem;font-weight:700;letter-spacing:-.015em}
+.cap i{display:block;font-style:normal;color:var(--soft)}
 
-/* ───────── КОНТАКТ: снова зелёный экран ───────── */
-.dm{background:var(--green);color:var(--black);padding:clamp(4rem,8vw,7rem) var(--gut) 1.5rem}
-.dm ::selection{background:var(--black);color:var(--green)}
-.dm :focus-visible{outline-color:var(--black)}
-.dm-in{max-width:100rem;margin:0 auto;display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(2rem,5vw,5rem);align-items:center}
-.dm h2{font-size:clamp(9rem,25vw,25rem)}
-.dm h2 .script{font-size:.62em;color:var(--white);display:block;margin:-.52em 0 0 .95em}
-.bubble{background:var(--black);color:var(--white);border-radius:1.75rem 1.75rem .4rem 1.75rem;padding:clamp(1.25rem,2.4vw,2.25rem);font-size:clamp(1.25rem,2.1vw,1.9rem);line-height:1.3;font-weight:500}
-.dm .acts{margin-top:1.25rem;justify-content:flex-end}
-.dm .acts .btn:first-child{background:var(--black);color:var(--white)}
-.dm .acts .btn:first-child:hover{background:var(--white);color:var(--black)}
-.dm .acts .btn:last-child{box-shadow:inset 0 0 0 2px var(--black)}
-.dm .acts .btn:last-child:hover{background:var(--black);color:var(--white)}
-.facts{max-width:100rem;margin:clamp(3rem,7vw,6rem) auto 0;padding-top:1.25rem;border-top:2px solid var(--black);display:flex;flex-wrap:wrap;gap:.5rem 2.5rem;font-weight:500;list-style:none}
+/* ───────── БЫЛО / СТАЛО ───────── */
+.ba{z-index:4}
+.pairs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(1.5rem,2.6vw,2.75rem);margin-top:clamp(2.5rem,5vw,4.5rem)}
+.pair{display:block;width:100%}
+.lab{display:grid;grid-template-columns:1fr 1fr;padding-bottom:.6rem;font-weight:600}
+.lab span:first-child{color:var(--dim);font-weight:500}
+.lab span:last-child{padding-left:.4rem}
+.duel{position:relative;display:block;aspect-ratio:9/8;overflow:hidden;background:#1a211d}
+.duel img,.duel video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.duel::after{content:"";position:absolute;top:0;bottom:0;left:50%;width:4px;margin-left:-2px;background:var(--ink)}
+.pair .cap{padding-top:1rem}
+.pair .cap i{color:var(--dim)}
+
+/* ───────── ИТОГ ───────── */
+.result{z-index:5;padding-top:clamp(3.5rem,7vw,6.5rem)}
+.res{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:clamp(2.5rem,6vw,6rem);align-items:center}
+.big{font-size:clamp(5.4rem,15.4vw,15.5rem);letter-spacing:-.045em;margin-left:-.03em;line-height:.8}
+.res small{display:block;font-weight:400;font-size:clamp(1.5rem,3.1vw,2.9rem);line-height:1.1;letter-spacing:-.045em;margin-bottom:.45em}
+.res p{font-size:clamp(1.25rem,2vw,1.8rem);line-height:1.3;margin-top:1.75rem;max-width:19em;text-wrap:balance}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.4rem,2.6vw,2.6rem);padding-right:.75rem}
+
+.moreh{margin-top:clamp(6rem,11vw,11rem)}
+#polaroids{margin-top:1.5rem;min-height:clamp(12rem,28vw,24rem);display:grid;align-items:center}
+.bounce-cards__card{box-shadow:0 2px 3px rgb(0 0 0/.14),0 14px 26px -10px rgb(0 0 0/.4)}
+.bounce-cards__card--clickable:focus-visible{outline-color:var(--deep)}
+.all{display:flex;justify-content:center;margin-top:2rem}
+#every{margin-top:3rem}
+.tabs{display:flex;flex-wrap:wrap;gap:.25rem 1.75rem;margin-bottom:1.5rem}
+.tabs button{min-height:2.75rem;font-weight:600;color:var(--soft);border-bottom:3px solid transparent}
+.tabs [aria-pressed=true]{color:var(--ink);border-color:var(--deep)}
+.grid{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:2rem 1.1rem;grid-auto-flow:dense}
+.grid .wide{grid-column:span 2}
+.grid .shot{border-width:5px}
+.grid .cap{padding-top:.65rem}
+.grid .cap b{font-size:1rem}
+.grid .cap i{font-size:.9375rem}
+
+/* ───────── КОНТАКТ ───────── */
+.dm{z-index:6;padding-top:clamp(4rem,8vw,7rem);padding-bottom:1.5rem;text-align:center}
+.rows{position:absolute;inset:0;overflow:hidden;pointer-events:none}
+.rows span{display:block;white-space:nowrap;font-weight:800;font-size:clamp(7rem,17vw,16rem);line-height:.98;letter-spacing:-.06em;color:#18201c}
+.rows span:nth-child(even){margin-left:-.9em}
+.disc{position:relative;width:min(34rem,82vw);aspect-ratio:1;margin:0 auto;background:url(media/art/disc.webp) 50%/100%;display:grid;place-items:center}
+.disc h2{font-size:clamp(6rem,15.5vw,14rem);font-weight:800;letter-spacing:-.065em;line-height:.9;white-space:nowrap;margin-top:.18em}
+.disc p{position:absolute;left:0;right:0;top:73%;font-size:clamp(1.05rem,1.8vw,1.5rem);font-weight:500}
+.dm .acts{position:relative;justify-content:center;margin-top:2.25rem}
+.facts{position:relative;display:flex;flex-wrap:wrap;justify-content:center;gap:.35rem 2.25rem;margin-top:clamp(3rem,6vw,5rem);color:var(--dim);font-size:1rem}
 
 /* ───────── ПРОСМОТР ───────── */
-dialog{position:fixed;inset:0;width:100%;height:100%;max-width:none;max-height:none;border:0;background:var(--black);color:var(--white);overflow:auto;overscroll-behavior:contain}
-dialog::backdrop{background:var(--black)}
-.view{min-height:100%;display:grid;grid-template-columns:minmax(0,auto) minmax(16rem,24rem);justify-content:center;gap:clamp(1.5rem,4vw,4rem);align-items:center;padding:1.25rem var(--gut);cursor:default}
+dialog{position:fixed;inset:0;width:100%;height:100%;max-width:none;max-height:none;border:0;background:var(--ink);color:var(--bone);overflow:auto;overscroll-behavior:contain}
+.view{min-height:100%;display:grid;grid-template-columns:minmax(0,auto) minmax(16rem,24rem);justify-content:center;gap:clamp(1.5rem,4vw,4rem);align-items:center;padding:1.25rem var(--gut)}
 .screen{display:grid;place-items:center}
-.screen video{max-width:100%;max-height:calc(100svh - 2.5rem);border-radius:6px;background:#000}
-.about h3{font-size:clamp(1.5rem,2.4vw,2.25rem);line-height:1.1;font-weight:600;letter-spacing:-.015em;text-wrap:balance}
-.about .sub{color:var(--green);margin-top:.6rem;font-weight:500}
-.about .line{margin-top:1.1rem;color:var(--white)}
-.about .credit{margin-top:1.1rem;color:var(--soft);font-size:.9375rem}
-.about a{display:inline-flex;align-items:center;min-height:2.75rem;margin-top:.6rem;font-weight:600;text-decoration:underline;text-underline-offset:.3em}
+.screen video{max-width:100%;max-height:calc(100svh - 2.5rem);background:#000}
+.txt h3{font-size:clamp(1.6rem,2.6vw,2.5rem);line-height:1.05;font-weight:800;letter-spacing:-.045em;text-wrap:balance}
+.txt .s{color:var(--green);margin-top:.7rem;font-weight:500}
+.txt .line{margin-top:1.1rem}
+.txt .credit{margin-top:1.1rem;color:var(--dim);font-size:.9375rem}
+.txt a{display:inline-flex;align-items:center;min-height:2.75rem;margin-top:.6rem;font-weight:600;text-decoration:underline;text-underline-offset:.3em}
 .steps{position:fixed;z-index:2;right:var(--gut);bottom:1.25rem;display:flex;gap:.6rem}
-.ico{display:grid;place-items:center;width:3rem;height:3rem;border-radius:6px;background:var(--raise);transition:background-color .2s,color .2s}
-.ico:hover{background:var(--green);color:var(--black)}
+.ico{display:grid;place-items:center;width:3rem;height:3rem;background:#1d2520;transition:background-color .2s,color .2s}
+.ico:hover{background:var(--green);color:var(--ink)}
 .close{position:fixed;z-index:2;top:1rem;right:var(--gut)}
+[hidden]{display:none!important}
 
-/* ───────── ТЕЛЕФОН И ПЛАНШЕТ ───────── */
-@media (max-width:899px){
-  .result,.dm-in{grid-template-columns:minmax(0,1fr)}
-  .view{grid-template-columns:minmax(0,1fr);align-content:start;gap:1.25rem;padding-top:4.75rem;padding-bottom:5.5rem}
-  .screen video{max-height:66svh}
-  .dm .acts{justify-content:flex-start}
-  .grid{display:grid;grid-template-columns:1fr 1fr;grid-auto-flow:dense}
-  .grid::after{content:none}
-  .card.wide{grid-column:1/-1}
-}
-@media (max-width:699px),(max-aspect-ratio:1/1){
-  .shade{background:linear-gradient(180deg,rgb(6 10 8/.76) 0,rgb(6 10 8/.64) 24%,rgb(6 10 8/0) 52%)}
-  .nav{justify-content:space-between}
-  .name{top:0;font-size:min(20.6vw,15svh)}
-  .name .script{margin-left:1.25em}
-  .me{left:50%;height:calc(100% - min(26vw,19svh))}
-  .intro{position:relative;left:auto;bottom:auto;max-width:none;background:var(--black);color:var(--white);padding:1.1rem var(--gut) .35rem}
-  .hero .acts{margin-top:.9rem}
-  .hero .acts .btn{flex:1;justify-content:center}
-  .hero .acts .btn:first-child,.hero.green .acts .btn:first-child{background:var(--green);color:var(--black)}
-  .hero .acts .btn:last-child{box-shadow:inset 0 0 0 2px var(--white)}
-  .tl-now{flex:1}
-  .tl-now .tl-name{min-width:0;flex:1}
-  .tl-hint{display:none}
-  .hero.green .tl-watch{display:none}
-  .hero.green .tl-hint{display:block}
-  .hero.green .tl-hint span{display:none}
+@media (max-width:1023px){
+  .about{grid-template-columns:minmax(8rem,.5fr) minmax(0,1.5fr)}
+  .side{grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr;gap:2.5rem}
+  .row{grid-template-columns:1fr 1fr}
+  .pairs{grid-template-columns:minmax(0,1fr);max-width:40rem;gap:3rem}
+  .grid{grid-template-columns:repeat(4,minmax(0,1fr))}
 }
 @media (max-width:699px){
-  .big{font-size:33vw}
-  .tabs{width:100%;justify-content:space-between}
-}
-/* телефон боком */
-@media (max-height:480px) and (min-aspect-ratio:1/1){
-  .nav{position:absolute;right:0;top:0;padding-block:.25rem}
-  .nav a:first-child{display:none}
-  .intro p{display:none}
-  .tl{padding-bottom:.6rem}
-  .name{top:7%;font-size:min(12vw,24svh)}
+  .hero{padding-top:1rem;padding-bottom:12rem}
+  .cover{margin-top:2.25rem}
+  .about{grid-template-columns:7.25rem minmax(0,1fr);gap:1.5rem;margin-top:5.5rem}
+  .hi b{font-size:18.4vw}
+  .hello{display:contents}
+  .hello .hi{align-self:end;grid-column:2;grid-row:1}
+  .sel{grid-row:1}
+  .rest{grid-column:1/-1}
+  .hello p{margin-top:0}
+  .paper,.black{padding-top:3.5rem;padding-bottom:6.5rem}
+  .side{grid-template-columns:minmax(0,1fr);margin-top:1.75rem;gap:1.5rem}
+  .duo .x{font-size:11.2vw}
+  .strip{height:15rem;padding:0}
+  .dm{padding-bottom:1.5rem}
+  .strip .loop svg{width:230%;flex:none}
+  .strip .cut{height:138%}
+  .row{gap:2.25rem 1.5rem;padding-right:.4rem}
+  .cap b{font-size:1.0625rem}
+  .cap i{font-size:.9375rem}
+  .cap{padding-top:1.15rem}
+  .res{grid-template-columns:minmax(0,1fr)}
+  .big{font-size:27.5vw}
+  .grid{grid-template-columns:1fr 1fr}
+  .disc h2{font-size:22vw}
+  .view{grid-template-columns:minmax(0,1fr);align-content:start;gap:1.25rem;padding-top:4.75rem;padding-bottom:5.5rem}
+  .screen video{max-height:66svh}
 }
 @media (prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
   *,*::before,*::after{transition-duration:.01ms!important;animation:none!important}
 }
 </style>
+<script>document.documentElement.className="js"</script>
 </head>
 <body>
 
-<header class="hero green" id="top">
-  <div class="bg"><video id="bg" muted loop playsinline preload="auto" aria-hidden="true" tabindex="-1"></video></div>
-  <div class="shade"></div>
-
-  <nav class="nav" aria-label="Main">
-    <a href="#work">Work</a>
-    <a href="#dm">Contact</a>
-    <a href="https://www.instagram.com/danylokorobko/" target="_blank" rel="noopener">Instagram</a>
-  </nav>
-
-  <div class="stage">
-    <h1 class="name display" aria-label="Danylo Korobko"><span aria-hidden="true">Danylo</span><span class="script" aria-hidden="true">Korobko</span></h1>
-    <div class="me"><img src="media/hero/me.webp" width="888" height="1019" alt="Danylo Korobko, arms crossed, in a black T-shirt" fetchpriority="high"></div>
-  </div>
-  <div class="intro">
-    <p>Motion design, video editing and AI ads.</p>
-    <div class="acts"><a class="btn" href="#work">See the work</a><a class="btn" href="#dm">DM me</a></div>
-  </div>
-
-  <div class="tl">
-    <div class="tl-row">
-      <button class="tl-play" id="tlPlay" type="button" aria-label="Pause background"></button>
-      <div class="tl-now" id="tlNow"><span class="tl-name" id="tlName">Green screen</span>
-      <button class="tl-watch off" id="tlWatch" type="button">Watch</button></div>
-      <span class="tl-hint">Drag<span> to change the background</span></span>
+<header class="paper hero" id="top">
+  <div class="in">
+    <nav class="nav" aria-label="Main"><a href="#clients">For clients</a><a href="#before-after">Before / after</a><a href="#dm">DM me</a></nav>
+    <div class="cover">
+      <div class="over"><span>Motion designer / video editor</span><span>2026</span></div>
+      <h1 class="word x" aria-label="Portfolio of Danylo Korobko"><span class="ghost" aria-hidden="true">PORTF<span id="oh">O</span>LIO</span><span id="word" aria-hidden="true"></span>
+        <span class="peel" aria-hidden="true"><svg viewBox="0 0 48 52"><path d="M40 47C22 46 11 34 10 8M3 16l7-9 8 8"/></svg><span>peel me off</span></span></h1>
     </div>
-    <div class="strip" id="strip" role="slider" tabindex="0" aria-label="Background timeline" aria-valuemin="0" aria-valuenow="0"></div>
-  </div>
-</header>
-
-<main>
-  <section class="sec result" aria-label="Results">
-    <div>
-      <h2 class="big display">270K</h2>
-      <p>views on YouTube Shorts from two AI clips. Each one cost $3 to make.</p>
-    </div>
-    <div class="pair" id="pair"></div>
-  </section>
-
-  <section class="sec work" id="work">
-    <div class="work-top">
-      <h2 class="h2 display">Work</h2>
-      <div class="tabs" id="tabs" role="group" aria-label="Filter work"></div>
-    </div>
-    <div class="gridbox"><div class="grid" id="grid"></div></div>
-    <button class="more" id="more" type="button"></button>
-  </section>
-</main>
-
-<footer class="dm" id="dm">
-  <div class="dm-in">
-    <h2 class="display" aria-label="DM me"><span aria-hidden="true">DM</span><span class="script" aria-hidden="true">me</span></h2>
-    <div>
-      <p class="bubble">Hi Danylo! I need a video for my app. I like this style, here is a link. I need it by Friday.</p>
-      <div class="acts">
-        <a class="btn" href="https://t.me/danylo_mf" target="_blank" rel="noopener"><svg viewBox="0 0 256 256" aria-hidden="true"><path d="M228.88,26.19a9,9,0,0,0-9.16-1.57L17.06,103.93a14.22,14.22,0,0,0,2.43,27.21L72,141.45V200a15.92,15.92,0,0,0,10,14.83,15.91,15.91,0,0,0,17.51-3.73l25.32-26.26L165,220a15.88,15.88,0,0,0,10.51,4,16.3,16.3,0,0,0,5-.79,15.85,15.85,0,0,0,10.67-11.63L231.77,35A9,9,0,0,0,228.88,26.19ZM175.53,208,92.85,135.5l119-85.29Z"/></svg>Telegram</a>
-        <a class="btn" href="https://www.instagram.com/danylokorobko/" target="_blank" rel="noopener"><svg viewBox="0 0 256 256" aria-hidden="true"><path d="M128,80a48,48,0,1,0,48,48A48.05,48.05,0,0,0,128,80Zm0,72a24,24,0,1,1,24-24A24,24,0,0,1,128,152ZM176,20H80A60.07,60.07,0,0,0,20,80v96a60.07,60.07,0,0,0,60,60h96a60.07,60.07,0,0,0,60-60V80A60.07,60.07,0,0,0,176,20Zm36,156a36,36,0,0,1-36,36H80a36,36,0,0,1-36-36V80A36,36,0,0,1,80,44h96a36,36,0,0,1,36,36ZM196,76a16,16,0,1,1-16-16A16,16,0,0,1,196,76Z"/></svg>Instagram</a>
+    <div class="about">
+      <div class="sel"><img src="media/art/full.webp" width="425" height="1142" alt="Danylo Korobko, full height, in a white T-shirt"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+      <div class="hello">
+        <h2 class="hi"><small>hi, I'm</small><b>danylo</b></h2>
+        <div class="rest">
+          <p>I edit video, build motion design and make AI ads. You send an idea or raw footage, I send back a finished video.</p>
+          <div class="acts"><a class="btn" data-magnet href="#dm">DM me</a></div>
+        </div>
+      </div>
+      <div class="side">
+        <div>
+          <h2 class="h3 x">Skills</h2>
+          <ul class="apps">
+            <li><b aria-hidden="true">Cc</b>CapCut</li><li><b aria-hidden="true">Cl</b>Claude Code</li><li><b aria-hidden="true">Kl</b>Kling</li><li><b aria-hidden="true">Sd</b>Seedance</li>
+            <li><b aria-hidden="true">Ve</b>Veo</li><li><b aria-hidden="true">Hf</b>Higgsfield</li><li><b aria-hidden="true">El</b>ElevenLabs</li><li><b aria-hidden="true">Hg</b>HeyGen</li>
+          </ul>
+        </div>
+        <div>
+          <h2 class="h3 x">Experience</h2>
+          <ul class="exp">
+            <li><b>2 years</b><span>Video editing<i>Reels, TikTok, freelance</i></span></li>
+            <li><b>1 year</b><span>AI video<i>Script, picture, voice, edit</i></span></li>
+            <li><b>Now</b><span>Final year of IT school<i>Prague, working remotely</i></span></li>
+          </ul>
+        </div>
       </div>
     </div>
   </div>
-  <ul class="facts">
-    <li>Prague, remote</li>
-    <li>2 years editing, 1 year AI video</li>
-    <li>English B1, Czech C1, Ukrainian and Russian native</li>
-  </ul>
+  <div id="sticker"></div>
+</header>
+
+<section class="black torn strip" aria-label="Danylo Korobko">
+  <div class="loop" id="loop"></div>
+  <img class="cut" src="media/art/cut.webp" width="976" height="1063" alt="" loading="lazy">
+</section>
+
+<main>
+  <section class="paper torn clients" id="clients">
+    <div class="in">
+      <h2 class="duo"><small>made</small><span class="x">For clients</span></h2>
+      <div class="row" id="row"></div>
+    </div>
+  </section>
+
+  <section class="black torn ba" id="before-after">
+    <div class="in">
+      <h2 class="duo"><small>same second, side by side</small><span class="x">Before / after</span></h2>
+      <div class="pairs" id="pairs"></div>
+    </div>
+  </section>
+
+  <section class="paper torn result">
+    <div class="in">
+      <div class="res">
+        <div><h2><small>two AI clips</small><span class="big x" style="display:block">270K</span></h2><p>views on YouTube Shorts. Each clip cost $3 to make.</p></div>
+        <div class="two" id="two"></div>
+      </div>
+      <h2 class="duo moreh"><small>a few</small><span class="x">More works</span></h2>
+      <div id="polaroids"></div>
+      <div class="all"><button class="btn" id="showAll" type="button"></button></div>
+      <div id="every" hidden>
+        <div class="tabs" id="tabs" role="group" aria-label="Filter works"></div>
+        <div class="grid" id="grid"></div>
+        <div class="all"><button class="btn" id="more" type="button"></button></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="black torn dm" id="dm">
+  <div class="rows" aria-hidden="true"><span>DM me DM me DM me</span><span>DM me DM me DM me</span><span>DM me DM me DM me</span><span>DM me DM me DM me</span><span>DM me DM me DM me</span></div>
+  <div class="disc"><h2>DM me</h2><p>@danylokorobko</p></div>
+  <div class="acts">
+    <a class="btn" data-magnet href="https://t.me/danylo_mf" target="_blank" rel="noopener"><svg viewBox="0 0 256 256" aria-hidden="true"><path d="M228.88,26.19a9,9,0,0,0-9.16-1.57L17.06,103.93a14.22,14.22,0,0,0,2.43,27.21L72,141.45V200a15.92,15.92,0,0,0,10,14.83,15.91,15.91,0,0,0,17.51-3.73l25.32-26.26L165,220a15.88,15.88,0,0,0,10.51,4,16.3,16.3,0,0,0,5-.79,15.85,15.85,0,0,0,10.67-11.63L231.77,35A9,9,0,0,0,228.88,26.19ZM175.53,208,92.85,135.5l119-85.29Z"/></svg>Telegram</a>
+    <a class="btn" data-magnet href="https://www.instagram.com/danylokorobko/" target="_blank" rel="noopener"><svg viewBox="0 0 256 256" aria-hidden="true"><path d="M128,80a48,48,0,1,0,48,48A48.05,48.05,0,0,0,128,80Zm0,72a24,24,0,1,1,24-24A24,24,0,0,1,128,152ZM176,20H80A60.07,60.07,0,0,0,20,80v96a60.07,60.07,0,0,0,60,60h96a60.07,60.07,0,0,0,60-60V80A60.07,60.07,0,0,0,176,20Zm36,156a36,36,0,0,1-36,36H80a36,36,0,0,1-36-36V80A36,36,0,0,1,80,44h96a36,36,0,0,1,36,36ZM196,76a16,16,0,1,1-16-16A16,16,0,0,1,196,76Z"/></svg>Instagram</a>
+  </div>
+  <ul class="facts"><li>Prague, remote</li><li>English B1, Czech C1</li><li>Ukrainian and Russian native</li></ul>
 </footer>
 
 <dialog id="view" aria-labelledby="vName">
   <button class="ico close" id="vClose" type="button" aria-label="Close"><svg viewBox="0 0 256 256" aria-hidden="true"><path d="M208.49,191.51a12,12,0,0,1-17,17L128,145,64.49,208.49a12,12,0,0,1-17-17L111,128,47.51,64.49a12,12,0,0,1,17-17L128,111l63.51-63.52a12,12,0,0,1,17,17L145,128Z"/></svg></button>
   <div class="view">
     <div class="screen" id="vScreen"></div>
-    <div class="about">
-      <h3 id="vName"></h3>
-      <p class="sub" id="vSub"></p>
-      <p class="line" id="vLine"></p>
-      <p class="credit" id="vCredit"></p>
+    <div class="txt">
+      <h3 id="vName"></h3><p class="s" id="vSub"></p><p class="line" id="vLine"></p><p class="credit" id="vCredit"></p>
       <a id="vLink" target="_blank" rel="noopener">Watch on YouTube Shorts</a>
       <div class="steps">
         <button class="ico" id="vPrev" type="button" aria-label="Previous work"><svg viewBox="0 0 256 256" aria-hidden="true"><path d="M168.49,199.51a12,12,0,0,1-17,17l-80-80a12,12,0,0,1,0-17l80-80a12,12,0,0,1,17,17L97,128Z"/></svg></button>
@@ -296,182 +321,91 @@ dialog::backdrop{background:var(--black)}
   </div>
 </dialog>
 
-<script src="vendor/gsap.min.js"></script>
 <script src="works.js?v=20261228c"></script>
+<script src="vendor/rb.js?v=2"></script>
 <script>
 (function(){
   var W = window.WORKS || [], $ = function(id){ return document.getElementById(id); };
-  var still = matchMedia("(prefers-reduced-motion:reduce)").matches;
-  var tall  = matchMedia("(max-width:699px),(max-aspect-ratio:1/1)");
-  var PLAY  = '<svg viewBox="0 0 256 256" aria-hidden="true"><path d="M240,128a15.74,15.74,0,0,1-7.6,13.51L88.32,229.65a16,16,0,0,1-16.2.3A15.86,15.86,0,0,1,64,216.13V39.87a15.86,15.86,0,0,1,8.12-13.82,16,16,0,0,1,16.2.3L232.4,114.49A15.74,15.74,0,0,1,240,128Z"/></svg>';
-  var PAUSE = '<svg viewBox="0 0 256 256" aria-hidden="true"><path d="M200,28H160a20,20,0,0,0-20,20V208a20,20,0,0,0,20,20h40a20,20,0,0,0,20-20V48A20,20,0,0,0,200,28ZM96,28H56A20,20,0,0,0,36,48V208a20,20,0,0,0,20,20H96a20,20,0,0,0,20-20V48A20,20,0,0,0,96,28Z"/></svg>';
+  var still = matchMedia("(prefers-reduced-motion:reduce)").matches, mouse = matchMedia("(hover:hover) and (pointer:fine)").matches;
   function run(v){ var p = v.play(); if (p && p.catch) p.catch(function(){}); }
   function find(slug){ for (var i = 0; i < W.length; i++) if (W[i].slug === slug) return i; return -1; }
-
-  /* ═════ ПЕРВЫЙ ЭКРАН ═════
-     Один ролик 15,9 с: зелёный экран и шесть работ. Линейка = его время. */
-  var SCENES = [
-    { a:0,      b:1.6 },
-    { a:1.6,    b:4,      slug:"casa-alta-villa-motion" },
-    { a:4,      b:6.4,    slug:"thock-keyboard-motion" },
-    { a:6.4,    b:8.8,    slug:"mild-hot-sauce-motion" },
-    { a:8.8,    b:11.167, slug:"energy-drink-spot" },
-    { a:11.167, b:13.533, slug:"animated-short" },
-    { a:13.533, b:15.9,   slug:"coffee-machine-spot" }
-  ], LEN = 15.9;
-  var hero = document.querySelector(".hero"), bg = $("bg"), strip = $("strip"), clips = [], now = -1;
-  var wantPlay = !still, drag = false, hold = false, rest = 0, seen = true, target = null, picked = 0;
-
-  SCENES.forEach(function(s, i){
-    var c = document.createElement("span");
-    c.className = "clip" + (i ? "" : " g");
-    c.style.flex = (s.b - s.a) + " 1 0";
-    if (i) c.style.backgroundImage = "url(media/hero/s" + i + ".webp)";
-    strip.appendChild(c); clips.push(c);
-  });
-  var head = document.createElement("span"); head.className = "head"; strip.appendChild(head);
-  strip.setAttribute("aria-valuemax", LEN);
-
-  function src(){
-    var f = "media/hero/" + (tall.matches ? "hero-m" : "hero") + ".mp4?v=1";
-    if (bg.getAttribute("src") === f) return;
-    var t = bg.currentTime || (still ? 4.9 : 0);
-    bg.src = f; bg.addEventListener("loadedmetadata", function(){ if (t) bg.currentTime = t; sync(); }, { once:true });
-  }
-  function draw(t){
-    head.style.transform = "translateX(" + (t / LEN * strip.clientWidth) + "px)";
-    var n = SCENES.length - 1;
-    while (n && t < SCENES[n].a - .012) n--;
-    if (n === now) return;
-    now = n;
-    clips.forEach(function(c, i){ c.classList.toggle("on", i === n); });
-    hero.classList.toggle("green", n === 0);
-    var w = n ? W[find(SCENES[n].slug)] : null;
-    $("tlName").textContent = w ? w.name : "Green screen";
-    $("tlWatch").classList.toggle("off", !w); strip.setAttribute("aria-valuenow", t.toFixed(1));
-    strip.setAttribute("aria-valuetext", w ? w.name : "Green screen");
-    /* наезд на склейке, как в монтаже */
-    if (n && !drag && !still && window.gsap) gsap.fromTo(".bg video", { scale:1.09 }, { scale:1, duration:.7, ease:"expo.out", overwrite:true });
-  }
-  /* подпись и цвет текста меняются на том же кадре, что и фон */
-  if (bg.requestVideoFrameCallback){
-    (function tick(){ bg.requestVideoFrameCallback(function(_, m){ if (!drag) draw(m.mediaTime); tick(); }); })();
-  } else {
-    (function tick(){ if (!drag) draw(bg.currentTime); requestAnimationFrame(tick); })();
-  }
-  function sync(){
-    var on = wantPlay && !drag && !hold && !rest && seen && !document.hidden && !$("view").open;
-    if (on){
-      var p = bg.play();
-      /* автозапуск запрещён (экономия заряда) — кнопка честно показывает «играть» */
-      if (p && p.catch) p.catch(function(e){ if (e.name === "NotAllowedError"){ wantPlay = false; sync(); } });
-    } else bg.pause();
-    var go = wantPlay && !rest;
-    $("tlPlay").innerHTML = go ? PAUSE : PLAY;
-    $("tlPlay").setAttribute("aria-label", go ? "Pause background" : "Play background");
-  }
-  function seek(t){
-    t = Math.max(0, Math.min(LEN - .03, t)); draw(t);
-    strip.setAttribute("aria-valuenow", t.toFixed(1));
-    if (bg.seeking) target = t; else { target = null; bg.currentTime = t; }
-  }
-  bg.addEventListener("seeked", function(){ if (target !== null){ var t = target; target = null; bg.currentTime = t; } });
-  function at(e){ var r = strip.getBoundingClientRect(); return (e.clientX - r.left) / r.width * LEN; }
-  strip.addEventListener("pointerdown", function(e){ if (e.button) return; drag = true; strip.setPointerCapture(e.pointerId); sync(); seek(at(e)); });
-  strip.addEventListener("pointermove", function(e){ if (drag) seek(at(e)); });
-  /* выбрал сцену — стоим на ней, дальше едем через 7 секунд */
-  function stay(){ clearTimeout(rest); rest = setTimeout(function(){ rest = 0; sync(); }, 7000); sync(); }
-  function drop(){ if (drag){ drag = false; stay(); } }
-  strip.addEventListener("pointerup", drop); strip.addEventListener("pointercancel", drop);
-  strip.addEventListener("keydown", function(e){
-    var n = SCENES.length, to = { ArrowRight:now + 1, ArrowUp:now + 1, ArrowLeft:now - 1 + n, ArrowDown:now - 1 + n, Home:0, End:n - 1 }[e.key];
-    if (to === undefined) return; e.preventDefault();
-    seek(SCENES[to % n].a + .05); stay();
-  });
-  $("tlPlay").addEventListener("click", function(){
-    if (rest){ clearTimeout(rest); rest = 0; wantPlay = true; } else wantPlay = !wantPlay;
-    sync();
-  });
-  /* навёл на название или «Watch» — сцена ждёт, кнопка не меняет работу под рукой */
-  $("tlNow").addEventListener("pointerenter", function(e){ if (e.pointerType === "mouse"){ hold = true; sync(); } });
-  $("tlNow").addEventListener("pointerleave", function(){ hold = false; sync(); });
-  $("tlWatch").addEventListener("focus", function(){ hold = true; sync(); });
-  $("tlWatch").addEventListener("blur", function(){ hold = false; sync(); });
-  $("tlWatch").addEventListener("pointerdown", function(){ picked = now; });
-  $("tlWatch").innerHTML = PLAY + "Watch";
-  $("tlWatch").addEventListener("click", function(e){ var n = e.detail && picked || now; if (n) open(find(SCENES[n].slug), ALL); });
-  tall.addEventListener("change", src);
-  addEventListener("resize", function(){ draw(bg.currentTime || 0); });
-  document.addEventListener("visibilitychange", sync);
-  new IntersectionObserver(function(e){ seen = e[0].isIntersecting; sync(); }).observe(hero);
-
-  /* появление и глубина: фон, имя и фигура двигаются с разной силой */
-  if (window.gsap && !still){
-    if (matchMedia("(hover:hover) and (pointer:fine)").matches){
-      var o = { duration:.9, ease:"power3" };
-      gsap.set(".me", { xPercent:-50, x:0 });
-      var mx = gsap.quickTo(".me", "x", o), nx = gsap.quickTo(".name", "x", o), bx = gsap.quickTo(".bg", "x", o);
-      hero.addEventListener("pointermove", function(e){
-        var k = e.clientX / innerWidth - .5;
-        mx(k * -22); nx(k * 16); bx(k * 14);
-      });
-    }
-  }
-  src(); sync(); draw(still ? 4.9 : 0);
-
-  /* ═════ КАРТОЧКИ ═════ */
   var ALL = W.map(function(_, i){ return i; });
-  function card(i, cap){
+
+  /* ═════ Карточка. Стоит обложкой, играет только под курсором; на телефоне — та, что в центре экрана ═════ */
+  var live = null;
+  function wake(v){ if (live && live !== v) live.pause(); live = v; if (v) run(v); }
+  var eye = new IntersectionObserver(function(es){
+    es.forEach(function(e){ if (e.isIntersecting && !view.open) wake(e.target); else if (e.target === live) wake(null), e.target.pause(); });
+  }, { rootMargin:"-42% 0px -42% 0px" });
+  function card(i, cap, tilt){
     var w = W[i], wide = w.ratio === "16/9", b = document.createElement("button");
-    b.type = "button"; b.className = "card" + (wide ? " wide" : "") + (/views/.test(w.sub) ? " hot" : "");
-    b.style.setProperty("--r", wide ? 1.7778 : .5625);
-    b.innerHTML = '<span class="shot"><img src="media/preview/' + w.slug + '.webp" alt="" loading="lazy" decoding="async">'
-      + '<video muted loop playsinline preload="none" tabindex="-1" src="media/preview/' + w.slug + '.mp4"></video></span>'
+    b.type = "button"; b.className = "pic" + (wide ? " wide" : "") + (tilt ? " plated" : "");
+    b.style.setProperty("--r", wide ? "16/9" : "9/16"); if (tilt) b.style.setProperty("--t", tilt + "deg");
+    b.innerHTML = '<span class="frame"><span class="shot"><img src="media/preview/' + w.slug + '.webp" alt="" loading="lazy" decoding="async">'
+      + '<video muted loop playsinline preload="none" tabindex="-1" src="media/preview/' + w.slug + '.mp4"></video></span></span>'
       + '<span class="cap"><b>' + (cap ? cap[0] : w.name) + '</b><i>' + (cap ? cap[1] : w.sub) + '</i></span>';
-    if (cap) b.setAttribute("aria-label", cap[0] + ", " + w.name);
     var v = b.querySelector("video");
     v.addEventListener("playing", function(){ v.classList.add("on"); });
-    if (!still) eye.observe(v);
-    else { b.addEventListener("mouseenter", function(){ run(v); }); b.addEventListener("mouseleave", function(){ v.pause(); }); }
+    if (mouse){ b.addEventListener("mouseenter", function(){ wake(v); }); b.addEventListener("mouseleave", function(){ v.pause(); }); }
+    else if (!still) eye.observe(v);
     return b;
   }
-  var eye = new IntersectionObserver(function(es){
-    es.forEach(function(e){ e.target._in = e.isIntersecting; if (e.isIntersecting && !$("view").open) run(e.target); else e.target.pause(); });
-  }, { threshold:.55 });
 
-  [["calorie-app-workout-ugc", "150K views"], ["calorie-app-dance-ugc", "119K views"]].forEach(function(p){
-    var i = find(p[0]), b = card(i, [p[1], "Calorie app, Kling 4"]);
-    b.addEventListener("click", function(){ open(i, ALL); });
-    $("pair").appendChild(b);
+  var CLIENTS = [
+    ["promin-voice-panel-footage", "Voice on wood", "PROMIN Laser Studio, footage", -1.6],
+    ["promin-voice-panel", "Voice on wood, motion", "PROMIN Laser Studio, no footage", 1.2],
+    ["lume-ai-films-reel", "Three rules for AI films", "School by Lume, test task", -1.1],
+    ["yolk-app-motion", "Yolk, fridge to dinner", "App promo, own concept", 1.7]
+  ], cl = CLIENTS.map(function(c){ return find(c[0]); });
+  CLIENTS.forEach(function(c, k){ var b = card(cl[k], [c[1], c[2]], c[3]); b.addEventListener("click", function(){ open(cl[k], cl); }); $("row").appendChild(b); });
+
+  var two = [["calorie-app-workout-ugc", "150K views", -1.4], ["calorie-app-dance-ugc", "119K views", 1.5]], tw = two.map(function(p){ return find(p[0]); });
+  two.forEach(function(p, k){ var b = card(tw[k], [p[1], "Calorie app"], p[2]); b.addEventListener("click", function(){ open(tw[k], tw); }); $("two").appendChild(b); });
+
+  /* ═════ Было / стало. Слева и справа один файл → не расходятся. Играет одна пара, потом следующая ═════ */
+  var PAIRS = [
+    ["thock", "thock-keyboard-motion", "3D blockout", "Final render", "THOCK, keyboard", "3D motion, own concept"],
+    ["casa", "casa-alta-villa-motion", "Raw footage", "Final edit", "Casa Alta, villa", "Stock footage by Alef Morais"],
+    ["podcast", "kevin-hart-podcast-motion", "Raw podcast", "Final edit", "Focus on the solution", "Personal project"]
+  ], pv = [], turn = 0, inView = false, ps = PAIRS.map(function(p){ return find(p[1]); });
+  function duel(k){ turn = k; pv.forEach(function(v, i){ if (i !== k) v.pause(); }); if (!still && inView && !view.open) run(pv[k]); }
+  PAIRS.forEach(function(p, k){
+    var b = document.createElement("button"); b.type = "button"; b.className = "pair";
+    b.innerHTML = '<span class="lab"><span>' + p[2] + '</span><span>' + p[3] + '</span></span><span class="duel"><video muted playsinline preload="none" tabindex="-1" poster="media/ba/' + p[0] + '.webp" src="media/ba/' + p[0] + '.mp4"></video></span>'
+      + '<span class="cap"><b>' + p[4] + '</b><i>' + p[5] + '</i></span>';
+    var v = b.querySelector("video"); pv.push(v);
+    v.addEventListener("ended", function(){ if (stacked.matches || v._over) run(v); else duel((k + 1) % PAIRS.length); });
+    b.addEventListener("mouseenter", function(){ if (mouse){ v._over = true; duel(k); } });
+    b.addEventListener("mouseleave", function(){ v._over = false; });
+    b.addEventListener("click", function(){ open(ps[k], ps); });
+    $("pairs").appendChild(b);
   });
+  var stacked = matchMedia("(max-width:1023px)");
+  var ring = new IntersectionObserver(function(es){ es.forEach(function(e){ var k = pv.indexOf(e.target);
+    if (stacked.matches){ if (e.isIntersecting){ inView = true; duel(k); } else e.target.pause(); }
+    else if (k === 0){ inView = e.isIntersecting; if (inView) duel(turn); else pv.forEach(function(v){ v.pause(); }); } }); }, { threshold:.55 });
+  pv.forEach(function(v){ ring.observe(v); });
 
-  var TABS = [["all", "All"], ["edit", "Editing and motion"], ["ai", "AI video"]], FIRST = 12, tab = "all", many = FIRST, list = ALL;
-  function fill(focusFrom){
+  /* ═════ Снимки и полный список по кнопке ═════ */
+  var SNAPS = ["creatine-podcast-cut", "mild-hot-sauce-motion", "coffee-machine-spot", "sportswear-run-reel", "burger-spot"].map(find);
+  var TABS = [["all", "All"], ["edit", "Editing and motion"], ["ai", "AI video"]], STEP = 12, tab = "all", many = STEP, list = ALL;
+  function fill(from){
     list = ALL.filter(function(i){ return tab === "all" || W[i].kind === tab; });
-    var cut = list.slice(0, many), full = many >= list.length, g = $("grid");
-    if (focusFrom === undefined){ g.querySelectorAll("video").forEach(function(v){ eye.unobserve(v); }); g.textContent = ""; }
-    cut.slice(focusFrom || 0).forEach(function(i){
-      var b = card(i); b.addEventListener("click", function(){ open(i, list); }); g.appendChild(b);
-    });
-    g.classList.toggle("full", !full && tab !== "ai");
-    $("more").hidden = full;
-    $("more").textContent = "Show " + Math.min(FIRST, list.length - many) + " more";
-    if (focusFrom) g.children[focusFrom].focus({ preventScroll:true });
+    var g = $("grid"); if (!from){ g.querySelectorAll("video").forEach(function(v){ eye.unobserve(v); }); g.textContent = ""; }
+    list.slice(from || 0, many).forEach(function(i){ var b = card(i), l = list; b.addEventListener("click", function(){ open(i, l); }); g.appendChild(b); });
+    $("more").hidden = many >= list.length; $("more").textContent = "Show " + Math.min(STEP, list.length - many) + " more";
+    if (from) g.children[from].focus({ preventScroll:true });
   }
   TABS.forEach(function(t){
-    var b = document.createElement("button"); b.type = "button"; b.textContent = t[1];
-    b.setAttribute("aria-pressed", t[0] === tab);
-    b.addEventListener("click", function(){
-      tab = t[0]; many = FIRST;
-      [].forEach.call($("tabs").children, function(x){ x.setAttribute("aria-pressed", x === b); });
-      fill();
-    });
+    var b = document.createElement("button"); b.type = "button"; b.textContent = t[1]; b.setAttribute("aria-pressed", t[0] === tab);
+    b.addEventListener("click", function(){ tab = t[0]; many = STEP; [].forEach.call($("tabs").children, function(x){ x.setAttribute("aria-pressed", x === b); }); fill(); });
     $("tabs").appendChild(b);
   });
-  $("more").addEventListener("click", function(){ var n = many; many += FIRST; fill(n); });
-  fill();
+  $("showAll").textContent = "Show all " + W.length + " works";
+  $("showAll").addEventListener("click", function(){ $("every").hidden = false; this.parentNode.hidden = true; fill(); $("tabs").firstChild.focus({ preventScroll:true }); });
+  $("more").addEventListener("click", function(){ var n = many; many += STEP; fill(n); });
 
-  /* ═════ ПРОСМОТР ═════ */
+  /* ═════ Просмотр ═════ */
   var view = $("view"), cur = 0, set = ALL, from = null;
   function show(i){
     cur = i; var w = W[i], v = document.createElement("video");
@@ -483,34 +417,30 @@ dialog::backdrop{background:var(--black)}
     $("vName").textContent = w.name; $("vSub").innerHTML = w.sub;
     $("vLine").innerHTML = (w.brief.match(/^.*?[.?!](?=\s+[A-Z"]|$)/) || [w.brief])[0];
     $("vCredit").textContent = w.credit || ""; $("vCredit").hidden = !w.credit;
-    $("vLink").hidden = !w.link; $("vLink").style.display = w.link ? "" : "none"; if (w.link) $("vLink").href = w.link;
+    $("vLink").hidden = !w.link; if (w.link) $("vLink").href = w.link;
     view.scrollTop = 0; run(v);
   }
   function open(i, l){
-    set = l; from = document.activeElement; show(i); view.showModal();
-    try { history.pushState({ view:1 }, ""); } catch (e) {}
-    document.documentElement.style.overflow = "hidden"; sync();
-    document.querySelectorAll(".shot video").forEach(function(v){ v.pause(); });
-    if (window.gsap && !still) gsap.fromTo("#vScreen video", { scale:.94, opacity:0 }, { scale:1, opacity:1, duration:.32, ease:"power3.out" });
+    set = l; from = document.activeElement; wake(null); pv.forEach(function(v){ v.pause(); });
+    show(i); view.showModal(); try { history.pushState({ view:1 }, ""); } catch (e) {}
+    document.documentElement.style.overflow = "hidden";
   }
   /* «Назад» на телефоне закрывает ролик, а не сайт */
   function shut(){ if (history.state && history.state.view) history.back(); else view.close(); }
   addEventListener("popstate", function(){ if (view.open) view.close(); });
   view.addEventListener("cancel", function(e){ e.preventDefault(); shut(); });
-  view.addEventListener("click", function(e){ if (e.target === view || /^(view|screen|about)$/.test(e.target.className)) shut(); });
+  view.addEventListener("click", function(e){ if (e.target === view || /^(view|screen|txt)$/.test(e.target.className)) shut(); });
+  view.addEventListener("close", function(){ $("vScreen").textContent = ""; document.documentElement.style.overflow = ""; if (inView) duel(turn); if (from) from.focus({ preventScroll:true }); });
   function step(d){ show(set[(set.indexOf(cur) + d + set.length) % set.length]); }
-  view.addEventListener("close", function(){
-    $("vScreen").textContent = ""; document.documentElement.style.overflow = ""; sync();
-    if (!still) document.querySelectorAll(".shot video").forEach(function(v){ if (v._in) run(v); });
-    if (from) from.focus({ preventScroll:true });
-  });
   $("vClose").addEventListener("click", shut);
   $("vPrev").addEventListener("click", function(){ step(-1); });
   $("vNext").addEventListener("click", function(){ step(1); });
-  view.addEventListener("keydown", function(e){
-    if (e.target.tagName === "VIDEO") return;
-    if (e.key === "ArrowRight") step(1); if (e.key === "ArrowLeft") step(-1);
-  });
+  view.addEventListener("keydown", function(e){ if (e.target.tagName === "VIDEO") return; if (e.key === "ArrowRight") step(1); if (e.key === "ArrowLeft") step(-1); });
+
+  if (window.RB){
+    RB.hero(); RB.magnets();
+    RB.cards(SNAPS.map(function(i){ return { src:"media/snap/" + W[i].slug + ".webp", alt:W[i].name, i:i }; }), function(x){ open(x.i, SNAPS); });
+  } else { $("word").textContent = "PORTFOLIO"; }
 })();
 </script>
 </body>
