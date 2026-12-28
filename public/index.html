@@ -33,11 +33,12 @@ svg{width:1.15em;height:1.15em;fill:currentColor;flex:none}
 
 /* две бумаги: светлая с сеткой и чёрная; каждая следующая лежит рваным краем на предыдущей */
 .paper,.black{position:relative;padding:clamp(4.5rem,9vw,8.5rem) var(--gut)}
-.paper{--cell:rgb(13 18 15/.055);--bg:linear-gradient(var(--cell) 1px,transparent 1px) 0 0/28px 28px,linear-gradient(90deg,var(--cell) 1px,transparent 1px) 0 0/28px 28px,url(media/art/grain.png) 0 0/160px,url(media/art/paper.webp?v=2) 50% 0/1600px var(--paper);background:var(--bg)}
-.black{--bg:url(media/art/grain.png) 0 0/160px,url(media/art/black.webp?v=2) 50% 0/1600px var(--ink);background:var(--bg);color:var(--bone)}
-.torn{--e:74px;--tx:30% 0;background:none;isolation:isolate}
-.torn::after{content:"";position:absolute;z-index:-1;inset:calc(var(--e)*-1) 0 0;background:var(--bg);pointer-events:none;
-  -webkit-mask:url(media/art/tear-mask.webp) var(--tx)/2400px 76px repeat-x,linear-gradient(#000 0 0) 0 75px/100% calc(100% - 75px) no-repeat;mask:url(media/art/tear-mask.webp) var(--tx)/2400px 76px repeat-x,linear-gradient(#000 0 0) 0 75px/100% calc(100% - 75px) no-repeat}
+.paper,.paper::after{--cell:rgb(13 18 15/.055);--bg:linear-gradient(var(--cell) 1px,transparent 1px) 0 var(--y,0)/28px 28px,linear-gradient(90deg,var(--cell) 1px,transparent 1px) 0 0/28px 28px,url(media/art/grain.png) 0 var(--y,0)/160px,url(media/art/paper.webp?v=2) 50% var(--y,0)/1600px var(--paper)}
+.paper,.black{background:var(--bg)}
+.black,.black::after{--bg:url(media/art/grain.png) 0 var(--y,0)/160px,url(media/art/black.webp?v=2) 50% var(--y,0)/1600px var(--ink)}
+.black{color:var(--bone)}
+.torn{--e:74px;--tx:30% 0;isolation:isolate}
+.torn::after{content:"";--y:var(--e);position:absolute;z-index:-1;left:0;right:0;top:calc(var(--e)*-1);height:76px;background:var(--bg);pointer-events:none;-webkit-mask:url(media/art/tear-mask.webp) var(--tx)/2400px 76px repeat-x;mask:url(media/art/tear-mask.webp) var(--tx)/2400px 76px repeat-x}
 .torn::before{content:"";position:absolute;z-index:3;left:0;right:0;top:calc(var(--e)*-1);height:76px;background:url(media/art/tear.webp) var(--tx)/2400px 76px repeat-x;pointer-events:none}
 .paper.torn{--tx:72% 0}
 .in{max-width:92rem;margin:0 auto}
@@ -83,9 +84,12 @@ svg{width:1.15em;height:1.15em;fill:currentColor;flex:none}
 .h3{font-size:clamp(1.25rem,1.9vw,1.8rem);margin-bottom:1.1rem}
 .apps{display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem .75rem;margin-bottom:clamp(2.25rem,4vw,3.5rem);max-width:26rem}
 .apps li{font-size:.875rem;line-height:1.2;font-weight:500}
-.apps b{display:grid;place-items:center;aspect-ratio:1;width:min(100%,4.25rem);margin-bottom:.5rem;border-radius:22%;background:var(--ink);color:var(--green);font:900 1.3rem/1 "Archivo X",sans-serif;letter-spacing:-.03em}
+.apps b{display:grid;place-items:center;aspect-ratio:1;width:min(100%,4.25rem);margin-bottom:.5rem;border-radius:22%;background:#fff;box-shadow:0 0 0 1px rgb(13 18 15/.1);overflow:hidden}
+.apps img{width:62%;height:62%;object-fit:contain}
+.apps .full{width:100%;height:100%}
 .exp li{display:grid;grid-template-columns:6.2rem 1fr;padding:.6rem 0;border-top:1.5px solid var(--ink);line-height:1.35}
 .exp li:last-child{border-bottom:1.5px solid var(--ink)}
+.bio{margin-top:2rem;max-width:30rem}
 .exp b{font-weight:700}
 .exp span i{display:block;font-style:normal;color:var(--soft)}
 
@@ -101,9 +105,9 @@ svg{width:1.15em;height:1.15em;fill:currentColor;flex:none}
 .row{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:clamp(1.5rem,2.5vw,2.75rem);align-items:start;margin-top:clamp(2.5rem,5vw,4.5rem)}
 .pic{position:relative;display:block;width:100%;z-index:0}
 .frame{position:relative;display:block;rotate:var(--t,0deg);transition:rotate .35s var(--out)}
-.shot{position:relative;display:block;aspect-ratio:var(--r);border:clamp(5px,.55vw,8px) solid #fafbf9;background:var(--ink);overflow:hidden}
+.shot{position:relative;display:block;aspect-ratio:var(--r);border:clamp(5px,.55vw,8px) solid #fafbf9;background:var(--ink);overflow:hidden;background-size:cover;background-position:50%}
 .shot img,.shot video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.shot video{opacity:0}
+.shot video{opacity:0;background:none}
 .shot video.on{opacity:1}
 .plated .frame::before{content:"";position:absolute;z-index:-1;inset:4% -4.5% -2.4% 12%;background:url(media/art/plate.webp) 50% 50%/cover;rotate:calc(var(--t,0deg)*-1.6);box-shadow:8px 8px 0 var(--ink);transition:rotate .35s var(--out)}
 .pic:hover .frame,.pic:focus-visible .frame,.pic:hover .frame::before{rotate:0deg}
@@ -144,7 +148,7 @@ svg{width:1.15em;height:1.15em;fill:currentColor;flex:none}
 .tabs [aria-pressed=true]{color:var(--bone);border-color:var(--green)}
 .grid{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:2rem 1.1rem;grid-auto-flow:dense;align-items:start}
 .grid .wide{grid-column:span 2}
-.grid .shot{border-width:5px}
+.grid .shot{border:0}
 .grid .cap{padding-top:.65rem}
 .grid .cap b{font-size:1rem}
 .grid .cap i{font-size:.9375rem}
@@ -176,6 +180,26 @@ dialog{position:fixed;inset:0;width:100%;height:100%;max-width:none;max-height:n
 .close{position:fixed;z-index:2;top:1rem;right:var(--gut)}
 [hidden]{display:none!important}
 
+@media (min-width:1024px){
+  .hero{--u:min(1vw,1.88svh,20px);padding-top:.4rem}
+  .hero .cover{margin-top:calc(var(--u)*.7)}
+  .hero .over{font-size:calc(var(--u)*1.75)}
+  .hero .peel svg{transform:scaleX(-1)}
+  .hero .peel{left:auto;right:37.5cqw;flex-direction:row-reverse;top:calc(100% + var(--u)*1.5);font-size:max(14px,calc(var(--u)*1.1))}
+  .hero .about{grid-template-columns:auto minmax(0,1.3fr) minmax(0,1.12fr);gap:calc(var(--u)*4);margin-top:calc(var(--u)*4.4)}
+  .hero .sel{padding:.4rem .4rem 0}
+  .hero .sel img{width:auto;height:calc(var(--u)*28)}
+  .hero .hi small{font-size:calc(var(--u)*2.5)}
+  .hero .hi b{font-size:calc(var(--u)*7.4)}
+  .hero .hello p{font-size:max(15px,calc(var(--u)*1.3));margin:calc(var(--u)*1.1) 0}
+  .hero .btn{min-height:2.75rem}
+  .hero .bio{margin-top:calc(var(--u)*1.7);max-width:none}
+  .hero .h3{font-size:calc(var(--u)*1.7);line-height:1;margin-bottom:calc(var(--u)*.8)}
+  .hero .apps{gap:calc(var(--u)*.7) .5rem;margin-bottom:calc(var(--u)*1.8);max-width:calc(var(--u)*26)}
+  .hero .apps li{font-size:max(12.5px,calc(var(--u)*.95))}
+  .hero .apps b{width:calc(var(--u)*3.5);margin-bottom:.3rem}
+  .hero .exp li{font-size:max(13.5px,calc(var(--u)*1.08));line-height:1.28;padding:calc(var(--u)*.42) 0;grid-template-columns:6.4em 1fr}
+}
 @media (max-width:1023px){
   .about{grid-template-columns:minmax(8rem,.5fr) minmax(0,1.5fr)}
   .side{grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr;gap:2.5rem}
@@ -241,14 +265,24 @@ dialog{position:fixed;inset:0;width:100%;height:100%;max-width:none;max-height:n
         <div class="rest">
           <p>I edit video, build motion design and make AI ads. You send an idea or raw footage, I send back a finished video.</p>
           <div class="acts"><a class="btn" data-magnet href="#dm">DM me</a></div>
+          <ul class="exp bio">
+            <li><b>Location</b><span>Prague, Czechia<i>From Ukraine, working remotely</i></span></li>
+            <li><b>Languages</b><span>English B1, Czech C1<i>Ukrainian and Russian, native</i></span></li>
+          </ul>
         </div>
       </div>
       <div class="side">
         <div>
           <h2 class="h3 x">Skills</h2>
           <ul class="apps">
-            <li><b aria-hidden="true">Cc</b>CapCut</li><li><b aria-hidden="true">Cl</b>Claude Code</li><li><b aria-hidden="true">Kl</b>Kling</li><li><b aria-hidden="true">Sd</b>Seedance</li>
-            <li><b aria-hidden="true">Ve</b>Veo</li><li><b aria-hidden="true">Hf</b>Higgsfield</li><li><b aria-hidden="true">El</b>ElevenLabs</li><li><b aria-hidden="true">Hg</b>HeyGen</li>
+            <li><b><img src="media/apps/capcut.webp" width="48" height="48" alt=""></b>CapCut</li>
+            <li><b><img src="media/apps/claude-code.webp" width="48" height="48" alt=""></b>Claude Code</li>
+            <li><b><img src="media/apps/kling.webp" width="48" height="48" alt=""></b>Kling</li>
+            <li><b><img src="media/apps/seedance.webp" width="48" height="48" alt=""></b>Seedance</li>
+            <li><b><img src="media/apps/veo.webp" width="48" height="48" alt=""></b>Veo</li>
+            <li><b><img class="full" src="media/apps/higgsfield.webp" width="48" height="48" alt=""></b>Higgsfield</li>
+            <li><b><img src="media/apps/elevenlabs.webp" width="48" height="48" alt=""></b>ElevenLabs</li>
+            <li><b><img src="media/apps/heygen.webp" width="48" height="48" alt=""></b>HeyGen</li>
           </ul>
         </div>
         <div>
@@ -256,7 +290,7 @@ dialog{position:fixed;inset:0;width:100%;height:100%;max-width:none;max-height:n
           <ul class="exp">
             <li><b>2 years</b><span>Video editing<i>Reels, TikTok, freelance</i></span></li>
             <li><b>1 year</b><span>AI video<i>Script, picture, voice, edit</i></span></li>
-            <li><b>Now</b><span>Final year of IT school<i>Prague, working remotely</i></span></li>
+            <li><b>Now</b><span>Final year of IT school<i>Prague</i></span></li>
           </ul>
         </div>
       </div>
@@ -334,10 +368,11 @@ dialog{position:fixed;inset:0;width:100%;height:100%;max-width:none;max-height:n
 </dialog>
 
 <script src="works.js?v=20261228c"></script>
+<script src="blur.js?v=1"></script>
 <script src="vendor/rb.js?v=2"></script>
 <script>
 (function(){
-  var W = window.WORKS || [], $ = function(id){ return document.getElementById(id); };
+  var W = window.WORKS || [], B = window.BLUR || {}, $ = function(id){ return document.getElementById(id); };
   var still = matchMedia("(prefers-reduced-motion:reduce)").matches, mouse = matchMedia("(hover:hover) and (pointer:fine)").matches;
   function run(v){ var p = v.play(); if (p && p.catch) p.catch(function(){}); }
   function find(slug){ for (var i = 0; i < W.length; i++) if (W[i].slug === slug) return i; return -1; }
@@ -349,15 +384,19 @@ dialog{position:fixed;inset:0;width:100%;height:100%;max-width:none;max-height:n
   var eye = new IntersectionObserver(function(es){
     es.forEach(function(e){ if (e.isIntersecting && !view.open) wake(e.target); else if (e.target === live) wake(null), e.target.pause(); });
   }, { rootMargin:"-42% 0px -42% 0px" });
+  /* ролики на экране подгружаются заранее → под курсором играют сразу */
+  var near = new IntersectionObserver(function(es){ es.forEach(function(e){ if (e.isIntersecting){ e.target.preload = "auto"; near.unobserve(e.target); } }); });
   function card(i, cap, tilt){
     var w = W[i], wide = w.ratio === "16/9", b = document.createElement("button");
     b.type = "button"; b.className = "pic" + (wide ? " wide" : "") + (tilt ? " plated" : "");
     b.style.setProperty("--r", wide ? "16/9" : "9/16"); if (tilt) b.style.setProperty("--t", tilt + "deg");
-    b.innerHTML = '<span class="frame"><span class="shot"><img src="media/preview/' + w.slug + '.webp" alt="" loading="lazy" decoding="async">'
+    b.innerHTML = '<span class="frame"><span class="shot" style="background-image:url(data:image/webp;base64,' + (B[w.slug] || "") + ')"><img src="media/preview/' + w.slug + '.webp" alt="" decoding="sync"' + (tilt ? ' loading="lazy"' : "") + '>'
       + '<video muted loop playsinline preload="none" tabindex="-1" src="media/preview/' + w.slug + '.mp4"></video></span></span>'
       + '<span class="cap"><b>' + (cap ? cap[0] : w.name) + '</b><i>' + (cap ? cap[1] : w.sub) + '</i></span>';
     var v = b.querySelector("video");
-    v.addEventListener("playing", function(){ v.classList.add("on"); });
+    /* ролик открывается, только когда его кадр уже нарисован: до этого стоит обложка */
+    v.addEventListener("playing", function(){ var on = function(){ v.classList.add("on"); }; if (v.requestVideoFrameCallback) v.requestVideoFrameCallback(on); else setTimeout(on, 80); });
+    if (mouse) near.observe(v);
     if (mouse){ b.addEventListener("mouseenter", function(){ wake(v); }); b.addEventListener("mouseleave", function(){ v.pause(); }); }
     else if (!still) eye.observe(v);
     return b;
@@ -414,6 +453,10 @@ dialog{position:fixed;inset:0;width:100%;height:100%;max-width:none;max-height:n
     b.addEventListener("click", function(){ tab = t[0]; many = STEP; [].forEach.call($("tabs").children, function(x){ x.setAttribute("aria-pressed", x === b); }); fill(); });
     $("tabs").appendChild(b);
   });
+  /* обложки всего списка скачиваются, когда до раздела остаётся пара экранов */
+  var kept = [], ahead = new IntersectionObserver(function(es){ if (!es.some(function(e){ return e.isIntersecting; })) return; ahead.disconnect();
+    W.forEach(function(w){ var m = new Image(); m.src = "media/preview/" + w.slug + ".webp"; if (m.decode) m.decode().catch(function(){}); kept.push(m); }); }, { rootMargin:"2000px 0px" });
+  ahead.observe($("works"));
   $("showAll").textContent = "Show all " + W.length + " works";
   $("showAll").addEventListener("click", function(){ $("every").hidden = false; this.parentNode.hidden = true; fill(); $("tabs").firstChild.focus({ preventScroll:true }); });
   $("more").addEventListener("click", function(){ var n = many; many += STEP; fill(n); });
