@@ -33,8 +33,8 @@ svg{width:1.15em;height:1.15em;fill:currentColor;flex:none}
 
 /* две бумаги: светлая с сеткой и чёрная; каждая следующая лежит рваным краем на предыдущей */
 .paper,.black{position:relative;padding:clamp(4.5rem,9vw,8.5rem) var(--gut)}
-.paper{--cell:rgb(13 18 15/.055);--bg:linear-gradient(var(--cell) 1px,transparent 1px) 0 0/28px 28px,linear-gradient(90deg,var(--cell) 1px,transparent 1px) 0 0/28px 28px,url(media/art/paper.webp) 50% 0/1600px var(--paper);background:var(--bg)}
-.black{--bg:url(media/art/black.webp) 50% 0/1600px var(--ink);background:var(--bg);color:var(--bone)}
+.paper{--cell:rgb(13 18 15/.055);--bg:linear-gradient(var(--cell) 1px,transparent 1px) 0 0/28px 28px,linear-gradient(90deg,var(--cell) 1px,transparent 1px) 0 0/28px 28px,url(media/art/grain.png) 0 0/160px,url(media/art/paper.webp?v=2) 50% 0/1600px var(--paper);background:var(--bg)}
+.black{--bg:url(media/art/grain.png) 0 0/160px,url(media/art/black.webp?v=2) 50% 0/1600px var(--ink);background:var(--bg);color:var(--bone)}
 .torn{--e:74px;--tx:30% 0;background:none;isolation:isolate}
 .torn::after{content:"";position:absolute;z-index:-1;inset:calc(var(--e)*-1) 0 0;background:var(--bg);pointer-events:none;
   -webkit-mask:url(media/art/tear-mask.webp) var(--tx)/2400px 76px repeat-x,linear-gradient(#000 0 0) 0 75px/100% calc(100% - 75px) no-repeat;mask:url(media/art/tear-mask.webp) var(--tx)/2400px 76px repeat-x,linear-gradient(#000 0 0) 0 75px/100% calc(100% - 75px) no-repeat}
@@ -98,7 +98,7 @@ svg{width:1.15em;height:1.15em;fill:currentColor;flex:none}
 
 /* ───────── ФОТОКАРТОЧКА: белая рамка, сзади пластина металла и жёсткая тень ───────── */
 .clients{z-index:3}
-.row{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(1.75rem,3.2vw,3.5rem);margin-top:clamp(2.5rem,5vw,4.5rem)}
+.row{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:clamp(1.5rem,2.5vw,2.75rem);align-items:start;margin-top:clamp(2.5rem,5vw,4.5rem)}
 .pic{position:relative;display:block;width:100%;z-index:0}
 .frame{position:relative;display:block;rotate:var(--t,0deg);transition:rotate .35s var(--out)}
 .shot{position:relative;display:block;aspect-ratio:var(--r);border:clamp(5px,.55vw,8px) solid #fafbf9;background:var(--ink);overflow:hidden}
@@ -132,16 +132,17 @@ svg{width:1.15em;height:1.15em;fill:currentColor;flex:none}
 .res p{font-size:clamp(1.25rem,2vw,1.8rem);line-height:1.3;margin-top:1.75rem;max-width:19em;text-wrap:balance}
 .two{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.4rem,2.6vw,2.6rem);padding-right:.75rem}
 
-.moreh{margin-top:clamp(6rem,11vw,11rem)}
+.works{z-index:6}
+.works .cap i{color:var(--dim)}
 #polaroids{margin-top:1.5rem;min-height:clamp(12rem,28vw,24rem);display:grid;align-items:center}
 .bounce-cards__card{box-shadow:0 2px 3px rgb(0 0 0/.14),0 14px 26px -10px rgb(0 0 0/.4)}
-.bounce-cards__card--clickable:focus-visible{outline-color:var(--deep)}
+.bounce-cards__card--clickable:focus-visible{outline-color:var(--green)}
 .all{display:flex;justify-content:center;margin-top:2rem}
 #every{margin-top:3rem}
 .tabs{display:flex;flex-wrap:wrap;gap:.25rem 1.75rem;margin-bottom:1.5rem}
-.tabs button{min-height:2.75rem;font-weight:600;color:var(--soft);border-bottom:3px solid transparent}
-.tabs [aria-pressed=true]{color:var(--ink);border-color:var(--deep)}
-.grid{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:2rem 1.1rem;grid-auto-flow:dense}
+.tabs button{min-height:2.75rem;font-weight:600;color:var(--dim);border-bottom:3px solid transparent}
+.tabs [aria-pressed=true]{color:var(--bone);border-color:var(--green)}
+.grid{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:2rem 1.1rem;grid-auto-flow:dense;align-items:start}
 .grid .wide{grid-column:span 2}
 .grid .shot{border-width:5px}
 .grid .cap{padding-top:.65rem}
@@ -149,15 +150,15 @@ svg{width:1.15em;height:1.15em;fill:currentColor;flex:none}
 .grid .cap i{font-size:.9375rem}
 
 /* ───────── КОНТАКТ ───────── */
-.dm{z-index:6;padding-top:clamp(4rem,8vw,7rem);padding-bottom:1.5rem;text-align:center}
+.dm{z-index:7;padding-top:clamp(4rem,8vw,7rem);padding-bottom:1.5rem;text-align:center}
 .rows{position:absolute;inset:0;overflow:hidden;pointer-events:none}
-.rows span{display:block;white-space:nowrap;font-weight:800;font-size:clamp(7rem,17vw,16rem);line-height:.98;letter-spacing:-.06em;color:#18201c}
+.rows span{display:block;white-space:nowrap;font-weight:800;font-size:clamp(7rem,17vw,16rem);line-height:.98;letter-spacing:-.06em;color:rgb(13 18 15/.07)}
 .rows span:nth-child(even){margin-left:-.9em}
-.disc{position:relative;width:min(34rem,82vw);aspect-ratio:1;margin:0 auto;background:url(media/art/disc.webp) 50%/100%;display:grid;place-items:center}
-.disc h2{font-size:clamp(6rem,15.5vw,14rem);font-weight:800;letter-spacing:-.065em;line-height:.9;white-space:nowrap;margin-top:.18em}
+.disc{position:relative;color:var(--bone);width:min(34rem,82vw);aspect-ratio:1;margin:0 auto;background:url(media/art/disc.webp) 50%/100%;display:grid;place-items:center}
+.disc h2{font-size:clamp(5rem,15vw,9.4rem);font-weight:800;letter-spacing:-.065em;line-height:.9;white-space:nowrap;margin-top:.18em}
 .disc p{position:absolute;left:0;right:0;top:73%;font-size:clamp(1.05rem,1.8vw,1.5rem);font-weight:500}
 .dm .acts{position:relative;justify-content:center;margin-top:2.25rem}
-.facts{position:relative;display:flex;flex-wrap:wrap;justify-content:center;gap:.35rem 2.25rem;margin-top:clamp(3rem,6vw,5rem);color:var(--dim);font-size:1rem}
+.facts{position:relative;display:flex;flex-wrap:wrap;justify-content:center;gap:.35rem 2.25rem;margin-top:clamp(3rem,6vw,5rem);color:var(--soft);font-size:1rem}
 
 /* ───────── ПРОСМОТР ───────── */
 dialog{position:fixed;inset:0;width:100%;height:100%;max-width:none;max-height:none;border:0;background:var(--ink);color:var(--bone);overflow:auto;overscroll-behavior:contain}
@@ -179,8 +180,14 @@ dialog{position:fixed;inset:0;width:100%;height:100%;max-width:none;max-height:n
   .about{grid-template-columns:minmax(8rem,.5fr) minmax(0,1.5fr)}
   .side{grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr;gap:2.5rem}
   .row{grid-template-columns:1fr 1fr}
+  .row .pic:first-child{grid-column:1/-1;display:grid;grid-template-columns:subgrid;align-items:end}
+  .row .pic:first-child .cap{padding:0 0 .5rem .75rem}
   .pairs{grid-template-columns:minmax(0,1fr);max-width:40rem;gap:3rem}
   .grid{grid-template-columns:repeat(4,minmax(0,1fr))}
+}
+@media (min-width:700px) and (max-width:1023px){
+  main .torn{padding-bottom:9rem}
+  .row{row-gap:3.25rem}
 }
 @media (max-width:699px){
   .hero{padding-top:1rem;padding-bottom:12rem}
@@ -284,7 +291,12 @@ dialog{position:fixed;inset:0;width:100%;height:100%;max-width:none;max-height:n
         <div><h2><small>two AI clips</small><span class="big x" style="display:block">270K</span></h2><p>views on YouTube Shorts. Each clip cost $3 to make.</p></div>
         <div class="two" id="two"></div>
       </div>
-      <h2 class="duo moreh"><small>a few</small><span class="x">More works</span></h2>
+    </div>
+  </section>
+
+  <section class="black torn works" id="works">
+    <div class="in">
+      <h2 class="duo"><small>a few</small><span class="x">More works</span></h2>
       <div id="polaroids"></div>
       <div class="all"><button class="btn" id="showAll" type="button"></button></div>
       <div id="every" hidden>
@@ -296,7 +308,7 @@ dialog{position:fixed;inset:0;width:100%;height:100%;max-width:none;max-height:n
   </section>
 </main>
 
-<footer class="black torn dm" id="dm">
+<footer class="paper torn dm" id="dm">
   <div class="rows" aria-hidden="true"><span>DM me DM me DM me</span><span>DM me DM me DM me</span><span>DM me DM me DM me</span><span>DM me DM me DM me</span><span>DM me DM me DM me</span></div>
   <div class="disc"><h2>DM me</h2><p>@danylokorobko</p></div>
   <div class="acts">
@@ -352,10 +364,11 @@ dialog{position:fixed;inset:0;width:100%;height:100%;max-width:none;max-height:n
   }
 
   var CLIENTS = [
-    ["promin-voice-panel-footage", "Voice on wood", "PROMIN Laser Studio, footage", -1.6],
-    ["promin-voice-panel", "Voice on wood, motion", "PROMIN Laser Studio, no footage", 1.2],
+    ["kevin-hart-podcast-motion", "Focus on the solution", "Podcast clip, personal project", -1.4],
+    ["yolk-app-motion", "Yolk, fridge to dinner", "App promo, own concept", 1.6],
     ["lume-ai-films-reel", "Three rules for AI films", "School by Lume, test task", -1.1],
-    ["yolk-app-motion", "Yolk, fridge to dinner", "App promo, own concept", 1.7]
+    ["promin-voice-panel-footage", "Voice on wood", "PROMIN Laser Studio", 1.3],
+    ["promin-voice-panel", "Voice on wood, motion", "PROMIN Laser Studio", -1.6]
   ], cl = CLIENTS.map(function(c){ return find(c[0]); });
   CLIENTS.forEach(function(c, k){ var b = card(cl[k], [c[1], c[2]], c[3]); b.addEventListener("click", function(){ open(cl[k], cl); }); $("row").appendChild(b); });
 
