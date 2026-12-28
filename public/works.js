@@ -7,8 +7,9 @@
    kind:   "edit" — монтаж и motion design, "ai" — сделано через ИИ
    ratio:  "9/16" вертикальное, "16/9" горизонтальное
    file:   видео в public/media/video/ (mp4, до 25 МиБ — предел Cloudflare)
-   poster: кадр-превью в public/media/posters/
+   poster: старая обложка; сетка берёт media/preview/<slug>.webp и .mp4 (4 секунды без звука)
    link:   ссылка на опубликованный ролик (необязательно), показывается в окне просмотра
+   credit: кого указать под роликом (музыка, съёмка, модели), необязательно
    embed:  если вместо файла появится ссылка на YouTube/Vimeo
 
    Чтобы добавить работу — скопируй соседний объект и смени slug, num и тексты.
@@ -31,6 +32,7 @@ window.WORKS = [
     embed: null,
     tags: ["Motion design", "App promo", "Sound design"],
     brief: "A 23-second promo for Yolk, an app I made up: take a photo of your fridge and it tells you what to cook. It opens on a line everyone has said, \"There's nothing to eat\", over a full fridge, and ends with dinner on the table. Food photos from Pexels.",
+    credit: "Food photos: Pexels.",
     did: [
       "Let the food finish the sentence: eggs, tomatoes and a jar jump off the shelves and land in the text in place of words.",
       "Carried one object through the story: the egg cracks, its yolk becomes the \"o\" in the logo, and then the shutter button in the app.",
@@ -49,6 +51,7 @@ window.WORKS = [
     embed: null,
     tags: ["Motion design", "Real estate", "Sound design"],
     brief: "A 34-second property film for Casa Alta, a villa I made up. The price is on screen from the first frame, the house builds itself out of a blueprint, and every cut lands on the beat of \"Panic\" by EsDeeKid. Stock footage by Alef Morais (Pexels). Car model: Darmstadt Graphics Group, CC BY 4.0.",
+    credit: "Music: \"Panic\" by EsDeeKid. Footage: Alef Morais (Pexels). Car model: Darmstadt Graphics Group, CC BY 4.0.",
     did: [
       "Cut separate stock clips into one continuous flight: the camera speeds up into each cut and slows down out of it in the same direction.",
       "Laid the numbers into the footage: the plot size sits on the lawn, the pool length runs along its edge, and eight seats are counted around the table.",
@@ -85,6 +88,7 @@ window.WORKS = [
     embed: null,
     tags: ["Podcast clip", "Motion design", "Kinetic captions"],
     brief: "A 25-second clip of Kevin Hart talking about his father, taken from the On Purpose with Jay Shetty podcast. The talking head alternates with animated scenes, so the viewer sees what he is talking about. A personal project, not commissioned.",
+    credit: "Source: On Purpose with Jay Shetty. Not commissioned.",
     did: [
       "Found one complete thought in the episode, cut the pauses and hid every join.",
       "Gave each idea its own picture: a red tangle for the problem that straightens into an arrow on \"solution\", a padlock for what you can't change, a road that turns around.",
@@ -121,6 +125,7 @@ window.WORKS = [
     embed: null,
     tags: ["Talking head", "Word-by-word captions", "Sound design"],
     brief: "A 40-second ad reel cut as a test task for School by Lume, a course on AI filmmaking. The voice-over and footage were theirs; the edit, the graphics and the sound are mine. Every rule the speaker names is shown on screen as he says it.",
+    credit: "Voice-over and footage: School by Lume. Edit, graphics and sound: mine.",
     did: [
       "Opened on the speaker's face, then cut to six shots where the word \"different\" changes its look every time, just like the character it describes.",
       "Split the screen for rule one: the character sheet on top, the same character in the film below.",
