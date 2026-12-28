@@ -117,7 +117,7 @@ svg{width:1.15em;height:1.15em;fill:currentColor;flex:none}
 
 /* ───────── БЫЛО / СТАЛО ───────── */
 .ba{z-index:4}
-.pairs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(1.5rem,2.6vw,2.75rem);margin-top:clamp(2.5rem,5vw,4.5rem)}
+.pairs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(2.5rem,4vw,4rem) clamp(1.5rem,2.6vw,2.75rem);margin-top:clamp(2.5rem,5vw,4.5rem)}
 .pair{display:block;width:100%}
 .lab{display:grid;grid-template-columns:1fr 1fr;padding-bottom:.6rem;font-weight:600}
 .lab span:first-child{color:var(--dim);font-weight:500}
@@ -367,8 +367,8 @@ dialog{position:fixed;inset:0;width:100%;height:100%;max-width:none;max-height:n
   </div>
 </dialog>
 
-<script src="works.js?v=20261228c"></script>
-<script src="blur.js?v=1"></script>
+<script src="works.js?v=20261229a"></script>
+<script src="blur.js?v=2"></script>
 <script src="vendor/rb.js?v=2"></script>
 <script>
 (function(){
@@ -416,6 +416,7 @@ dialog{position:fixed;inset:0;width:100%;height:100%;max-width:none;max-height:n
 
   /* ═════ Было / стало. Слева и справа один файл → не расходятся. Играет одна пара, потом следующая ═════ */
   var PAIRS = [
+    ["wrap", "bmw-m3-wrap-motion", "3D blockout", "Final render", "Pick a wrap, BMW M3", "3D motion, personal project"],
     ["thock", "thock-keyboard-motion", "3D blockout", "Final render", "THOCK, keyboard", "3D motion, own concept"],
     ["casa", "casa-alta-villa-motion", "Raw footage", "Final edit", "Casa Alta, villa", "Stock footage by Alef Morais"],
     ["podcast", "kevin-hart-podcast-motion", "Raw podcast", "Final edit", "Focus on the solution", "Personal project"]
@@ -426,16 +427,17 @@ dialog{position:fixed;inset:0;width:100%;height:100%;max-width:none;max-height:n
     b.innerHTML = '<span class="lab"><span>' + p[2] + '</span><span>' + p[3] + '</span></span><span class="duel"><video muted playsinline preload="none" tabindex="-1" poster="media/ba/' + p[0] + '.webp" src="media/ba/' + p[0] + '.mp4"></video></span>'
       + '<span class="cap"><b>' + p[4] + '</b><i>' + p[5] + '</i></span>';
     var v = b.querySelector("video"); pv.push(v);
-    v.addEventListener("ended", function(){ if (stacked.matches || v._over) run(v); else duel((k + 1) % PAIRS.length); });
+    v.addEventListener("ended", function(){ if (stacked.matches || v._over) run(v); else { for (var n = 1; n <= PAIRS.length; n++){ var q = (k + n) % PAIRS.length; if (seen[q]) return duel(q); } } });
     b.addEventListener("mouseenter", function(){ if (mouse){ v._over = true; duel(k); } });
     b.addEventListener("mouseleave", function(){ v._over = false; });
     b.addEventListener("click", function(){ open(ps[k], ps); });
     $("pairs").appendChild(b);
   });
-  var stacked = matchMedia("(max-width:1023px)");
+  var stacked = matchMedia("(max-width:1023px)"), seen = [];
   var ring = new IntersectionObserver(function(es){ es.forEach(function(e){ var k = pv.indexOf(e.target);
     if (stacked.matches){ if (e.isIntersecting){ inView = true; duel(k); } else e.target.pause(); }
-    else if (k === 0){ inView = e.isIntersecting; if (inView) duel(turn); else pv.forEach(function(v){ v.pause(); }); } }); }, { threshold:.55 });
+    else seen[k] = e.isIntersecting; });
+    if (!stacked.matches){ var first = seen.indexOf(true); inView = first >= 0; if (!inView) pv.forEach(function(v){ v.pause(); }); else if (!seen[turn] || pv[turn].paused) duel(seen[turn] ? turn : first); } }, { threshold:.55 });
   pv.forEach(function(v){ ring.observe(v); });
 
   /* ═════ Снимки и полный список по кнопке ═════ */
