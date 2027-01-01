@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Danylo Korobko, motion design and video editing</title>
 <meta name="description" content="Portfolio of Danylo Korobko: motion design, video editing and AI ads. Two AI clips with 270K views on YouTube Shorts.">
 <meta name="theme-color" content="#e9ece7">
@@ -17,10 +17,12 @@
   color-scheme:light;
   --paper:#e9ece7; --ink:#0d120f; --bone:#f4f6f3; --soft:#565e59; --dim:#9aa59f;
   --green:#1fcf7c; --deep:#0b7a42;
-  --gut:clamp(1rem,4vw,4rem); --out:cubic-bezier(.16,1,.3,1);
+  --gut:max(clamp(1rem,4vw,4rem),env(safe-area-inset-left,0px),env(safe-area-inset-right,0px)); --out:cubic-bezier(.16,1,.3,1);
 }
 *{margin:0;padding:0;box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth;background:var(--ink)}
+html{scroll-behavior:smooth;background:var(--ink);-webkit-text-size-adjust:100%;text-size-adjust:100%;-webkit-tap-highlight-color:transparent}
+a,button{touch-action:manipulation}
+button,.btn{-webkit-user-select:none;user-select:none}
 body{color:var(--ink);font:400 1.0625rem/1.5 "Inter Tight","Segoe UI",system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:clip}
 img,video{display:block}
 a{color:inherit;text-decoration:none}
@@ -51,16 +53,15 @@ svg{width:1.15em;height:1.15em;fill:currentColor;flex:none}
 .black .sub{color:var(--dim)}
 
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:.6rem;min-height:3.25rem;padding:0 1.5rem;background:var(--ink);color:var(--bone);font-weight:600;white-space:nowrap;transition:background-color .2s,color .2s,transform .15s var(--out)}
-.btn:hover{background:var(--deep)}
-.btn:active{transform:scale(.97)}
+.btn:active{transform:scale(.97);background:var(--deep)}
 .black .btn{background:var(--bone);color:var(--ink)}
-.black .btn:hover{background:var(--green)}
+.black .btn:active,.ico:active{background:var(--green);color:var(--ink)}
 
 /* ───────── ОБЛОЖКА ───────── */
 .hero{padding-top:1.1rem;padding-bottom:clamp(10rem,21vw,20rem);overflow:clip}
 .nav{display:flex;justify-content:flex-end;gap:clamp(1.1rem,2.6vw,2.25rem);font-weight:500}
 .nav a{display:inline-flex;align-items:center;min-height:2.75rem}
-.nav a:hover{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:.35em}
+.nav a:active{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:.35em}
 .cover{container-type:inline-size;margin-top:clamp(1.5rem,4vw,3.5rem)}
 .over{display:flex;justify-content:space-between;font:900 clamp(.75rem,2cqw,1.9rem)/1 "Archivo X",sans-serif;text-transform:uppercase;letter-spacing:-.01em;margin-bottom:.45em}
 .word{position:relative;font-size:13.28cqw;line-height:.86;white-space:nowrap;height:.86em}
@@ -110,7 +111,7 @@ svg{width:1.15em;height:1.15em;fill:currentColor;flex:none}
 .shot video{opacity:0;background:none}
 .shot video.on{opacity:1}
 .plated .frame::before{content:"";position:absolute;z-index:-1;inset:4% -4.5% -2.4% 12%;background:url(media/art/plate.webp) 50% 50%/cover;rotate:calc(var(--t,0deg)*-1.6);box-shadow:8px 8px 0 var(--ink);transition:rotate .35s var(--out)}
-.pic:hover .frame,.pic:focus-visible .frame,.pic:hover .frame::before{rotate:0deg}
+.pic:focus-visible .frame{rotate:0deg}
 .cap{display:block;padding-top:1.5rem;line-height:1.35}
 .cap b{display:block;font-size:1.1875rem;font-weight:700;letter-spacing:-.015em}
 .cap i{display:block;font-style:normal;color:var(--soft)}
@@ -169,18 +170,26 @@ dialog{position:fixed;inset:0;width:100%;height:100%;max-width:none;max-height:n
 .view{min-height:100%;display:grid;grid-template-columns:minmax(0,auto) minmax(16rem,24rem);justify-content:center;gap:clamp(1.5rem,4vw,4rem);align-items:center;padding:1.25rem var(--gut)}
 .screen{display:grid;place-items:center}
 .screen video{max-width:100%;max-height:calc(100svh - 2.5rem);background:#000}
-.txt h3{font-size:clamp(1.6rem,2.6vw,2.5rem);line-height:1.05;font-weight:800;letter-spacing:-.045em;text-wrap:balance}
+.txt h3{font-size:clamp(1.6rem,2.6vw,2.5rem);line-height:1.05;font-weight:800;letter-spacing:-.03em;text-wrap:balance}
 .txt .s{color:var(--green);margin-top:.7rem;font-weight:500}
 .txt .line{margin-top:1.1rem}
 .txt .credit{margin-top:1.1rem;color:var(--dim);font-size:.9375rem}
 .txt a{display:inline-flex;align-items:center;min-height:2.75rem;margin-top:.6rem;font-weight:600;text-decoration:underline;text-underline-offset:.3em}
 .steps{position:fixed;z-index:2;right:var(--gut);bottom:1.25rem;display:flex;gap:.6rem}
 .ico{display:grid;place-items:center;width:3rem;height:3rem;background:#1d2520;transition:background-color .2s,color .2s}
-.ico:hover{background:var(--green);color:var(--ink)}
-.close{position:fixed;z-index:2;top:1rem;right:var(--gut)}
+.close{position:fixed;z-index:2;top:calc(1rem + env(safe-area-inset-top,0px));right:var(--gut)}
 [hidden]{display:none!important}
 
-@media (min-width:1024px){
+@media (hover:hover) and (pointer:fine){
+  .btn:hover{background:var(--deep)}
+  .black .btn:hover,.ico:hover{background:var(--green);color:var(--ink)}
+  .nav a:hover{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:.35em}
+  .pic:hover .frame,.pic:hover .frame::before{rotate:0deg}
+}
+
+/* ───────── ЭКРАНЫ ─────────
+   компьютер и планшет на боку → планшет стоя → телефон стоя → телефон на боку */
+@media (min-width:1024px) and (orientation:landscape),(min-width:1280px){
   .hero{--u:min(1vw,1.88svh,20px);padding-top:.4rem}
   .hero .cover{margin-top:calc(var(--u)*.7)}
   .hero .over{font-size:calc(var(--u)*1.75)}
@@ -195,42 +204,59 @@ dialog{position:fixed;inset:0;width:100%;height:100%;max-width:none;max-height:n
   .hero .btn{min-height:2.75rem}
   .hero .bio{margin-top:calc(var(--u)*1.7);max-width:none}
   .hero .h3{font-size:calc(var(--u)*1.7);line-height:1;margin-bottom:calc(var(--u)*.8)}
-  .hero .apps{gap:calc(var(--u)*.7) .5rem;margin-bottom:calc(var(--u)*1.8);max-width:calc(var(--u)*26)}
+  .hero .apps{gap:calc(var(--u)*.7) .5rem;margin-bottom:calc(var(--u)*1.8);max-width:max(22.5rem,var(--u)*26)}
   .hero .apps li{font-size:max(12.5px,calc(var(--u)*.95))}
   .hero .apps b{width:calc(var(--u)*3.5);margin-bottom:.3rem}
   .hero .exp li{font-size:max(13.5px,calc(var(--u)*1.08));line-height:1.28;padding:calc(var(--u)*.42) 0;grid-template-columns:6.4em 1fr}
 }
-@media (max-width:1023px){
-  .about{grid-template-columns:minmax(8rem,.5fr) minmax(0,1.5fr)}
-  .side{grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr;gap:2.5rem}
-  .row{grid-template-columns:1fr 1fr}
-  .row .pic:first-child{grid-column:1/-1;display:grid;grid-template-columns:subgrid;align-items:end}
-  .row .pic:first-child .cap{padding:0 0 .5rem .75rem}
-  .pairs{grid-template-columns:minmax(0,1fr);max-width:40rem;gap:3rem}
-  .grid{grid-template-columns:repeat(4,minmax(0,1fr))}
+/* планшет на боку: высоты хватает, мелкий текст и значки крупнее */
+@media (min-width:1024px) and (max-width:1279px) and (min-height:700px) and (orientation:landscape){
+  .hero .sel img{height:calc(var(--u)*34)}
+  .hero .hello p{font-size:1.0625rem}
+  .hero .exp li{font-size:.9375rem;padding:.5rem 0}
+  .hero .apps{max-width:none}
+  .hero .apps li{font-size:.84375rem}
+  .hero .apps b{width:calc(var(--u)*4.4)}
 }
-@media (min-width:700px) and (max-width:1023px){
-  main .torn{padding-bottom:9rem}
-  .row{row-gap:3.25rem}
+@media (max-width:1023px),(max-width:1279px) and (orientation:portrait){
+  .about{grid-template-columns:minmax(8rem,.5fr) minmax(0,1.5fr)}
+  .bio{max-width:none}
+  .side{grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr;gap:2.5rem}
+  /* первая работа крупно, четыре рядом в два ряда; 2.36 — чтобы низ обеих сторон сошёлся */
+  .row{grid-template-columns:2.36fr 1fr 1fr;gap:1.9rem clamp(1.6rem,2.9vw,2.1rem);padding-right:.9rem}
+  .row .pic:first-child{grid-row:span 2}
+  .row .pic:first-child .frame::before{inset:3% -2% -1.6% 12%}
+  .row .pic:not(:first-child) .cap{padding-top:1.1rem}
+  .row .pic:not(:first-child) b{font-size:1rem}
+  .row .pic:not(:first-child) i{font-size:.875rem}
+  .grid{grid-template-columns:repeat(4,minmax(0,1fr))}
+  main .torn{padding-bottom:8.5rem}
 }
 @media (max-width:699px){
-  .hero{padding-top:1rem;padding-bottom:12rem}
-  .cover{margin-top:2.25rem}
-  .about{grid-template-columns:7.25rem minmax(0,1fr);gap:1.5rem;margin-top:5.5rem}
+  .cover{margin-top:1.25rem}
+  .over{white-space:nowrap;margin-bottom:.95em}
+  .exp li{grid-template-columns:5.9rem 1fr}
+  .exp b{font-size:1rem}
+  .about{grid-template-columns:clamp(5.5rem,27vw,7.25rem) minmax(0,1fr);gap:1.25rem;margin-top:5rem}
   .hi b{font-size:18.4vw}
   .hello{display:contents}
   .hello .hi{align-self:end;grid-column:2;grid-row:1}
   .sel{grid-row:1}
   .rest{grid-column:1/-1}
   .hello p{margin-top:0}
-  .paper,.black{padding-top:3.5rem;padding-bottom:6.5rem}
+  .paper,.black,main .torn{padding-top:3.5rem;padding-bottom:6.5rem}
+  .paper.hero{padding-top:calc(.5rem + env(safe-area-inset-top,0px));padding-bottom:9rem}
   .side{grid-template-columns:minmax(0,1fr);margin-top:1.75rem;gap:1.5rem}
   .duo .x{font-size:11.2vw}
-  .strip{height:15rem;padding:0}
-  .dm{padding-bottom:1.5rem}
+  .black.strip{height:15rem;padding:0}
+  .paper.dm{padding-bottom:calc(1.5rem + env(safe-area-inset-bottom,0px))}
   .strip .loop svg{width:230%;flex:none}
   .strip .cut{height:138%}
-  .row{gap:2.25rem 1.5rem;padding-right:.4rem}
+  .row{grid-template-columns:1fr 1fr;gap:2.25rem 1.5rem;padding-right:.4rem}
+  .row .pic:first-child{grid-row:auto;grid-column:1/-1;display:grid;grid-template-columns:subgrid;align-items:end}
+  .row .pic:first-child .cap{padding:0 0 .5rem .75rem}
+  .row .pic:first-child .frame::before{inset:4% -4.5% -2.4% 12%}
+  .pairs{grid-template-columns:minmax(0,1fr);gap:3rem}
   .cap b{font-size:1.0625rem}
   .cap i{font-size:.9375rem}
   .cap{padding-top:1.15rem}
@@ -238,8 +264,36 @@ dialog{position:fixed;inset:0;width:100%;height:100%;max-width:none;max-height:n
   .big{font-size:27.5vw}
   .grid{grid-template-columns:1fr 1fr}
   .disc h2{font-size:22vw}
-  .view{grid-template-columns:minmax(0,1fr);align-content:start;gap:1.25rem;padding-top:4.75rem;padding-bottom:5.5rem}
-  .screen video{max-height:66svh}
+}
+@media (max-width:359px){
+  .over{font-size:.65625rem}
+  .peel{gap:.15rem;font-size:.875rem}
+}
+/* просмотр стоя: ролик, под ним текст целиком; листание слева вверху, напротив крестика */
+@media (max-width:1279px) and (orientation:portrait),(max-width:699px){
+  .view{grid-template-columns:minmax(0,1fr);align-content:start;gap:1.25rem;padding-top:calc(4.75rem + env(safe-area-inset-top,0px));padding-bottom:calc(1.5rem + env(safe-area-inset-bottom,0px))}
+  .screen video{max-height:max(50svh,100svh - 22rem)}
+  .txt{width:100%;max-width:34rem;margin:0 auto}
+  .steps{top:calc(1rem + env(safe-area-inset-top,0px));bottom:auto;left:var(--gut);right:auto}
+}
+/* телефон на боку: всё по высоте экрана */
+@media (max-width:1023px) and (max-height:500px) and (orientation:landscape){
+  .about{grid-template-columns:7.5rem minmax(0,1fr);margin-top:5.5rem}
+  .hi b{font-size:5rem}
+  .row{grid-template-columns:repeat(5,minmax(0,1fr));gap:1.25rem}
+  .row .pic:first-child{display:block;grid-area:auto}
+  .row .pic .cap,.row .pic:first-child .cap{padding:1rem 0 0}
+  .row .pic b{font-size:.9375rem}
+  .row .pic i{font-size:.8125rem}
+  .pairs{grid-template-columns:1fr 1fr;gap:2.5rem 1.5rem}
+  .grid{grid-template-columns:repeat(4,minmax(0,1fr))}
+  .disc{width:18rem}
+  .disc h2{font-size:5rem}
+  .view{grid-template-columns:minmax(0,auto) minmax(13rem,24rem);align-content:center;gap:2rem;padding:1.25rem calc(var(--gut) + 4rem) 1.25rem var(--gut)}
+  .screen video{max-height:calc(100svh - 2.5rem)}
+  .steps{position:static;margin-top:1.1rem}
+  .res{grid-template-columns:minmax(0,1.35fr) minmax(0,1fr)}
+  .big{font-size:15.4vw}
 }
 @media (prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
@@ -369,7 +423,7 @@ dialog{position:fixed;inset:0;width:100%;height:100%;max-width:none;max-height:n
 
 <script src="works.js?v=20270101a"></script>
 <script src="blur.js?v=6"></script>
-<script src="vendor/rb.js?v=2"></script>
+<script src="vendor/rb.js?v=3"></script>
 <script>
 (function(){
   var W = window.WORKS || [], B = window.BLUR || {}, $ = function(id){ return document.getElementById(id); };
@@ -381,8 +435,12 @@ dialog{position:fixed;inset:0;width:100%;height:100%;max-width:none;max-height:n
   /* ═════ Карточка. Стоит обложкой, играет только под курсором; на телефоне — та, что в центре экрана ═════ */
   var live = null;
   function wake(v){ if (live && live !== v) live.pause(); live = v; if (v) run(v); }
+  /* без мыши: в середине экрана может стоять целый ряд → его карточки играют по очереди */
+  var band = [];
+  function row(){ band = band.filter(function(v){ return v.isConnected; }); if (!view.open && band.indexOf(live) < 0) wake(band[0] || null); }
   var eye = new IntersectionObserver(function(es){
-    es.forEach(function(e){ if (e.isIntersecting && !view.open) wake(e.target); else if (e.target === live) wake(null), e.target.pause(); });
+    es.forEach(function(e){ var k = band.indexOf(e.target); if (e.isIntersecting){ if (k < 0) band.push(e.target); } else { if (k >= 0) band.splice(k, 1); e.target.pause(); } });
+    row();
   }, { rootMargin:"-42% 0px -42% 0px" });
   /* ролики на экране подгружаются заранее → под курсором играют сразу */
   var near = new IntersectionObserver(function(es){ es.forEach(function(e){ if (e.isIntersecting){ e.target.preload = "auto"; near.unobserve(e.target); } }); });
@@ -398,7 +456,7 @@ dialog{position:fixed;inset:0;width:100%;height:100%;max-width:none;max-height:n
     v.addEventListener("playing", function(){ var on = function(){ v.classList.add("on"); }; if (v.requestVideoFrameCallback) v.requestVideoFrameCallback(on); else setTimeout(on, 80); });
     if (mouse) near.observe(v);
     if (mouse){ b.addEventListener("mouseenter", function(){ wake(v); }); b.addEventListener("mouseleave", function(){ v.pause(); }); }
-    else if (!still) eye.observe(v);
+    else if (!still){ v.loop = false; eye.observe(v); v.addEventListener("ended", function(){ var k = band.indexOf(v); if (k >= 0 && !view.open) wake(band[(k + 1) % band.length]); }); }
     return b;
   }
 
@@ -433,7 +491,7 @@ dialog{position:fixed;inset:0;width:100%;height:100%;max-width:none;max-height:n
     b.addEventListener("click", function(){ open(ps[k], ps); });
     $("pairs").appendChild(b);
   });
-  var stacked = matchMedia("(max-width:1023px)"), seen = [];
+  var stacked = matchMedia("(max-width:699px) and (orientation:portrait)"), seen = [];
   var ring = new IntersectionObserver(function(es){ es.forEach(function(e){ var k = pv.indexOf(e.target);
     if (stacked.matches){ if (e.isIntersecting){ inView = true; duel(k); } else e.target.pause(); }
     else seen[k] = e.isIntersecting; });
@@ -488,7 +546,7 @@ dialog{position:fixed;inset:0;width:100%;height:100%;max-width:none;max-height:n
   addEventListener("popstate", function(){ if (view.open) view.close(); });
   view.addEventListener("cancel", function(e){ e.preventDefault(); shut(); });
   view.addEventListener("click", function(e){ if (e.target === view || /^(view|screen|txt)$/.test(e.target.className)) shut(); });
-  view.addEventListener("close", function(){ $("vScreen").textContent = ""; document.documentElement.style.overflow = ""; if (inView) duel(turn); if (from) from.focus({ preventScroll:true }); });
+  view.addEventListener("close", function(){ $("vScreen").textContent = ""; document.documentElement.style.overflow = ""; if (inView) duel(turn); if (!mouse) row(); if (from) from.focus({ preventScroll:true }); });
   function step(d){ show(set[(set.indexOf(cur) + d + set.length) % set.length]); }
   $("vClose").addEventListener("click", shut);
   $("vPrev").addEventListener("click", function(){ step(-1); });

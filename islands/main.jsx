@@ -42,8 +42,8 @@ const Sticker = () => {
 };
 
 const Cards = ({ items: every, onOpen }) => {
-  const w = useWidth(), items = w < 700 ? every.slice(0, 3) : every, n = items.length;
-  const wide = Math.min(w - 48, 1180), size = Math.round(w < 700 ? wide * 0.43 : Math.min(270, wide * 0.26));
+  const w = useWidth(), items = every.slice(0, w < 700 ? 3 : w < 1024 ? 5 : every.length), n = items.length;
+  const wide = Math.min(w - 48, 1180), size = Math.round(w < 700 ? wide * 0.43 : Math.min(270, wide * (w < 1024 ? 0.3 : 0.26)));
   return (
     <BounceCards key={n} images={items.map(i => ({ src: i.src, alt: i.alt }))} containerWidth="100%" containerHeight={Math.round(size * 1.38)} cardSize={size}
       spread={(wide - size * 1.1) / (n - 1)} rotation={7} arc={size * 0.07} radius={0} borderWidth={Math.round(size * 0.045)} borderColor="#fafbf9" bounciness={0.35} hoverScale={1.08}
