@@ -23,7 +23,26 @@ window.WORKS = [
   /* ─────────────── МОНТАЖ И MOTION DESIGN ─────────────── */
 
   {
-    slug: "hurry-ice-cream-motion", num: "01", kind: "edit",
+    slug: "heyo-app-motion", num: "01", kind: "edit",
+    name: "Heyo, finally understand mom",
+    sub: "Own concept · 19 sec",
+    ratio: "9/16",
+    poster: "media/posters/heyo-app-motion.webp",
+    file: "media/video/heyo-app-motion.mp4",
+    embed: null,
+    tags: ["Motion design", "App promo", "Sound design"],
+    brief: "A promo for Heyo, a messenger I made up: you write in your language, they read it in theirs. Mom in Madrid asks if you've eaten, the message flies across Europe, and it lands on a phone as \"have you eaten?\".",
+    credit: "Photos: Pexels. Map: Natural Earth. Style inspired by a reel by @yxshrajk. Heyo is a made-up app.",
+    did: [
+      "Turned the chat bubble into the main character: it stretches in flight, squashes when it lands and never leaves the screen for long.",
+      "Explained the app with one gag: the bubble eats the word \"spanish\" letter by letter and spits out \"yours\".",
+      "Built the glass from scratch, so notifications and buttons bend whatever moves behind them.",
+      "Gave each language its own voice and every swallowed letter its own gulp, all on the beat."
+    ]
+  },
+
+  {
+    slug: "hurry-ice-cream-motion", num: "02", kind: "edit",
     name: "HURRY, the pickle stays",
     sub: "Own concept · 20 sec",
     ratio: "9/16",
@@ -42,7 +61,7 @@ window.WORKS = [
   },
 
   {
-    slug: "santa-gt3rs-chimney-motion", num: "02", kind: "edit",
+    slug: "santa-gt3rs-chimney-motion", num: "03", kind: "edit",
     name: "Santa vs. the GT3 RS",
     sub: "Personal project · 30 sec",
     ratio: "9/16",
@@ -61,7 +80,7 @@ window.WORKS = [
   },
 
   {
-    slug: "porsche-911-line-motion", num: "03", kind: "edit",
+    slug: "porsche-911-line-motion", num: "04", kind: "edit",
     name: "The line, Porsche 911",
     sub: "Personal project · 30 sec",
     ratio: "9/16",
@@ -80,7 +99,7 @@ window.WORKS = [
   },
 
   {
-    slug: "elon-musk-3-rockets-motion", num: "04", kind: "edit",
+    slug: "elon-musk-3-rockets-motion", num: "05", kind: "edit",
     name: "Elon Musk, 3 rockets",
     sub: "Personal project · 30 sec",
     ratio: "9/16",
@@ -99,7 +118,7 @@ window.WORKS = [
   },
 
   {
-    slug: "bmw-m3-wrap-motion", num: "05", kind: "edit",
+    slug: "bmw-m3-wrap-motion", num: "06", kind: "edit",
     name: "Pick a wrap, BMW M3",
     sub: "Personal project · 14 sec",
     ratio: "9/16",
@@ -114,25 +133,6 @@ window.WORKS = [
       "Gave each finish its own camera angle: low front, top down, a close-up of the headlight. Fast in, soft stop.",
       "Placed the colour name in the studio behind the car, so it moves with the room when the camera flies past.",
       "Tied the car to the music: it squats on its suspension with the kick, and chrome lands on the biggest bass hit."
-    ]
-  },
-
-  {
-    slug: "heyo-app-motion", num: "06", kind: "edit",
-    name: "Heyo, finally understand mom",
-    sub: "Own concept · 19 sec",
-    ratio: "9/16",
-    poster: "media/posters/heyo-app-motion.webp",
-    file: "media/video/heyo-app-motion.mp4",
-    embed: null,
-    tags: ["Motion design", "App promo", "Sound design"],
-    brief: "A promo for Heyo, a messenger I made up: you write in your language, they read it in theirs. Mom in Madrid asks if you've eaten, the message flies across Europe, and it lands on a phone as \"have you eaten?\".",
-    credit: "Photos: Pexels. Map: Natural Earth. Style inspired by a reel by @yxshrajk. Heyo is a made-up app.",
-    did: [
-      "Turned the chat bubble into the main character: it stretches in flight, squashes when it lands and never leaves the screen for long.",
-      "Explained the app with one gag: the bubble eats the word \"spanish\" letter by letter and spits out \"yours\".",
-      "Built the glass from scratch, so notifications and buttons bend whatever moves behind them.",
-      "Gave each language its own voice and every swallowed letter its own gulp, all on the beat."
     ]
   },
 
