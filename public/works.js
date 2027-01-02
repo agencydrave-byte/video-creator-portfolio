@@ -23,7 +23,26 @@ window.WORKS = [
   /* ─────────────── МОНТАЖ И MOTION DESIGN ─────────────── */
 
   {
-    slug: "heyo-app-motion", num: "01", kind: "edit",
+    slug: "mons-cosmetic-bag-motion", num: "01", kind: "edit",
+    name: "mons, one more lipstick",
+    sub: "Spec ad · 19 sec",
+    ratio: "9/16",
+    poster: "media/posters/mons-cosmetic-bag-motion.webp",
+    file: "media/video/mons-cosmetic-bag-motion.mp4",
+    embed: null,
+    tags: ["Motion design", "Product ad", "Sound design"],
+    brief: "A spec ad for mons, a Ukrainian cosmetic bag brand: \"just one more lipstick\" turns into perfume, a hairbrush and a hand cream, and the zip still closes in one pull. I made it to pitch the brand, they didn't commission it.",
+    credit: "Product photos and clips: @mons.ua. Not commissioned by the brand.",
+    did: [
+      "Opened on the thing every bag owner says, then answered it by fitting everything in.",
+      "Modelled the bags in 3D, each in its own fabric, with a zip that closes tooth by tooth.",
+      "Moved one bag through fabric swatches, a dating-style app, a chat and boarding passes, so every colour gets its own moment.",
+      "Landed the closing zip and the logo on the two big hits of the song."
+    ]
+  },
+
+  {
+    slug: "heyo-app-motion", num: "02", kind: "edit",
     name: "Heyo, finally understand mom",
     sub: "Own concept · 19 sec",
     ratio: "9/16",
@@ -42,7 +61,7 @@ window.WORKS = [
   },
 
   {
-    slug: "hurry-ice-cream-motion", num: "02", kind: "edit",
+    slug: "hurry-ice-cream-motion", num: "03", kind: "edit",
     name: "HURRY, the pickle stays",
     sub: "Own concept · 20 sec",
     ratio: "9/16",
@@ -61,7 +80,7 @@ window.WORKS = [
   },
 
   {
-    slug: "santa-gt3rs-chimney-motion", num: "03", kind: "edit",
+    slug: "santa-gt3rs-chimney-motion", num: "04", kind: "edit",
     name: "Santa vs. the GT3 RS",
     sub: "Personal project · 30 sec",
     ratio: "9/16",
@@ -80,7 +99,7 @@ window.WORKS = [
   },
 
   {
-    slug: "porsche-911-line-motion", num: "04", kind: "edit",
+    slug: "porsche-911-line-motion", num: "05", kind: "edit",
     name: "The line, Porsche 911",
     sub: "Personal project · 30 sec",
     ratio: "9/16",
@@ -99,7 +118,7 @@ window.WORKS = [
   },
 
   {
-    slug: "elon-musk-3-rockets-motion", num: "05", kind: "edit",
+    slug: "elon-musk-3-rockets-motion", num: "06", kind: "edit",
     name: "Elon Musk, 3 rockets",
     sub: "Personal project · 30 sec",
     ratio: "9/16",
@@ -118,7 +137,7 @@ window.WORKS = [
   },
 
   {
-    slug: "bmw-m3-wrap-motion", num: "06", kind: "edit",
+    slug: "bmw-m3-wrap-motion", num: "07", kind: "edit",
     name: "Pick a wrap, BMW M3",
     sub: "Personal project · 14 sec",
     ratio: "9/16",
@@ -137,7 +156,7 @@ window.WORKS = [
   },
 
   {
-    slug: "yolk-app-motion", num: "07", kind: "edit",
+    slug: "yolk-app-motion", num: "08", kind: "edit",
     name: "Yolk, fridge to dinner",
     sub: "Own concept · 23 sec",
     ratio: "9/16",
@@ -156,7 +175,7 @@ window.WORKS = [
   },
 
   {
-    slug: "casa-alta-villa-motion", num: "08", kind: "edit",
+    slug: "casa-alta-villa-motion", num: "09", kind: "edit",
     name: "Casa Alta, a $4.2M villa",
     sub: "Own concept · 34 sec",
     ratio: "9/16",
@@ -175,7 +194,7 @@ window.WORKS = [
   },
 
   {
-    slug: "thock-keyboard-motion", num: "09", kind: "edit",
+    slug: "thock-keyboard-motion", num: "10", kind: "edit",
     name: "THOCK, feel every key",
     sub: "Own concept · 30 sec",
     ratio: "9/16",
@@ -193,7 +212,7 @@ window.WORKS = [
   },
 
   {
-    slug: "kevin-hart-podcast-motion", num: "10", kind: "edit",
+    slug: "kevin-hart-podcast-motion", num: "11", kind: "edit",
     name: "Focus on the solution",
     sub: "Personal project · 25 sec",
     ratio: "9/16",
@@ -212,7 +231,7 @@ window.WORKS = [
   },
 
   {
-    slug: "mild-hot-sauce-motion", num: "11", kind: "edit",
+    slug: "mild-hot-sauce-motion", num: "12", kind: "edit",
     name: "MILD goes WILD",
     sub: "Own concept · 12 sec",
     ratio: "16/9",
@@ -230,7 +249,7 @@ window.WORKS = [
   },
 
   {
-    slug: "lume-ai-films-reel", num: "12", kind: "edit",
+    slug: "lume-ai-films-reel", num: "13", kind: "edit",
     name: "Three rules for AI films",
     sub: "Test task · School by Lume · 40 sec",
     ratio: "9/16",
@@ -250,7 +269,7 @@ window.WORKS = [
   },
 
   {
-    slug: "creatine-podcast-cut", num: "13", kind: "edit",
+    slug: "creatine-podcast-cut", num: "14", kind: "edit",
     name: "Podcast cut-down",
     sub: "Instagram Reels · 35 sec",
     ratio: "9/16",
@@ -268,7 +287,7 @@ window.WORKS = [
   },
 
   {
-    slug: "promin-voice-panel", num: "14", kind: "edit",
+    slug: "promin-voice-panel", num: "15", kind: "edit",
     name: "Voice on wood, motion only",
     sub: "Client: PROMIN Laser Studio · 28 sec",
     ratio: "9/16",
@@ -286,7 +305,7 @@ window.WORKS = [
   },
 
   {
-    slug: "promin-voice-panel-footage", num: "15", kind: "edit",
+    slug: "promin-voice-panel-footage", num: "16", kind: "edit",
     name: "Voice on wood, footage + motion",
     sub: "Client: PROMIN Laser Studio · 29 sec",
     ratio: "9/16",
@@ -304,7 +323,7 @@ window.WORKS = [
   },
 
   {
-    slug: "journal-motion-reel", num: "16", kind: "edit",
+    slug: "journal-motion-reel", num: "17", kind: "edit",
     name: "App promo, motion only",
     sub: "Vertical · 24 sec",
     ratio: "9/16",
@@ -322,7 +341,7 @@ window.WORKS = [
   },
 
   {
-    slug: "statsai-themes-motion", num: "17", kind: "edit",
+    slug: "statsai-themes-motion", num: "18", kind: "edit",
     name: "Product update in motion",
     sub: "StatsAI · 46 sec",
     ratio: "16/9",
@@ -340,7 +359,7 @@ window.WORKS = [
   },
 
   {
-    slug: "sunset-motivation", num: "18", kind: "edit",
+    slug: "sunset-motivation", num: "19", kind: "edit",
     name: "Sunset motivation reel",
     sub: "Instagram Reels · 40 sec",
     ratio: "9/16",
@@ -358,7 +377,7 @@ window.WORKS = [
   },
 
   {
-    slug: "talking-head-grid", num: "19", kind: "edit",
+    slug: "talking-head-grid", num: "20", kind: "edit",
     name: "Talking head on a grid",
     sub: "Instagram Reels · 30 sec",
     ratio: "9/16",
@@ -376,7 +395,7 @@ window.WORKS = [
   },
 
   {
-    slug: "creator-talking-head", num: "20", kind: "edit",
+    slug: "creator-talking-head", num: "21", kind: "edit",
     name: "Creator talking head",
     sub: "Instagram Reels · 20 sec",
     ratio: "9/16",
@@ -394,7 +413,7 @@ window.WORKS = [
   },
 
   {
-    slug: "text-explainer", num: "21", kind: "edit",
+    slug: "text-explainer", num: "22", kind: "edit",
     name: "Talking-head explainer",
     sub: "Vertical · 69 sec",
     ratio: "9/16",
@@ -412,7 +431,7 @@ window.WORKS = [
   },
 
   {
-    slug: "quiet-lifestyle", num: "22", kind: "edit",
+    slug: "quiet-lifestyle", num: "23", kind: "edit",
     name: "Quiet lifestyle reel",
     sub: "Instagram Reels · 25 sec",
     ratio: "9/16",
@@ -430,7 +449,7 @@ window.WORKS = [
   },
 
   {
-    slug: "bw-portrait", num: "23", kind: "edit",
+    slug: "bw-portrait", num: "24", kind: "edit",
     name: "Black and white cut",
     sub: "TikTok · 15 sec",
     ratio: "9/16",
@@ -448,7 +467,7 @@ window.WORKS = [
   },
 
   {
-    slug: "movie-meme", num: "24", kind: "edit",
+    slug: "movie-meme", num: "25", kind: "edit",
     name: "Movie meme cut",
     sub: "TikTok · 20 sec",
     ratio: "9/16",
@@ -466,7 +485,7 @@ window.WORKS = [
   },
 
   {
-    slug: "trading-recap", num: "25", kind: "edit",
+    slug: "trading-recap", num: "26", kind: "edit",
     name: "Trading recap",
     sub: "Horizontal · screen recording",
     ratio: "16/9",
@@ -484,7 +503,7 @@ window.WORKS = [
   },
 
   {
-    slug: "czech-news-explainer", num: "26", kind: "edit",
+    slug: "czech-news-explainer", num: "27", kind: "edit",
     name: "Explainer on a grid",
     sub: "Instagram Reels · 27 sec",
     ratio: "9/16",
@@ -504,7 +523,7 @@ window.WORKS = [
   /* ─────────────── СДЕЛАНО ЧЕРЕЗ ИИ ─────────────── */
 
   {
-    slug: "calorie-app-workout-ugc", num: "27", kind: "ai",
+    slug: "calorie-app-workout-ugc", num: "28", kind: "ai",
     name: "Home workout UGC for a calorie app",
     sub: "150K views · Kling 4 · $3",
     ratio: "9/16",
@@ -523,7 +542,7 @@ window.WORKS = [
   },
 
   {
-    slug: "calorie-app-dance-ugc", num: "28", kind: "ai",
+    slug: "calorie-app-dance-ugc", num: "29", kind: "ai",
     name: "Dance class UGC for a calorie app",
     sub: "119K views · Kling 4 · $3",
     ratio: "9/16",
@@ -542,7 +561,7 @@ window.WORKS = [
   },
 
   {
-    slug: "doctor-test-results", num: "29", kind: "ai",
+    slug: "doctor-test-results", num: "30", kind: "ai",
     name: "Doctor reading test results",
     sub: "AI-generated · Seedance 2.5",
     ratio: "9/16",
@@ -560,7 +579,7 @@ window.WORKS = [
   },
 
   {
-    slug: "car-selfie-reel", num: "30", kind: "ai",
+    slug: "car-selfie-reel", num: "31", kind: "ai",
     name: "Captioned selfie reel",
     sub: "AI-generated · spokesperson",
     ratio: "9/16",
@@ -578,7 +597,7 @@ window.WORKS = [
   },
 
   {
-    slug: "sportswear-run-reel", num: "31", kind: "ai",
+    slug: "sportswear-run-reel", num: "32", kind: "ai",
     name: "Sportswear reel",
     sub: "Own concept · sport",
     ratio: "9/16",
@@ -596,7 +615,7 @@ window.WORKS = [
   },
 
   {
-    slug: "outback-car-dialogue", num: "32", kind: "ai",
+    slug: "outback-car-dialogue", num: "33", kind: "ai",
     name: "Outback dashcam dialogue",
     sub: "AI-generated · dark comedy",
     ratio: "9/16",
@@ -614,7 +633,7 @@ window.WORKS = [
   },
 
   {
-    slug: "tennis-product-ugc", num: "33", kind: "ai",
+    slug: "tennis-product-ugc", num: "34", kind: "ai",
     name: "Product UGC cut",
     sub: "AI-generated · UGC ad",
     ratio: "9/16",
@@ -632,7 +651,7 @@ window.WORKS = [
   },
 
   {
-    slug: "snoring-spray-ad", num: "34", kind: "ai",
+    slug: "snoring-spray-ad", num: "35", kind: "ai",
     name: "Animated product ad",
     sub: "Own concept · story ad",
     ratio: "9/16",
@@ -650,7 +669,7 @@ window.WORKS = [
   },
 
   {
-    slug: "interior-mood", num: "35", kind: "ai",
+    slug: "interior-mood", num: "36", kind: "ai",
     name: "Interior mood piece",
     sub: "AI-generated · architecture",
     ratio: "9/16",
@@ -668,7 +687,7 @@ window.WORKS = [
   },
 
   {
-    slug: "logo-reveal-3d", num: "36", kind: "ai",
+    slug: "logo-reveal-3d", num: "37", kind: "ai",
     name: "3D logo reveal",
     sub: "AI-generated · brand mark",
     ratio: "16/9",
@@ -686,7 +705,7 @@ window.WORKS = [
   },
 
   {
-    slug: "sports-drink-spot", num: "37", kind: "ai",
+    slug: "sports-drink-spot", num: "38", kind: "ai",
     name: "Sports drink spot",
     sub: "AI-generated · sport",
     ratio: "9/16",
@@ -704,7 +723,7 @@ window.WORKS = [
   },
 
   {
-    slug: "coffee-machine-spot", num: "38", kind: "ai",
+    slug: "coffee-machine-spot", num: "39", kind: "ai",
     name: "Coffee machine spot",
     sub: "Own concept · product",
     ratio: "16/9",
@@ -722,7 +741,7 @@ window.WORKS = [
   },
 
   {
-    slug: "animated-short", num: "39", kind: "ai",
+    slug: "animated-short", num: "40", kind: "ai",
     name: "Animated short",
     sub: "AI-generated · 3D style",
     ratio: "16/9",
@@ -740,7 +759,7 @@ window.WORKS = [
   },
 
   {
-    slug: "ai-presenter-promo", num: "40", kind: "ai",
+    slug: "ai-presenter-promo", num: "41", kind: "ai",
     name: "Studio promo with a presenter",
     sub: "Own concept · presenter",
     ratio: "16/9",
@@ -758,7 +777,7 @@ window.WORKS = [
   },
 
   {
-    slug: "burger-spot", num: "41", kind: "ai",
+    slug: "burger-spot", num: "42", kind: "ai",
     name: "Food spot: burger",
     sub: "Own concept · food",
     ratio: "16/9",
@@ -776,7 +795,7 @@ window.WORKS = [
   },
 
   {
-    slug: "energy-drink-spot", num: "42", kind: "ai",
+    slug: "energy-drink-spot", num: "43", kind: "ai",
     name: "Energy drink spot",
     sub: "Own concept · product",
     ratio: "16/9",
@@ -794,7 +813,7 @@ window.WORKS = [
   },
 
   {
-    slug: "ugc-kitchen-ad", num: "43", kind: "ai",
+    slug: "ugc-kitchen-ad", num: "44", kind: "ai",
     name: "UGC-style ad",
     sub: "Own concept · spokesperson",
     ratio: "9/16",
@@ -812,7 +831,7 @@ window.WORKS = [
   },
 
   {
-    slug: "masked-podcast", num: "44", kind: "ai",
+    slug: "masked-podcast", num: "45", kind: "ai",
     name: "Masked podcast bit",
     sub: "AI-generated · talking characters",
     ratio: "16/9",
@@ -830,7 +849,7 @@ window.WORKS = [
   },
 
   {
-    slug: "action-bus-scene", num: "45", kind: "ai",
+    slug: "action-bus-scene", num: "46", kind: "ai",
     name: "Action scene",
     sub: "AI-generated · fan edit",
     ratio: "16/9",
@@ -848,7 +867,7 @@ window.WORKS = [
   },
 
   {
-    slug: "shaver-spot", num: "46", kind: "ai",
+    slug: "shaver-spot", num: "47", kind: "ai",
     name: "Product spot: shaver",
     sub: "AI-generated · Veo",
     ratio: "9/16",
@@ -866,7 +885,7 @@ window.WORKS = [
   },
 
   {
-    slug: "lowrider-character", num: "47", kind: "ai",
+    slug: "lowrider-character", num: "48", kind: "ai",
     name: "Animated character",
     sub: "AI-generated · stylised",
     ratio: "9/16",
@@ -884,7 +903,7 @@ window.WORKS = [
   },
 
   {
-    slug: "cinematic-stunt-scene", num: "48", kind: "ai",
+    slug: "cinematic-stunt-scene", num: "49", kind: "ai",
     name: "Cinematic scene",
     sub: "AI-generated · comedy",
     ratio: "16/9",
@@ -902,7 +921,7 @@ window.WORKS = [
   },
 
   {
-    slug: "bathroom-ugc-talk", num: "49", kind: "ai",
+    slug: "bathroom-ugc-talk", num: "50", kind: "ai",
     name: "Spokesperson cut",
     sub: "AI-generated · spokesperson",
     ratio: "9/16",
